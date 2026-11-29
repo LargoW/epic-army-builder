@@ -31,7 +31,7 @@ test("every pool of every army points at existing formations, upgrades and units
       }
     }
   }
-  assert.equal(armiesWithPools, 7, "six German legions and the English Thousand Sons");
+  assert.equal(armiesWithPools, 8, "six German legions plus the English Thousand Sons and Black Legion");
 });
 
 test("armies without pool formations have no pools", () => {

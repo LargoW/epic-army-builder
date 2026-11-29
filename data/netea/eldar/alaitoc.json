@@ -1,215 +1,916 @@
 {
-  "schema": 0,
-  "ruleset": "netea",
-  "lang": "en",
-  "id": "netea/eldar/alaitoc",
-  "name": "Eldar Alaitoc Craftworld",
-  "faction": "Eldar",
-  "version": "1.0",
-  "source": { "file": "NetEA Eldar Alaitoc", "version": "1.0" },
-  "strategy": 4,
-  "initiative": [
-    { "formations": ["tag:aspect", "tag:phantom", "tag:revenant", "tag:warlock"], "value": "1+" },
-    { "formations": ["*"], "value": "2+" }
-  ],
-  "units": {
-    "farseer": { "name": "Farseer", "type": "CH" },
-    "guardians": { "name": "Guardians", "type": "INF" },
-    "heavy-weapon-platform": { "name": "Heavy Weapon Platform", "type": "INF" },
-    "support-weapon-platform": { "name": "Support Weapon Platform", "type": "INF" },
-    "wraithguard": { "name": "Wraithguard", "type": "INF" },
-    "wraithlord": { "name": "Wraithlord", "type": "INF" },
-    "wave-serpent": { "name": "Wave Serpent", "type": "LV" },
-    "rangers": { "name": "Rangers", "type": "INF" },
-    "war-walker": { "name": "War Walker", "type": "LV" },
-    "falcon": { "name": "Falcon", "type": "AV" },
-    "dark-reapers": { "name": "Dark Reapers", "type": "INF" },
-    "dire-avengers": { "name": "Dire Avengers", "type": "INF" },
-    "fire-dragons": { "name": "Fire Dragons", "type": "INF" },
-    "howling-banshees": { "name": "Howling Banshees", "type": "INF" },
-    "shining-spears": { "name": "Shining Spears", "type": "INF" },
-    "striking-scorpions": { "name": "Striking Scorpions", "type": "INF" },
-    "swooping-hawks": { "name": "Swooping Hawks", "type": "INF" },
-    "warp-spiders": { "name": "Warp Spiders", "type": "INF" },
-    "autarch": { "name": "Autarch", "type": "CH" },
-    "exarch": { "name": "Exarch", "type": "CH" },
-    "cobra": { "name": "Cobra", "type": "WE" },
-    "scorpion": { "name": "Scorpion", "type": "WE" },
-    "storm-serpent": { "name": "Storm Serpent", "type": "WE" },
-    "night-spinner": { "name": "Night Spinner", "type": "AV" },
-    "pathfinder": { "name": "Pathfinder", "type": "INF" },
-    "firestorm": { "name": "Firestorm", "type": "AV" },
-    "fire-prism": { "name": "Fire Prism", "type": "AV" },
-    "jetbike": { "name": "Jetbike", "type": "INF" },
-    "vyper": { "name": "Vyper", "type": "LV" },
-    "nightwing": { "name": "Nightwing Interceptor", "type": "AC" },
-    "phantom": { "name": "Phantom Titan", "type": "WE" },
-    "phoenix-bomber": { "name": "Phoenix Bomber", "type": "AC" },
-    "revenant": { "name": "Revenant Titan", "type": "WE" },
-    "wraithship": { "name": "Wraithship", "type": "SC" },
-    "dragonship": { "name": "Dragonship", "type": "SC" },
-    "vampire-raider": { "name": "Vampire Raider", "type": "AC" },
-    "warlock-titan": { "name": "Warlock Titan", "type": "WE" }
-  },
-  "sections": [
-    { "id": "warhosts", "name": "Warhosts", "formations": ["f-guardian", "f-ranger"] },
-    { "id": "troupes", "name": "Troupes", "formations": ["f-aspect-warrior", "f-engine-of-vaul", "f-night-spinner", "f-pathfinder", "f-swords-of-vaul", "f-war-walker", "f-windrider"] },
-    { "id": "navy", "name": "Spacecraft, Aircraft & Titans", "formations": ["f-nightwings", "f-phantom", "f-phoenix", "f-revenants", "f-spacecraft", "f-warlock"] }
-  ],
-  "formations": [
-    {
-      "id": "f-guardian",
-      "name": "Guardian",
-      "pts": 150,
-      "tags": ["warhost"],
-      "units": [{ "unit": "farseer", "count": 1 }, { "unit": "guardians", "count": 7 }],
-      "upgrades": ["u-guardian-heavy-weapons", "u-guardian-support", "u-guardian-wraithguard", "u-guardian-wraithlords", "u-guardian-wave-serpents"]
+    "schema": 0,
+    "ruleset": "netea",
+    "lang": "en",
+    "id": "netea/eldar/alaitoc",
+    "name": "Eldar Alaitoc Craftworld",
+    "faction": "Eldar",
+    "version": "1.0",
+    "source": {
+        "file": "NetEA Eldar Alaitoc",
+        "version": "1.0"
     },
-    {
-      "id": "f-ranger",
-      "name": "Ranger",
-      "pts": 200,
-      "tags": ["warhost"],
-      "units": [{ "unit": "rangers", "count": 8 }],
-      "upgrades": ["u-ranger-war-walkers", "u-ranger-falcons"]
+    "strategy": 4,
+    "initiative": [
+        {
+            "formations": [
+                "tag:aspect",
+                "tag:phantom",
+                "tag:revenant",
+                "tag:warlock"
+            ],
+            "value": "1+"
+        },
+        {
+            "formations": [
+                "*"
+            ],
+            "value": "2+"
+        }
+    ],
+    "units": {
+        "avatar": {
+            "name": "Avatar of Khaine",
+            "type": "WE"
+        },
+        "farseer": {
+            "name": "Farseer",
+            "type": "INF"
+        },
+        "guardians": {
+            "name": "Guardians",
+            "type": "INF"
+        },
+        "heavy-weapon-platform": {
+            "name": "Heavy Weapon Platform",
+            "type": "INF"
+        },
+        "support-weapon-platform": {
+            "name": "Support Weapon Platform",
+            "type": "INF"
+        },
+        "wraithguard": {
+            "name": "Wraithguard",
+            "type": "INF"
+        },
+        "wraithlord": {
+            "name": "Wraithlord",
+            "type": "INF"
+        },
+        "wave-serpent": {
+            "name": "Wave Serpent",
+            "type": "LV"
+        },
+        "rangers": {
+            "name": "Rangers",
+            "type": "INF"
+        },
+        "war-walker": {
+            "name": "War Walker",
+            "type": "LV"
+        },
+        "falcon": {
+            "name": "Falcon",
+            "type": "AV"
+        },
+        "dark-reapers": {
+            "name": "Dark Reapers",
+            "type": "INF"
+        },
+        "dire-avengers": {
+            "name": "Dire Avengers",
+            "type": "INF"
+        },
+        "fire-dragons": {
+            "name": "Fire Dragons",
+            "type": "INF"
+        },
+        "howling-banshees": {
+            "name": "Howling Banshees",
+            "type": "INF"
+        },
+        "shining-spears": {
+            "name": "Shining Spears",
+            "type": "INF"
+        },
+        "striking-scorpions": {
+            "name": "Striking Scorpions",
+            "type": "INF"
+        },
+        "swooping-hawks": {
+            "name": "Swooping Hawks",
+            "type": "INF"
+        },
+        "warp-spiders": {
+            "name": "Warp Spiders",
+            "type": "INF"
+        },
+        "autarch": {
+            "name": "Autarch",
+            "type": "CH"
+        },
+        "exarch": {
+            "name": "Exarch",
+            "type": "CH"
+        },
+        "cobra": {
+            "name": "Cobra",
+            "type": "WE"
+        },
+        "scorpion": {
+            "name": "Scorpion",
+            "type": "WE"
+        },
+        "storm-serpent": {
+            "name": "Storm Serpent",
+            "type": "WE"
+        },
+        "night-spinner": {
+            "name": "Night Spinner",
+            "type": "AV"
+        },
+        "pathfinder": {
+            "name": "Pathfinder",
+            "type": "INF"
+        },
+        "firestorm": {
+            "name": "Firestorm",
+            "type": "AV"
+        },
+        "fire-prism": {
+            "name": "Fire Prism",
+            "type": "AV"
+        },
+        "jetbike": {
+            "name": "Jetbike",
+            "type": "INF"
+        },
+        "vyper": {
+            "name": "Vyper",
+            "type": "LV"
+        },
+        "nightwing": {
+            "name": "Nightwing Interceptor",
+            "type": "AC"
+        },
+        "phantom": {
+            "name": "Phantom Titan",
+            "type": "WE"
+        },
+        "phoenix-bomber": {
+            "name": "Phoenix Bomber",
+            "type": "AC"
+        },
+        "revenant": {
+            "name": "Revenant Titan",
+            "type": "WE"
+        },
+        "wraithship": {
+            "name": "Wraithship",
+            "type": "SC"
+        },
+        "dragonship": {
+            "name": "Dragonship",
+            "type": "SC"
+        },
+        "vampire-raider": {
+            "name": "Vampire Raider",
+            "type": "AC"
+        },
+        "warlock-titan": {
+            "name": "Warlock Titan",
+            "type": "WE"
+        }
     },
-    {
-      "id": "f-aspect-warrior",
-      "name": "Aspect Warrior",
-      "pts": 225,
-      "tags": ["troupe", "aspect"],
-      "units": [{
-        "oneOf": ["dark-reapers", "dire-avengers", "fire-dragons", "howling-banshees", "shining-spears", "striking-scorpions", "swooping-hawks", "warp-spiders"],
-        "count": 6,
-        "mixed": true
-      }],
-      "upgrades": ["u-aspect-transport", "u-aspect-autarch", "u-aspect-exarch"]
-    },
-    {
-      "id": "f-engine-of-vaul",
-      "name": "Engine of Vaul",
-      "pts": 250,
-      "tags": ["troupe"],
-      "units": [{ "oneOf": ["cobra", "scorpion", "storm-serpent"], "count": 1 }],
-      "upgrades": ["u-engine-extra"]
-    },
-    {
-      "id": "f-night-spinner",
-      "name": "Night Spinner",
-      "pts": 175,
-      "tags": ["troupe"],
-      "units": [{ "unit": "night-spinner", "count": 3 }],
-      "upgrades": []
-    },
-    {
-      "id": "f-pathfinder",
-      "name": "Pathfinder",
-      "pts": 200,
-      "tags": ["troupe"],
-      "units": [{ "unit": "pathfinder", "count": 4 }],
-      "upgrades": ["u-pathfinder-extra"]
-    },
-    {
-      "id": "f-swords-of-vaul",
-      "name": "Swords of Vaul",
-      "pts": 250,
-      "tags": ["troupe"],
-      "units": [{ "unit": "falcon", "count": 5 }],
-      "upgrades": ["u-swords-extra-falcon", "u-swords-firestorms", "u-swords-fire-prisms"]
-    },
-    {
-      "id": "f-war-walker",
-      "name": "War Walker",
-      "pts": 150,
-      "tags": ["troupe"],
-      "units": [{ "unit": "war-walker", "count": 4 }],
-      "upgrades": ["u-war-walker-extra"]
-    },
-    {
-      "id": "f-windrider",
-      "name": "Windrider",
-      "pts": 200,
-      "tags": ["troupe"],
-      "units": [{
-        "oneOf": ["jetbike", "vyper"],
-        "count": 6,
-        "mixed": true
-      }],
-      "upgrades": []
-    },
-    {
-      "id": "f-nightwings",
-      "name": "Nightwings",
-      "pts": 300,
-      "tags": ["navy"],
-      "units": [{ "unit": "nightwing", "count": 3 }],
-      "upgrades": []
-    },
-    {
-      "id": "f-phantom",
-      "name": "Phantom",
-      "pts": 750,
-      "tags": ["navy", "phantom"],
-      "units": [{ "unit": "phantom", "count": 1 }],
-      "upgrades": []
-    },
-    {
-      "id": "f-phoenix",
-      "name": "Phoenix",
-      "pts": 325,
-      "tags": ["navy"],
-      "units": [{ "unit": "phoenix-bomber", "count": 3 }],
-      "upgrades": []
-    },
-    {
-      "id": "f-revenants",
-      "name": "Revenants",
-      "pts": 650,
-      "tags": ["navy", "revenant"],
-      "units": [{ "unit": "revenant", "count": 2 }],
-      "upgrades": []
-    },
-    {
-      "id": "f-spacecraft",
-      "name": "Spacecraft",
-      "pts": 0,
-      "tags": ["navy"],
-      "units": [],
-      "upgrades": ["u-spacecraft-wraithship", "u-spacecraft-dragonship", "u-spacecraft-vampire"]
-    },
-    {
-      "id": "f-warlock",
-      "name": "Warlock",
-      "pts": 850,
-      "tags": ["navy", "warlock"],
-      "units": [{ "unit": "warlock-titan", "count": 1 }],
-      "upgrades": []
-    }
-  ],
-  "upgrades": [
-    { "id": "u-guardian-heavy-weapons", "name": "Heavy Weapon Platforms", "variants": [{ "id": "free", "label": "Replace up to 3 Guardians with Heavy Weapon Platforms", "pts": 0, "effects": [{ "op": "replace", "from": "guardians", "to": "heavy-weapon-platform", "count": 3 }] }] },
-    { "id": "u-guardian-support", "name": "Support Weapon Platforms", "variants": [{ "id": "std", "label": "Add 3 Support Weapon Platforms", "pts": 50, "effects": [{ "op": "add", "unit": "support-weapon-platform", "count": 3 }] }] },
-    { "id": "u-guardian-wraithguard", "name": "Wraithguard", "variants": [{ "id": "std", "label": "Add 2-3 Wraithguard", "pts": 50, "perUnit": true, "max": 3, "effects": [{ "op": "add", "unit": "wraithguard", "count": 1 }] }] },
-    { "id": "u-guardian-wraithlords", "name": "Wraithlords", "variants": [{ "id": "std", "label": "Add 3 Wraithlords", "pts": 175, "effects": [{ "op": "add", "unit": "wraithlord", "count": 3 }] }] },
-    { "id": "u-guardian-wave-serpents", "name": "Wave Serpents", "variants": [{ "id": "std", "label": "Add 4 Wave Serpents", "pts": 200, "effects": [{ "op": "add", "unit": "wave-serpent", "count": 4 }] }] },
-    { "id": "u-ranger-war-walkers", "name": "War Walkers", "variants": [{ "id": "free", "label": "Replace 4 Rangers with 3 War Walkers", "pts": 0, "effects": [{ "op": "replace", "from": "rangers", "to": "war-walker", "count": 3 }] }] },
-    { "id": "u-ranger-falcons", "name": "Falcons", "variants": [{ "id": "std", "label": "Replace 4 Rangers with 4 Falcons", "pts": 200, "effects": [{ "op": "replace", "from": "rangers", "to": "falcon", "count": 4 }] }] },
-    { "id": "u-aspect-transport", "name": "Transport", "variants": [{ "id": "std", "label": "Add Wave Serpents/Falcons", "pts": 50, "perUnit": true, "max": 6, "effects": [{ "op": "add", "unit": "wave-serpent", "count": 1 }] }] },
-    { "id": "u-aspect-autarch", "name": "Autarch", "variants": [{ "id": "std", "label": "Add Autarch", "pts": 75, "effects": [{ "op": "add", "unit": "autarch", "count": 1 }] }] },
-    { "id": "u-aspect-exarch", "name": "Exarch", "variants": [{ "id": "std", "label": "Add Exarch", "pts": 25, "effects": [{ "op": "add", "unit": "exarch", "count": 1 }] }] },
-    { "id": "u-engine-extra", "name": "Extra Engine", "variants": [{ "id": "std", "label": "Add up to 2 Engines", "pts": 250, "perUnit": true, "max": 2, "effects": [{ "op": "add", "unit": "cobra", "count": 1 }] }] },
-    { "id": "u-pathfinder-extra", "name": "Extra Pathfinders", "variants": [{ "id": "std", "label": "Add up to 2 Pathfinders", "pts": 50, "perUnit": true, "max": 2, "effects": [{ "op": "add", "unit": "pathfinder", "count": 1 }] }] },
-    { "id": "u-swords-extra-falcon", "name": "Extra Falcon", "variants": [{ "id": "std", "label": "Add 1 Falcon", "pts": 50, "effects": [{ "op": "add", "unit": "falcon", "count": 1 }] }] },
-    { "id": "u-swords-firestorms", "name": "Firestorms", "variants": [{ "id": "free", "label": "Replace up to 2 Falcons with Firestorms", "pts": 0, "effects": [{ "op": "replace", "from": "falcon", "to": "firestorm", "count": 2 }] }] },
-    { "id": "u-swords-fire-prisms", "name": "Fire Prisms", "variants": [{ "id": "std", "label": "Replace Falcons with Fire Prisms", "pts": 15, "perUnit": true, "effects": [{ "op": "replace", "from": "falcon", "to": "fire-prism", "count": 1 }] }] },
-    { "id": "u-war-walker-extra", "name": "Extra War Walkers", "variants": [{ "id": "std", "label": "Add up to 2 War Walkers", "pts": 25, "perUnit": true, "max": 2, "effects": [{ "op": "add", "unit": "war-walker", "count": 1 }] }] },
-    { "id": "u-spacecraft-wraithship", "name": "Wraithship", "variants": [{ "id": "std", "label": "Wraithship", "pts": 150, "effects": [{ "op": "add", "unit": "wraithship", "count": 1 }] }] },
-    { "id": "u-spacecraft-dragonship", "name": "Dragonship", "variants": [{ "id": "std", "label": "Dragonship", "pts": 300, "effects": [{ "op": "add", "unit": "dragonship", "count": 1 }] }] },
-    { "id": "u-spacecraft-vampire", "name": "Vampire Raider", "variants": [{ "id": "std", "label": "Vampire Raider", "pts": 200, "effects": [{ "op": "add", "unit": "vampire-raider", "count": 1 }] }] }
-  ],
-  "transport": [],
-  "formationConstraints": [
-    { "id": "troupe-limit", "from": ["tag:troupe"], "forEach": ["tag:warhost"], "max": 3 },
-    { "id": "navy-share", "from": ["tag:navy"], "maxShare": [1, 3] }
-  ]
+    "sections": [
+        {
+            "id": "individuals",
+            "name": "Individuals",
+            "formations": [
+                "f-avatar",
+                "f-wraithgate"
+            ]
+        },
+        {
+            "id": "warhosts",
+            "name": "Warhosts",
+            "formations": [
+                "f-guardian",
+                "f-ranger"
+            ]
+        },
+        {
+            "id": "troupes",
+            "name": "Troupes",
+            "formations": [
+                "f-aspect-warrior",
+                "f-engine-of-vaul",
+                "f-night-spinner",
+                "f-pathfinder",
+                "f-swords-of-vaul",
+                "f-war-walker",
+                "f-windrider"
+            ]
+        },
+        {
+            "id": "navy",
+            "name": "Spacecraft, Aircraft & Titans",
+            "formations": [
+                "f-nightwings",
+                "f-phantom",
+                "f-phoenix",
+                "f-revenants",
+                "f-spacecraft",
+                "f-warlock"
+            ]
+        }
+    ],
+    "formations": [
+        {
+            "id": "f-avatar",
+            "name": "Avatar of Khaine",
+            "pts": 0,
+            "tags": [
+                "avatar"
+            ],
+            "units": [
+                {
+                    "unit": "avatar",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-wraithgate",
+            "name": "Wraithgate",
+            "pts": 50,
+            "tags": [
+                "wraithgate"
+            ],
+            "units": [
+                {
+                    "unit": "wraithgate",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-guardian",
+            "name": "Guardian",
+            "pts": 150,
+            "tags": [
+                "warhost"
+            ],
+            "units": [
+                {
+                    "unit": "farseer",
+                    "count": 1
+                },
+                {
+                    "unit": "guardians",
+                    "count": 7
+                }
+            ],
+            "upgrades": [
+                "u-guardian-heavy-weapons",
+                "u-guardian-support",
+                "u-guardian-wraithguard",
+                "u-guardian-wraithlords",
+                "u-guardian-wave-serpents"
+            ]
+        },
+        {
+            "id": "f-ranger",
+            "name": "Ranger",
+            "pts": 200,
+            "tags": [
+                "warhost"
+            ],
+            "units": [
+                {
+                    "unit": "rangers",
+                    "count": 8
+                }
+            ],
+            "upgrades": [
+                "u-ranger-war-walkers",
+                "u-ranger-falcons"
+            ]
+        },
+        {
+            "id": "f-aspect-warrior",
+            "name": "Aspect Warrior",
+            "pts": 225,
+            "tags": [
+                "troupe",
+                "aspect"
+            ],
+            "units": [
+                {
+                    "oneOf": [
+                        "dark-reapers",
+                        "dire-avengers",
+                        "fire-dragons",
+                        "howling-banshees",
+                        "shining-spears",
+                        "striking-scorpions",
+                        "swooping-hawks",
+                        "warp-spiders"
+                    ],
+                    "count": 6,
+                    "mixed": true
+                }
+            ],
+            "upgrades": [
+                "u-aspect-transport",
+                "u-aspect-autarch",
+                "u-aspect-exarch"
+            ]
+        },
+        {
+            "id": "f-engine-of-vaul",
+            "name": "Engine of Vaul",
+            "pts": 250,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "oneOf": [
+                        "cobra",
+                        "scorpion",
+                        "storm-serpent"
+                    ],
+                    "count": 1
+                }
+            ],
+            "upgrades": [
+                "u-engine-extra"
+            ]
+        },
+        {
+            "id": "f-night-spinner",
+            "name": "Night Spinner",
+            "pts": 175,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "unit": "night-spinner",
+                    "count": 3
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-pathfinder",
+            "name": "Pathfinder",
+            "pts": 200,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "unit": "pathfinder",
+                    "count": 4
+                }
+            ],
+            "upgrades": [
+                "u-pathfinder-extra"
+            ]
+        },
+        {
+            "id": "f-swords-of-vaul",
+            "name": "Swords of Vaul",
+            "pts": 250,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "unit": "falcon",
+                    "count": 5
+                }
+            ],
+            "upgrades": [
+                "u-swords-extra-falcon",
+                "u-swords-firestorms",
+                "u-swords-fire-prisms"
+            ]
+        },
+        {
+            "id": "f-war-walker",
+            "name": "War Walker",
+            "pts": 150,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "unit": "war-walker",
+                    "count": 4
+                }
+            ],
+            "upgrades": [
+                "u-war-walker-extra"
+            ]
+        },
+        {
+            "id": "f-windrider",
+            "name": "Windrider",
+            "pts": 200,
+            "tags": [
+                "troupe"
+            ],
+            "units": [
+                {
+                    "oneOf": [
+                        "jetbike",
+                        "vyper"
+                    ],
+                    "count": 6,
+                    "mixed": true
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-nightwings",
+            "name": "Nightwings",
+            "pts": 300,
+            "tags": [
+                "navy"
+            ],
+            "units": [
+                {
+                    "unit": "nightwing",
+                    "count": 3
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-phantom",
+            "name": "Phantom",
+            "pts": 750,
+            "tags": [
+                "navy",
+                "phantom"
+            ],
+            "units": [
+                {
+                    "unit": "phantom",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-phoenix",
+            "name": "Phoenix",
+            "pts": 325,
+            "tags": [
+                "navy"
+            ],
+            "units": [
+                {
+                    "unit": "phoenix-bomber",
+                    "count": 3
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-revenants",
+            "name": "Revenants",
+            "pts": 650,
+            "tags": [
+                "navy",
+                "revenant"
+            ],
+            "units": [
+                {
+                    "unit": "revenant",
+                    "count": 2
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-spacecraft",
+            "name": "Spacecraft",
+            "pts": 0,
+            "tags": [
+                "navy"
+            ],
+            "units": [],
+            "upgrades": [
+                "u-spacecraft-wraithship",
+                "u-spacecraft-dragonship",
+                "u-spacecraft-vampire"
+            ]
+        },
+        {
+            "id": "f-warlock",
+            "name": "Warlock",
+            "pts": 850,
+            "tags": [
+                "navy",
+                "warlock"
+            ],
+            "units": [
+                {
+                    "unit": "warlock-titan",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        }
+    ],
+    "upgrades": [
+        {
+            "id": "u-guardian-heavy-weapons",
+            "name": "Heavy Weapon Platforms",
+            "variants": [
+                {
+                    "id": "free",
+                    "label": "Replace up to 3 Guardians with Heavy Weapon Platforms",
+                    "pts": 0,
+                    "effects": [
+                        {
+                            "op": "replace",
+                            "from": "guardians",
+                            "to": "heavy-weapon-platform",
+                            "count": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-guardian-support",
+            "name": "Support Weapon Platforms",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add 3 Support Weapon Platforms",
+                    "pts": 50,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "support-weapon-platform",
+                            "count": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-guardian-wraithguard",
+            "name": "Wraithguard",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add 2-3 Wraithguard",
+                    "pts": 50,
+                    "perUnit": true,
+                    "max": 3,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "wraithguard",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-guardian-wraithlords",
+            "name": "Wraithlords",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add 3 Wraithlords",
+                    "pts": 175,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "wraithlord",
+                            "count": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-guardian-wave-serpents",
+            "name": "Wave Serpents",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add 4 Wave Serpents",
+                    "pts": 200,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "wave-serpent",
+                            "count": 4
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-ranger-war-walkers",
+            "name": "War Walkers",
+            "variants": [
+                {
+                    "id": "free",
+                    "label": "Replace 4 Rangers with 3 War Walkers",
+                    "pts": 0,
+                    "effects": [
+                        {
+                            "op": "replace",
+                            "from": "rangers",
+                            "to": "war-walker",
+                            "count": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-ranger-falcons",
+            "name": "Falcons",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Replace 4 Rangers with 4 Falcons",
+                    "pts": 200,
+                    "effects": [
+                        {
+                            "op": "replace",
+                            "from": "rangers",
+                            "to": "falcon",
+                            "count": 4
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-aspect-transport",
+            "name": "Transport",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add Wave Serpents/Falcons",
+                    "pts": 50,
+                    "perUnit": true,
+                    "max": 6,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "wave-serpent",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-aspect-autarch",
+            "name": "Autarch",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add Autarch",
+                    "pts": 75,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "autarch",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-aspect-exarch",
+            "name": "Exarch",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add Exarch",
+                    "pts": 25,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "exarch",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-engine-extra",
+            "name": "Extra Engine",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add up to 2 Engines",
+                    "pts": 250,
+                    "perUnit": true,
+                    "max": 2,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "cobra",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-pathfinder-extra",
+            "name": "Extra Pathfinders",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add up to 2 Pathfinders",
+                    "pts": 50,
+                    "perUnit": true,
+                    "max": 2,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "pathfinder",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-swords-extra-falcon",
+            "name": "Extra Falcon",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add 1 Falcon",
+                    "pts": 50,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "falcon",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-swords-firestorms",
+            "name": "Firestorms",
+            "variants": [
+                {
+                    "id": "free",
+                    "label": "Replace up to 2 Falcons with Firestorms",
+                    "pts": 0,
+                    "effects": [
+                        {
+                            "op": "replace",
+                            "from": "falcon",
+                            "to": "firestorm",
+                            "count": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-swords-fire-prisms",
+            "name": "Fire Prisms",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Replace Falcons with Fire Prisms",
+                    "pts": 15,
+                    "perUnit": true,
+                    "effects": [
+                        {
+                            "op": "replace",
+                            "from": "falcon",
+                            "to": "fire-prism",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-war-walker-extra",
+            "name": "Extra War Walkers",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Add up to 2 War Walkers",
+                    "pts": 25,
+                    "perUnit": true,
+                    "max": 2,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "war-walker",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-spacecraft-wraithship",
+            "name": "Wraithship",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Wraithship",
+                    "pts": 150,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "wraithship",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-spacecraft-dragonship",
+            "name": "Dragonship",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Dragonship",
+                    "pts": 300,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "dragonship",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "u-spacecraft-vampire",
+            "name": "Vampire Raider",
+            "variants": [
+                {
+                    "id": "std",
+                    "label": "Vampire Raider",
+                    "pts": 200,
+                    "effects": [
+                        {
+                            "op": "add",
+                            "unit": "vampire-raider",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "transport": [],
+    "formationConstraints": [
+        {
+            "id": "troupe-limit",
+            "from": [
+                "tag:troupe"
+            ],
+            "forEach": [
+                "tag:warhost"
+            ],
+            "max": 3
+        },
+        {
+            "id": "navy-share",
+            "from": [
+                "tag:navy"
+            ],
+            "maxShare": [
+                1,
+                3
+            ]
+        }
+    ]
 }

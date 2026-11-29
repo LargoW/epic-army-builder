@@ -1,0 +1,1728 @@
+{
+    "army": "netea/eldar/biel-tan",
+    "source": {
+        "file": "NetEA Eldar Biel-Tan",
+        "version": "1.0"
+    },
+    "specialRules": [],
+    "units": {
+        "avatar": {
+            "name": "Avatar of Khaine",
+            "type": "WE",
+            "speed": 15,
+            "armour": 3,
+            "cc": 2,
+            "ff": 4,
+            "crit": "The unit is destroyed. All Eldar formations with a unit with a line of fire to the Avatar receive a Blast marker.",
+            "weapons": [
+                {
+                    "name": "Wailing Doom",
+                    "modes": [
+                        {
+                            "firepower": "MW5+",
+                            "range": 30
+                        },
+                        {
+                            "firepower": "Assault Weapons",
+                            "join": "and",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Commander",
+                    "description": null
+                },
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Inspiring",
+                    "description": null
+                },
+                {
+                    "name": "Invulnerable Save",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": "May step over units and pieces of terrain that are lower than the unit’s knees and less than 2cm wide."
+                }
+            ]
+        },
+        "court-of-the-young-king": {
+            "name": "Court of the Young King",
+            "type": "CH",
+            "speed": "n/a",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Ancient Weapons",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Inspiring",
+                    "description": null
+                },
+                {
+                    "name": "Leader",
+                    "description": null
+                }
+            ]
+        },
+        "wraithgate": {
+            "name": "Wraithgate",
+            "type": "SPECIAL",
+            "speed": "Immobile",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [],
+            "specialRules": [
+                {
+                    "name": "Webway Portal",
+                    "description": "At the start of the game nominate one objective on your half of the table as a Wraithgate before setting up spacecraft and garrisons. The Wraithgate functions both as a Webway Portal and as an objective for the rules purposes. It may not be destroyed. Only formations consisting completely of infantry units, light vehicle units or armoured vehicles units with the Walker ability may use the Wraithgate to enter play."
+                }
+            ]
+        },
+        "farseer": {
+            "name": "Farseer",
+            "type": "INF",
+            "speed": 15,
+            "armour": 4,
+            "cc": 4,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Shuriken Pistols",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                },
+                {
+                    "name": "Witch Blades",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Commander",
+                    "description": null
+                },
+                {
+                    "name": "Farsight",
+                    "description": null
+                },
+                {
+                    "name": "Invulnerable Save",
+                    "description": null
+                }
+            ]
+        },
+        "guardians": {
+            "name": "Guardians",
+            "type": "INF",
+            "speed": 15,
+            "armour": null,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Shuriken Catapults",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "heavy-weapon-platform": {
+            "name": "Heavy Weapon Platform",
+            "type": "INF",
+            "speed": 15,
+            "armour": null,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Scatter Laser",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "support-weapon-platform": {
+            "name": "Support Weapon Platform",
+            "type": "INF",
+            "speed": 15,
+            "armour": null,
+            "cc": 6,
+            "ff": 6,
+            "weapons": [
+                {
+                    "name": "D-Cannon",
+                    "modes": [
+                        {
+                            "firepower": "MW5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "wraithguard": {
+            "name": "Wraithguard",
+            "type": "INF",
+            "speed": 15,
+            "armour": 4,
+            "cc": 4,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Wraithcannons",
+                    "modes": [
+                        {
+                            "firepower": "2× MW5+",
+                            "range": 15
+                        },
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                }
+            ]
+        },
+        "wraithlord": {
+            "name": "Wraithlord",
+            "type": "INF",
+            "speed": 15,
+            "armour": 4,
+            "cc": 3,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Bright Lance",
+                    "modes": [
+                        {
+                            "firepower": "AT5+",
+                            "range": 30
+                        }
+                    ]
+                },
+                {
+                    "name": "Power Fists",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": null
+                }
+            ]
+        },
+        "wave-serpent": {
+            "name": "Wave Serpent",
+            "type": "LV",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Twin Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP4+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                },
+                {
+                    "name": "Transport",
+                    "description": "May transport one Wraithguard unit or two infantry units (except Support Weapon Platforms)."
+                }
+            ]
+        },
+        "rangers": {
+            "name": "Rangers",
+            "type": "INF",
+            "speed": 15,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Long Rifles",
+                    "modes": [
+                        {
+                            "firepower": "AP5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Scout",
+                    "description": null
+                },
+                {
+                    "name": "Sniper",
+                    "description": null
+                }
+            ]
+        },
+        "war-walker": {
+            "name": "War Walker",
+            "type": "LV",
+            "speed": 20,
+            "armour": 6,
+            "cc": 5,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Scatter Laser",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT5+",
+                            "range": 30
+                        }
+                    ]
+                },
+                {
+                    "name": "Bright Lance",
+                    "modes": [
+                        {
+                            "firepower": "AT5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Lance",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Scout",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": null
+                }
+            ]
+        },
+        "falcon": {
+            "name": "Falcon",
+            "type": "AV",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Pulse Laser",
+                    "modes": [
+                        {
+                            "firepower": "2× AT4+",
+                            "range": 45
+                        }
+                    ]
+                },
+                {
+                    "name": "Scatter Laser",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Skimmer",
+                    "description": null
+                },
+                {
+                    "name": "Transport",
+                    "description": "May transport one infantry unit (except Support Weapon Platforms and Wraithguard) without Jump Packs or Mounted."
+                }
+            ]
+        },
+        "dark-reapers": {
+            "name": "Dark Reapers",
+            "type": "INF",
+            "speed": 15,
+            "armour": 5,
+            "cc": 6,
+            "ff": 3,
+            "weapons": [
+                {
+                    "name": "Reaper Missile Launchers",
+                    "modes": [
+                        {
+                            "firepower": "2× AP5+",
+                            "range": 45
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "dire-avengers": {
+            "name": "Dire Avengers",
+            "type": "INF",
+            "speed": 15,
+            "armour": 5,
+            "cc": 5,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Shuriken Catapults",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "fire-dragons": {
+            "name": "Fire Dragons",
+            "type": "INF",
+            "speed": 15,
+            "armour": 5,
+            "cc": 5,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Fusion Guns",
+                    "modes": [
+                        {
+                            "firepower": "MW5+",
+                            "range": 15
+                        },
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "howling-banshees": {
+            "name": "Howling Banshees",
+            "type": "INF",
+            "speed": 15,
+            "armour": 5,
+            "cc": 2,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Shuriken Pistols",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                },
+                {
+                    "name": "Banshee Masks",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "FS",
+                                    "description": "First Strike"
+                                },
+                                {
+                                    "name": "Infiltrator",
+                                    "description": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "shining-spears": {
+            "name": "Shining Spears",
+            "type": "INF",
+            "speed": 35,
+            "armour": 4,
+            "cc": 4,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Twin Shuriken Catapults",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                },
+                {
+                    "name": "Power Lances",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "Lance",
+                                    "description": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Mounted",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "striking-scorpions": {
+            "name": "Striking Scorpions",
+            "type": "INF",
+            "speed": 15,
+            "armour": 4,
+            "cc": 4,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Shuriken Pistols",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                },
+                {
+                    "name": "Mandiblasters",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "swooping-hawks": {
+            "name": "Swooping Hawks",
+            "type": "INF",
+            "speed": 35,
+            "armour": 5,
+            "cc": 5,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Lasblasters",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Jump Packs",
+                    "description": null
+                },
+                {
+                    "name": "Scout",
+                    "description": null
+                },
+                {
+                    "name": "Teleport",
+                    "description": null
+                }
+            ]
+        },
+        "warp-spiders": {
+            "name": "Warp Spiders",
+            "type": "INF",
+            "speed": 15,
+            "armour": 4,
+            "cc": 5,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Death Spinners",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "First Strike",
+                    "description": null
+                },
+                {
+                    "name": "Infiltrator",
+                    "description": null
+                },
+                {
+                    "name": "Jump Packs",
+                    "description": null
+                }
+            ]
+        },
+        "autarch": {
+            "name": "Autarch",
+            "type": "CH",
+            "speed": "n/a",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Autarch Ranged Weapon",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Autarch Close Combat Weapon",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Inspiring",
+                    "description": null
+                },
+                {
+                    "name": "Invulnerable Save",
+                    "description": null
+                },
+                {
+                    "name": "Supreme Commander",
+                    "description": null
+                }
+            ]
+        },
+        "exarch": {
+            "name": "Exarch",
+            "type": "CH",
+            "speed": "n/a",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Exarch Ranged Weapon",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Exarch Close Combat Weapon",
+                    "modes": [
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+1)",
+                                    "description": "Extra Attacks (+1)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Inspiring",
+                    "description": null
+                }
+            ]
+        },
+        "cobra": {
+            "name": "Cobra",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Cobra D-Cannon",
+                    "modes": [
+                        {
+                            "firepower": "3BP",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                },
+                                {
+                                    "name": "IC",
+                                    "description": "Ignores Cover"
+                                },
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        },
+                        {
+                            "firepower": "MW3+",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                },
+                                {
+                                    "name": "TK(D6)",
+                                    "description": "Titan Killer (D6)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Eldar Missile Launcher",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT6+/AA6+",
+                            "range": 45
+                        }
+                    ]
+                },
+                {
+                    "name": "Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "scorpion": {
+            "name": "Scorpion",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Twin Pulsar",
+                    "modes": [
+                        {
+                            "firepower": "2× MW2+",
+                            "range": 75
+                        }
+                    ]
+                },
+                {
+                    "name": "Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "storm-serpent": {
+            "name": "Storm Serpent",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Storm Serpent Pulse Laser",
+                    "modes": [
+                        {
+                            "firepower": "2× AT3+",
+                            "range": 45
+                        }
+                    ]
+                },
+                {
+                    "name": "Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                },
+                {
+                    "name": "Webway Portal",
+                    "description": "Only formations consisting completely of infantry units, light vehicle units or armoured vehicles units with the walker ability may use the Storm Serpent’s Webway Portal to enter play."
+                }
+            ]
+        },
+        "night-spinner": {
+            "name": "Night Spinner",
+            "type": "AV",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Night Spinner",
+                    "modes": [
+                        {
+                            "firepower": "1BP",
+                            "range": 45,
+                            "specialRules": [
+                                {
+                                    "name": "D",
+                                    "description": "Disrupt"
+                                },
+                                {
+                                    "name": "Ind",
+                                    "description": "Indirect Fire"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Skimmer",
+                    "description": null
+                },
+                {
+                    "name": "Transport",
+                    "description": "May transport one infantry unit (except Support Weapon Platforms and Wraithguard)."
+                }
+            ]
+        },
+        "void-spinner": {
+            "name": "Void Spinner",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Void Spinner Array",
+                    "modes": [
+                        {
+                            "firepower": "3BP",
+                            "range": 60,
+                            "specialRules": [
+                                {
+                                    "name": "D",
+                                    "description": "Disrupt"
+                                },
+                                {
+                                    "name": "Ind",
+                                    "description": "Indirect Fire"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "firestorm": {
+            "name": "Firestorm",
+            "type": "AV",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Firestorm Battery",
+                    "modes": [
+                        {
+                            "firepower": "2× AP5+/AT5+/AA4+",
+                            "range": 45
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Skimmer",
+                    "description": null
+                },
+                {
+                    "name": "Transport",
+                    "description": "May transport one infantry unit (except Support Weapon Platforms and Wraithguard)."
+                }
+            ]
+        },
+        "fire-prism": {
+            "name": "Fire Prism",
+            "type": "AV",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Prism Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP4+/AT2+",
+                            "range": 60
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Lance",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "jetbike": {
+            "name": "Jetbikes",
+            "type": "INF",
+            "speed": 35,
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Twin Shuriken Catapults",
+                    "modes": [
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Mounted",
+                    "description": null
+                },
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "vyper": {
+            "name": "Vyper",
+            "type": "LV",
+            "speed": 35,
+            "armour": 4,
+            "cc": 6,
+            "ff": 5,
+            "weapons": [
+                {
+                    "name": "Scatter Laser",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT5+",
+                            "range": 30
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Skimmer",
+                    "description": null
+                }
+            ]
+        },
+        "nightwing": {
+            "name": "Nightwing Interceptor",
+            "type": "AC",
+            "speed": "Fighter",
+            "armour": 4,
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Twin Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP4+/AA5+",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Twin Bright Lance",
+                    "modes": [
+                        {
+                            "firepower": "AT4+/AA5+",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                },
+                                {
+                                    "name": "Lance",
+                                    "description": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "phantom": {
+            "name": "Phantom Titan",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 3,
+            "ff": 3,
+            "weapons": [
+                {
+                    "name": "Titan Pulsar",
+                    "modes": [
+                        {
+                            "firepower": "2× MW2+",
+                            "range": 75,
+                            "specialRules": [
+                                {
+                                    "name": "TK",
+                                    "description": "Titan Killer"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Titan Power Fist",
+                    "modes": [
+                        {
+                            "firepower": "6× AP4+/AT4+",
+                            "range": 30
+                        },
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+3)",
+                                    "description": "Extra Attacks (+3)"
+                                }
+                            ]
+                        },
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+2)",
+                                    "description": "Extra Attacks (+2)"
+                                },
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Twin Eldar Missile Launcher",
+                    "modes": [
+                        {
+                            "firepower": "AP4+/AT5+/AA5+",
+                            "range": 45
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 6",
+                    "description": null
+                },
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Holofield",
+                    "description": null
+                },
+                {
+                    "name": "Leader",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": "May step over units and pieces of terrain that are lower than the unit’s knees and less than 2cm wide."
+                }
+            ]
+        },
+        "phoenix-bomber": {
+            "name": "Phoenix Bomber",
+            "type": "AC",
+            "speed": "Fighter-Bomber",
+            "armour": 5,
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Twin Shuriken Cannon",
+                    "modes": [
+                        {
+                            "firepower": "AP4+/AA5+",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Pulse Laser",
+                    "modes": [
+                        {
+                            "firepower": "2× AT4+",
+                            "range": 45,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Night Spinner",
+                    "modes": [
+                        {
+                            "firepower": "1BP",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                },
+                                {
+                                    "name": "D",
+                                    "description": "Disrupt"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                }
+            ]
+        },
+        "revenant": {
+            "name": "Revenant Titan",
+            "type": "WE",
+            "speed": 35,
+            "armour": 5,
+            "cc": 4,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Revenant Pulse Laser",
+                    "modes": [
+                        {
+                            "firepower": "2× MW3+",
+                            "range": 45
+                        }
+                    ]
+                },
+                {
+                    "name": "Eldar Missile Launcher",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT6+/AA6+",
+                            "range": 45
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 3",
+                    "description": null
+                },
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Holofield",
+                    "description": null
+                },
+                {
+                    "name": "Jump Packs",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": "May step over units and pieces of terrain that are lower than the unit’s knees and less than 2cm wide."
+                }
+            ]
+        },
+        "wraithship": {
+            "name": "Wraithship",
+            "type": "SC",
+            "speed": "n/a",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Orbital Bombardment",
+                    "modes": [
+                        {
+                            "firepower": "4BP",
+                            "range": "n/a",
+                            "specialRules": [
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Pin-Point Attack",
+                    "modes": [
+                        {
+                            "firepower": "MW2+",
+                            "range": "n/a",
+                            "specialRules": [
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": []
+        },
+        "dragonship": {
+            "name": "Dragonship",
+            "type": "SC",
+            "speed": "n/a",
+            "armour": "n/a",
+            "cc": "n/a",
+            "ff": "n/a",
+            "weapons": [
+                {
+                    "name": "Orbital Bombardment",
+                    "modes": [
+                        {
+                            "firepower": "8BP",
+                            "range": "n/a",
+                            "specialRules": [
+                                {
+                                    "name": "MW",
+                                    "description": "Macro-weapon"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Pin-Point Attacks",
+                    "modes": [
+                        {
+                            "firepower": "2× MW2+",
+                            "range": "n/a",
+                            "specialRules": [
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Transport",
+                    "description": "May transport twelve Vampire Raiders and the units being carried on them."
+                }
+            ]
+        },
+        "vampire-raider": {
+            "name": "Vampire Raider",
+            "type": "AC/WE",
+            "speed": "Bomber",
+            "armour": 5,
+            "cc": 6,
+            "ff": 4,
+            "weapons": [
+                {
+                    "name": "Pulse Laser",
+                    "modes": [
+                        {
+                            "firepower": "2× AT4+",
+                            "range": 45,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Scatter Laser",
+                    "modes": [
+                        {
+                            "firepower": "AP5+/AT5+/AA5+",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "FxF",
+                                    "description": "Fixed Forward"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 2",
+                    "description": null
+                },
+                {
+                    "name": "Planetfall",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Transport",
+                    "description": "May transport eight infantry units without Mounted. Wraithguard count as two units each."
+                }
+            ]
+        },
+        "warlock-titan": {
+            "name": "Warlock Titan",
+            "type": "WE",
+            "speed": 25,
+            "armour": 5,
+            "cc": 3,
+            "ff": 3,
+            "weapons": [
+                {
+                    "name": "Psychic Lance",
+                    "modes": [
+                        {
+                            "firepower": "3BP",
+                            "range": 30,
+                            "specialRules": [
+                                {
+                                    "name": "D",
+                                    "description": "Disrupt"
+                                },
+                                {
+                                    "name": "IC",
+                                    "description": "Ignores Cover"
+                                },
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        },
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+2)",
+                                    "description": "Extra Attacks (+2)"
+                                },
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Titan Pulsar",
+                    "modes": [
+                        {
+                            "firepower": "2× MW2+",
+                            "range": 75,
+                            "specialRules": [
+                                {
+                                    "name": "TK",
+                                    "description": "Titan Killer"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Titan Power Fist",
+                    "modes": [
+                        {
+                            "firepower": "6× AP4+/AT4+",
+                            "range": 30
+                        },
+                        {
+                            "firepower": "Small Arms",
+                            "range": 15,
+                            "specialRules": [
+                                {
+                                    "name": "EA(+3)",
+                                    "description": "Extra Attacks (+3)"
+                                }
+                            ]
+                        },
+                        {
+                            "firepower": "Assault Weapons",
+                            "specialRules": [
+                                {
+                                    "name": "EA(+2)",
+                                    "description": "Extra Attacks (+2)"
+                                },
+                                {
+                                    "name": "TK(D3)",
+                                    "description": "Titan Killer (D3)"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Twin Eldar Missile Launcher",
+                    "modes": [
+                        {
+                            "firepower": "AP4+/AT5+/AA5+",
+                            "range": 45
+                        }
+                    ]
+                }
+            ],
+            "specialRules": [
+                {
+                    "name": "Damage Capacity 6",
+                    "description": null
+                },
+                {
+                    "name": "Farsight",
+                    "description": null
+                },
+                {
+                    "name": "Fearless",
+                    "description": null
+                },
+                {
+                    "name": "Holofield",
+                    "description": null
+                },
+                {
+                    "name": "Inspiring",
+                    "description": null
+                },
+                {
+                    "name": "Leader",
+                    "description": null
+                },
+                {
+                    "name": "Reinforced Armour",
+                    "description": null
+                },
+                {
+                    "name": "Walker",
+                    "description": "May step over units and pieces of terrain that are lower than the unit’s knees and less than 2cm wide."
+                }
+            ]
+        }
+    }
+}

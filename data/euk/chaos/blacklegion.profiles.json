@@ -1,0 +1,699 @@
+{
+  "units": {
+    "bl-warlord": {
+      "name": "Chaos Space Marine Warlord",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Daemon Weapon", "range": "Base Contact", "firepower": "Assault Wpn, MW, EA (+1)" }
+      ],
+      "specialRules": ["Invulnerable Save", "Supreme Commander"]
+    },
+    "bl-lord": {
+      "name": "Chaos Space Marine Lord",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Daemon Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": ["Invulnerable Save", "Commander", "Leader", "Lord has Daemon Weapon, Sorcerer has Warp Bolt"]
+    },
+    "bl-champion": {
+      "name": "Chaos Space Marine Champion",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Daemonic Artefact", "range": "Base Contact", "firepower": "Assault Wpns, EA (+1), First Str" },
+        { "name": "Daemonic Bolt", "range": "15cm", "firepower": "Small Arms, EA (+1), First Str" }
+      ],
+      "specialRules": [
+        "Augment Summoning (2D3)",
+        "Invulnerable Save",
+        "Khorne, Nurgle and Undivided have Daemonic Artefact; Tzeentch and Slaanesh have Daemonic Bolt",
+        "Sacrifice to gain Augment Summoning (6)"
+      ]
+    },
+    "bl-icon-bearer": {
+      "name": "Chaos Space Marine Icon Bearer",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [],
+      "specialRules": ["Daemonic Focus", "Invulnerable Save", "Leader"]
+    },
+    "bl-daemon-prince": {
+      "name": "Daemon Prince",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport",
+        "May have wings for speed 30cm, Armour 4+"
+      ]
+    },
+    "bl-daemon-prince-winged": {
+      "name": "Daemon Prince with Wings",
+      "type": "INF",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": ["Commander", "Fearless", "Leader", "Reinforced Armour", "Teleport"]
+    },
+    "bl-daemon-prince-supreme": {
+      "name": "Daemon Prince (Supreme Commander)",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Supreme Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport",
+        "May have wings for speed 30cm, Armour 4+"
+      ]
+    },
+    "bl-daemon-prince-supreme-winged": {
+      "name": "Daemon Prince with Wings (Supreme Commander)",
+      "type": "INF",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": ["Supreme Commander", "Fearless", "Leader", "Reinforced Armour", "Teleport"]
+    },
+    "bl-chaos-marine": {
+      "name": "Chaos Space Marine",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": []
+    },
+    "bl-bike": {
+      "name": "Chaos Space Marine Bikes",
+      "type": "INF",
+      "speed": "35cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Chainswords", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["Mounted"]
+    },
+    "bl-terminator": {
+      "name": "Chaos Space Marine Terminators",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Combi-Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Power Weapons", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" },
+        { "name": "2 × Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+" }
+      ],
+      "specialRules": ["Reinforced Armour", "Thick Rear Armour"]
+    },
+    "bl-chosen": {
+      "name": "Chaos Space Marine Chosen",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": ["Scouts"]
+    },
+    "bl-havoc": {
+      "name": "Chaos Space Marine Havocs",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "5+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "2 × Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": []
+    },
+    "bl-berzerker": {
+      "name": "Berzerkers",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "2+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "Bolt Pistols", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Chainaxes", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["Fearless"]
+    },
+    "bl-noise-marine": {
+      "name": "Noise Marines",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Sonic Blasters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Blast Master", "range": "30cm", "firepower": "AP5+/AT6+, Disrupt" }
+      ],
+      "specialRules": ["Fearless"]
+    },
+    "bl-plague-marine": {
+      "name": "Plague Marines",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Plague Knives", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["Fearless"]
+    },
+    "bl-thousand-son": {
+      "name": "Thousand Sons",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "5+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" }
+      ],
+      "specialRules": ["Fearless", "Reinforced Armour"]
+    },
+    "bl-raptor": {
+      "name": "Chaos Raptors",
+      "type": "INF",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Melta Weapons", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Chainswords", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["Jump Packs"]
+    },
+    "bl-obliterator": {
+      "name": "Chaos Obliterators",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "3 × Body Weapons", "range": "45cm", "firepower": "AP5+/AT5+/AA6+" }
+      ],
+      "specialRules": ["Fearless", "Reinforced Armour", "Teleport", "Thick Rear Armour"]
+    },
+    "bl-dreadnought": {
+      "name": "Chaos Dreadnought",
+      "type": "AV",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Power Fist", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" },
+        { "name": "Twin Autocannons", "range": "45cm", "firepower": "AP4+/AT5+" }
+      ],
+      "specialRules": ["Fearless", "Walker"]
+    },
+    "bl-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "speed": "30cm",
+      "armour": "5+",
+      "cc": "6+",
+      "ff": "6+",
+      "weapons": [
+        { "name": "Twin Bolters", "range": "15cm", "firepower": "Small Arms" }
+      ],
+      "specialRules": [
+        "Transport (up to two: Berzerkers, Chosen, Chaos Space Marines, Chaos Space Marine Havocs, Noise Marines, Plague Marines, Thousand Sons)"
+      ]
+    },
+    "bl-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "2 × Heavy Bolter", "range": "30cm", "firepower": "AP5+" },
+        { "name": "Twin Lascannons", "range": "45cm", "firepower": "AT4+" }
+      ],
+      "specialRules": []
+    },
+    "bl-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "speed": "25cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Twin Heavy Bolters", "range": "30cm", "firepower": "AP4+" },
+        { "name": "2 × Twin Lascannons", "range": "45cm", "firepower": "AT4+" }
+      ],
+      "specialRules": [
+        "Reinforced Armour",
+        "Thick Rear Armour",
+        "Transport (one Chaos Terminator or up to two: Berzerkers, Chaos Space Marines, Chosen, Chaos Space Marine Havocs, Noise Marines, Plague Marines, Thousand Sons)"
+      ]
+    },
+    "bl-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "speed": "25cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Demolisher Cannon", "range": "30cm", "firepower": "AP3+/AT4+, Ignore Cover" }
+      ],
+      "specialRules": ["Walker"]
+    },
+    "bl-defiler": {
+      "name": "Chaos Defiler",
+      "type": "AV",
+      "speed": "20cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Battlecannon", "range": "75cm", "firepower": "AP4+/AT4+" },
+        { "name": "Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+" },
+        { "name": "Twin Heavy Flamers", "range": "15cm", "firepower": "AP3+, Ignore Cover" },
+        { "name": "Twin Heavy Flamers", "range": "15cm", "firepower": "Small Arms, Ignore Cover" },
+        { "name": "Battle Claws", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" }
+      ],
+      "specialRules": ["Fearless", "Infiltrator", "Invulnerable Save", "Walker"]
+    },
+    "bl-decimator": {
+      "name": "Chaos Decimator",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Decimator Cannon", "range": "45cm", "firepower": "3BP, MW, Ignore Cover, FF Arc" },
+        { "name": "2 × Twin Reaper Autocannons", "range": "30cm", "firepower": "AP3+/AT5+, R Arc" },
+        { "name": "2 × Twin Reaper Autocannons", "range": "30cm", "firepower": "AP3+/AT5+, L Arc" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Dam Cap: 3",
+        "Crit: Destroyed, models within 5cm hit on 6+"
+      ]
+    },
+    "bl-death-wheel": {
+      "name": "Chaos Death Wheel",
+      "type": "WE",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "5+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Battlecannon", "range": "75cm", "firepower": "AP4+/AT4+, R Arc" },
+        { "name": "2 × Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+, R Arc" },
+        { "name": "Battlecannon", "range": "75cm", "firepower": "AP4+/AT4+, L Arc" },
+        { "name": "2 × Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+, L Arc" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Dam Cap: 4",
+        "Void Shields: 2",
+        "Crit: Destroyed, rolls 3D6cm in random direction, models contacted hit on 4+"
+      ]
+    },
+    "bl-feral-titan": {
+      "name": "Chaos Feral Titan",
+      "type": "WE",
+      "speed": "30cm",
+      "armour": "5+",
+      "cc": "4+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "Battle Head", "range": "15cm", "firepower": "Small Arms, EA (+2), FF Arc" },
+        { "name": "Hellmouth", "range": "30cm", "firepower": "3BP, Ignore Cover, FF Arc" },
+        { "name": "Death Storm", "range": "45cm", "firepower": "4 × AP4+/AT4+, F Arc" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Walker",
+        "May step over units and terrain lower than knees and 2cm across.",
+        "Dam Cap: 3",
+        "Void Shields: 2",
+        "Crit: +1 dam, staggers D6cm in random direction, models contacted hit on 6+"
+      ]
+    },
+    "bl-ravager-titan": {
+      "name": "Chaos Ravager Titan",
+      "type": "WE",
+      "speed": "20cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Battle Head", "range": "15cm", "firepower": "Small Arms, EA (+2), FF Arc" },
+        { "name": "Doom Burner", "range": "45cm", "firepower": "MW2+, TK (D3), Ignore Cover, FF Arc" },
+        { "name": "2 × Death Storm", "range": "45cm", "firepower": "4 × AP4+/AT4+, F Arc" },
+        { "name": "Tail", "range": "75cm", "firepower": "AP4+/AT4+" },
+        { "name": "Tail", "range": "15cm", "firepower": "Small Arms, EA (+1)" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Walker",
+        "May step over units and terrain lower than knees and 2cm across.",
+        "Dam Cap: 6",
+        "Void Shields: 4",
+        "Crit: Roll a D6 every turn: on 1 destroyed, units within 5cm hit on 5+, on 2-3 +1 dam, on 4-6 repaired no further trouble."
+      ]
+    },
+    "bl-banelord-titan": {
+      "name": "Chaos Banelord Titan",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "2+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Battle Head", "range": "15cm", "firepower": "Small Arms, EA (+2), FF Arc" },
+        { "name": "Doom Fist", "range": "45cm", "firepower": "4 × AP4+/AT4+, F Arc" },
+        { "name": "Doom Fist", "range": "Base Contact", "firepower": "Assault Wpn, TK (D3), EA (+2), F Arc" },
+        { "name": "6 × Havoc Missile", "range": "60cm", "firepower": "2BP, Indirect Fire, Single Shot, F Arc" },
+        { "name": "Hellstrike Cannon", "range": "60cm", "firepower": "3BP, MW, Ignore Cover, F Arc" },
+        { "name": "Tail", "range": "75cm", "firepower": "AP4+/AT4+" },
+        { "name": "Tail", "range": "15cm", "firepower": "Small Arms, EA (+1)" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Thick Rear Armour",
+        "Walker",
+        "May step over units and terrain lower than knees and 2cm across.",
+        "Dam Cap: 8",
+        "Void Shields: 6",
+        "Crit: +1 dam, rampages 3D6cm in random direction, models contacted hit on 4+"
+      ]
+    },
+    "bl-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "speed": "Fighter",
+      "armour": "6+",
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "2 × Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+/AA6+, FF Arc" }
+      ],
+      "specialRules": []
+    },
+    "bl-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "speed": "Fighter Bomber",
+      "armour": "5+",
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Incendiary Bombs", "range": "15cm", "firepower": "2BP, Ignore Cover, FF Arc" },
+        { "name": "Twin Lascannons", "range": "30cm", "firepower": "AT4+/AA4+, FF Arc" },
+        { "name": "Havoc Launcher", "range": "45cm", "firepower": "AP5+/AT6+, FF Arc" }
+      ],
+      "specialRules": []
+    },
+    "bl-devastation-cruiser": {
+      "name": "Chaos Devastation Class Cruiser",
+      "type": "SC",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Pin-point Attack", "range": "n/a", "firepower": "MW2+, TK (D3)" },
+        { "name": "Orbital Bombardment", "range": "n/a", "firepower": "3BP, MW" }
+      ],
+      "specialRules": ["May carry up to twenty units to deploy in Dreadclaws"]
+    },
+    "bl-despoiler-battleship": {
+      "name": "Chaos Despoiler Class Battleship",
+      "type": "SC",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "3 × Pin-point Attack", "range": "n/a", "firepower": "MW2+, TK (D3)" },
+        { "name": "Orbital Bombardment", "range": "n/a", "firepower": "3BP, MW" }
+      ],
+      "specialRules": ["May carry up to forty units to deploy in Dreadclaws", "Slow and Steady"]
+    },
+    "bl-bloodthirster": {
+      "name": "Bloodthirster – Greater Daemon of Khorne",
+      "type": "WE",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": null,
+      "weapons": [
+        { "name": "Axe of Khorne", "range": "Base Contact", "firepower": "Assault Wpn, TK (1), EA (+2)" },
+        { "name": "Whip", "range": "Base Contact", "firepower": "Assault Wpn, TK (1), EA (+1)" }
+      ],
+      "specialRules": [
+        "Daemonic Focus",
+        "Fearless",
+        "Inspiring",
+        "Invulnerable Save",
+        "Jump Pack",
+        "Reinforced Armour",
+        "Walker",
+        "Summoning Cost (8)",
+        "Dam Cap: 3",
+        "Crit: Destroyed, daemons within 5cm destroyed on 6+"
+      ]
+    },
+    "bl-great-unclean-one": {
+      "name": "Great Unclean One – Greater Daemon of Nurgle",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Nurgling Swarms", "range": "Base Contact", "firepower": "Assault Wpn, EA (+1)" },
+        { "name": "Stream of Corruption", "range": "15cm", "firepower": "3BP, Ignore Cover" },
+        { "name": "Stream of Corruption", "range": "15cm", "firepower": "Small Arms, Ignore Cover, EA (+1)" }
+      ],
+      "specialRules": [
+        "Daemonic Focus",
+        "Fearless",
+        "Inspiring",
+        "Invulnerable Save",
+        "Reinforced Armour",
+        "Walker",
+        "Summoning Cost (8)",
+        "Dam Cap: 4",
+        "Crit: Destroyed, daemons within 5cm destroyed on 6+"
+      ]
+    },
+    "bl-keeper-of-secrets": {
+      "name": "Keeper of Secrets – Greater Daemon of Slaanesh",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Lash of Torment", "range": "Base Contact", "firepower": "Assault Wpn, MW, EA (+1), First Strike" },
+        { "name": "Gaze of Slaanesh", "range": "30cm", "firepower": "3 × MW4+" },
+        { "name": "Gaze of Slaanesh", "range": "15cm", "firepower": "Small Arms, MW, EA (+1), First Strike" }
+      ],
+      "specialRules": [
+        "Daemonic Focus",
+        "Fearless",
+        "Inspiring",
+        "Invulnerable Save",
+        "Reinforced Armour",
+        "Walker",
+        "Summoning Cost (8)",
+        "Dam Cap: 3",
+        "Crit: Destroyed, daemons within 5cm destroyed on 6+"
+      ]
+    },
+    "bl-lord-of-change": {
+      "name": "Lord of Change – Greater Daemon of Tzeentch",
+      "type": "WE",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "5+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Bedlam Staff", "range": "Base Contact", "firepower": "Assault Wpn, MW, EA (+1)" },
+        { "name": "Withering Gaze", "range": "45cm", "firepower": "2 × MW3+" },
+        { "name": "Withering Gaze", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Daemonic Focus",
+        "Fearless",
+        "Inspiring",
+        "Invulnerable Save",
+        "Jump Pack",
+        "Reinforced Armour",
+        "Walker",
+        "Summoning Cost (8)",
+        "Dam Cap: 3",
+        "Crit: Destroyed, daemons within 5cm destroyed on 6+"
+      ]
+    },
+    "bl-daemonic-beasts": {
+      "name": "Daemonic Beasts – Lesser Daemons",
+      "type": "INF",
+      "speed": "20cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": null,
+      "weapons": [
+        { "name": "Claws and Fangs", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["Infiltrators", "Invulnerable Save", "Summoning Cost (1)"]
+    },
+    "bl-bloodletters": {
+      "name": "Bloodletters – Lesser Daemons of Khorne",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": null,
+      "weapons": [
+        { "name": "Hellblades", "range": "Base Contact", "firepower": "Assault Wpns, EA (+1)" }
+      ],
+      "specialRules": ["Invulnerable Save", "Summoning Cost (1)"]
+    },
+    "bl-daemonettes": {
+      "name": "Daemonettes – Lesser Daemons of Slaanesh",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": null,
+      "weapons": [
+        { "name": "Daemonic Claws", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": ["First Strike", "Invulnerable Save", "Summoning Cost (1)"]
+    },
+    "bl-flamers": {
+      "name": "Flamers – Lesser Daemons of Tzeentch",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "5+",
+      "cc": "5+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Flames of Tzeentch", "range": "15cm", "firepower": "Small Arms" }
+      ],
+      "specialRules": ["Invulnerable Save", "Summoning Cost (1)"]
+    },
+    "bl-plague-bearers": {
+      "name": "Plague Bearers – Lesser Daemons of Nurgle",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "4+",
+      "ff": "6+",
+      "weapons": [
+        { "name": "Plague Swords", "range": "Base Contact", "firepower": "Assault Wpns" },
+        { "name": "Cloud of Flies", "range": "15cm", "firepower": "Small Arms" }
+      ],
+      "specialRules": ["Invulnerable Save", "Summoning Cost (1)"]
+    }
+  },
+  "specialRules": [
+    {
+      "name": "Summoned Units",
+      "description": "Formations that purchase the Daemonic Pact upgrade, or units with this ability, allow the Chaos player to summon daemons to the battlefield. To summon Daemons the player must also have a Daemonic pool from which to summon. This pool contains two sections, one for lesser daemons and one for greater daemons and is not faction specific. The size of such pools must be visible to all players at all times and it is suggested that either tokens or dice are used to indicate the size of each pool available. As daemons are summoned the pool must be changed to reflect its current size. To summon daemons the Chaos player chooses a formation with a daemonic pact and declares its intention to summon before any action roll is made. The player then rolls 2D3 to generate the number of summoning points available for this formation. The number of points required to summon each type of daemonic unit will be noted on its data sheet. The formation may then summon daemons up to the number of summoning points generated, up to the number of daemons left in the daemonic pool. Any points not used are lost. The faction (must be noted at list creation) of the summoning formation determines what type of daemons may be summoned: Khorne: Daemonic Beasts, Bloodthirster, Bloodletters. Nurgle: Daemonic Beasts, Great Unclean One, Plaguebearers. Slaanesh: Daemonic Beasts, Keeper of Secrets, Daemonettes. Tzeentch: Daemonic Beasts, Lord of Change, Flamers. Undivided: Daemonic Beasts, Any other Lesser Daemon for twice the usual summoning points, Any Greater Daemon. Players may only have one greater daemon for a given faction on the table at a time. While an undivided unit may summon daemons from any god, they can only have units from one god at any given time – they can't mix and match. Summoned units must be set up within 5cm of a non-summoned unit in the summoning formation. They cannot be placed in enemy zones of control or impassable terrain. Summoned units become part of the summoning formation for all rules purposes as long as they remain on the battlefield. Summoned units do not cause blast markers when they are destroyed, however daemonic units killed in an assault count towards the number of units killed when calculating the modifiers for assault resolution. Summoned units that are destroyed are removed from play and the summoning cost of each unit is lost from the player's daemonic pool. Summoned units remain in play until the end phase of the turn in which they were summoned. After all formations have attempted to rally any summoned units are removed from play and returned to the daemonic pool. This may cause the formation to break as it may now have equal or more blast markers than its number of units. Greater Daemons returned to the Greater daemon pool keep any damage points taken and do not heal these points while off board. When summoned subsequently they maintain this damage. When a formation breaks all of its summoned units are destroyed. When calculating victory points, the Lesser Daemon pool scores half points if the pool has less than or equal to half (round up) its original number of daemons remaining. The Lesser Daemon pool scores full points if the pool has less than or equal to a quarter (round up) its daemons remaining. Treat Greater Daemons as war engines for the purpose of calculating victory points."
+    },
+    {
+      "name": "Favour of the Gods",
+      "description": "In the strategy phase of each turn if the Black Legion player rolls a 6 they are rewarded with 1D3 lesser daemons to add to the lesser daemon pool, however, if they roll a 1 then they lose 1D3 lesser daemons from the lesser daemon pool."
+    },
+    {
+      "name": "Augment Summoning",
+      "description": "Units with the augment summoning ability add to the dice roll when their formation summons daemons. For example a unit with Augment Summoning (2D3) would give its formation 4D3 summoning points when it summons daemons and a unit with Augment Summoning (6) would give its formation 2D3 + 6 summoning points."
+    },
+    {
+      "name": "Daemonic Focus",
+      "description": "Any formation with a unit with the daemonic focus ability may elect to keep any or all summoned units in play in the end phase. Broken formations may not use this ability as any daemons summoned by this formation are lost when the formation breaks."
+    },
+    {
+      "name": "Dreadclaws",
+      "description": "Dreadclaws allow a chaos formation to enter play using the planetfall rules if a spaceship has been purchased to carry them. Units in a formation with Dreadclaws deploy using the planetfall rules but do not roll for scatter. Place the first unit within 15cm of the pre-plotted drop zone co-ordinates and place all other units in the formation within 15cm of this unit and in coherency. Units may not be placed in impassable terrain or enemy zones of control. The following may be deployed in Dreadclaws: Berzerkers, Chaos Dreadnoughts, Chaos Space Marine Havocs, Noise Marines, Plague Marines, Chaos Space Marine Chosen, Chaos Space Marines and Thousand Sons."
+    },
+    {
+      "name": "Chaos Lords",
+      "description": "Chaos Space Marine Lord Characters may only be added to core units within a formation. They may not be added to any upgrade units purchased for a formation."
+    }
+  ]
+}

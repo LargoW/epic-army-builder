@@ -1,0 +1,1550 @@
+{
+  "schema": 0,
+  "ruleset": "epic-uk",
+  "lang": "en",
+  "id": "euk/chaos/blacklegion",
+  "name": "Black Legion",
+  "faction": "Chaos Space Marines",
+  "version": "210826",
+  "source": {
+    "file": "Black Legion Quick Ref 210826.pdf",
+    "version": "210826"
+  },
+  "strategy": 4,
+  "initiative": [
+    {
+      "formations": [
+        "tag:navy"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
+  ],
+  "pools": [
+    {
+      "id": "lesser",
+      "name": "Lesser Daemon Pool",
+      "paid": [
+        "f-lesser-daemon-pool"
+      ],
+      "free": [
+        {
+          "upgrade": "u-bl-daemonic-pact",
+          "label": "Daemonic Pact"
+        }
+      ]
+    },
+    {
+      "id": "greater",
+      "name": "Greater Daemon Pool",
+      "paid": [
+        "f-greater-daemon-pool"
+      ],
+      "free": []
+    }
+  ],
+  "units": {
+    "bl-warlord": {
+      "name": "Chaos Space Marine Warlord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "bl-lord": {
+      "name": "Chaos Space Marine Lord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "bl-champion": {
+      "name": "Chaos Space Marine Champion",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "bl-icon-bearer": {
+      "name": "Chaos Space Marine Icon Bearer",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "bl-daemon-prince": {
+      "name": "Daemon Prince",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-daemon-prince-winged": {
+      "name": "Daemon Prince with Wings",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-daemon-prince-supreme": {
+      "name": "Daemon Prince (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-daemon-prince-supreme-winged": {
+      "name": "Daemon Prince with Wings (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-chaos-marine": {
+      "name": "Chaos Space Marine",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-bike": {
+      "name": "Chaos Space Marine Bikes",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-terminator": {
+      "name": "Chaos Space Marine Terminators",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-chosen": {
+      "name": "Chaos Space Marine Chosen",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-havoc": {
+      "name": "Chaos Space Marine Havocs",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-berzerker": {
+      "name": "Berzerkers",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-noise-marine": {
+      "name": "Noise Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-plague-marine": {
+      "name": "Plague Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-thousand-son": {
+      "name": "Thousand Sons",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-raptor": {
+      "name": "Chaos Raptors",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-obliterator": {
+      "name": "Chaos Obliterators",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "bl-dreadnought": {
+      "name": "Chaos Dreadnought",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-defiler": {
+      "name": "Chaos Defiler",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "bl-decimator": {
+      "name": "Chaos Decimator",
+      "type": "WE",
+      "from": "darkmechanicus.json"
+    },
+    "bl-death-wheel": {
+      "name": "Chaos Death Wheel",
+      "type": "WE",
+      "from": "darkmechanicus.json"
+    },
+    "bl-feral-titan": {
+      "name": "Chaos Feral Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "bl-ravager-titan": {
+      "name": "Chaos Ravager Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "bl-banelord-titan": {
+      "name": "Chaos Banelord Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "bl-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "bl-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "bl-devastation-cruiser": {
+      "name": "Chaos Devastation Class Cruiser",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "bl-despoiler-battleship": {
+      "name": "Chaos Despoiler Class Battleship",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "bl-bloodthirster": {
+      "name": "Bloodthirster – Greater Daemon of Khorne",
+      "type": "WE",
+      "from": "daemons.json"
+    },
+    "bl-great-unclean-one": {
+      "name": "Great Unclean One – Greater Daemon of Nurgle",
+      "type": "WE",
+      "from": "daemons.json"
+    },
+    "bl-keeper-of-secrets": {
+      "name": "Keeper of Secrets – Greater Daemon of Slaanesh",
+      "type": "WE",
+      "from": "daemons.json"
+    },
+    "bl-lord-of-change": {
+      "name": "Lord of Change – Greater Daemon of Tzeentch",
+      "type": "WE",
+      "from": "daemons.json"
+    },
+    "bl-daemonic-beasts": {
+      "name": "Daemonic Beasts – Lesser Daemons",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "bl-bloodletters": {
+      "name": "Bloodletters – Lesser Daemons of Khorne",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "bl-daemonettes": {
+      "name": "Daemonettes – Lesser Daemons of Slaanesh",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "bl-flamers": {
+      "name": "Flamers – Lesser Daemons of Tzeentch",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "bl-plague-bearers": {
+      "name": "Plague Bearers – Lesser Daemons of Nurgle",
+      "type": "INF",
+      "from": "daemons.json"
+    }
+  },
+  "sections": [
+    {
+      "id": "core",
+      "name": "Black Legion Core Formations",
+      "formations": [
+        "f-bl-retinue",
+        "f-bl-armoured-company"
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "Black Legion Elite Formations",
+      "description": "Up to one for each Black Legion Retinue taken",
+      "formations": [
+        "f-bl-terminators",
+        "f-bl-chosen"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Black Legion Support Formations",
+      "description": "Up to two for each Black Legion core formation taken",
+      "formations": [
+        "f-bl-bike-company",
+        "f-bl-havocs",
+        "f-bl-defiler-assault-pack",
+        "f-bl-raptor-cult"
+      ]
+    },
+    {
+      "id": "titans",
+      "name": "Aircraft, Spacecraft, War Engines and Titans",
+      "formations": [
+        "f-bl-hellblade-flight",
+        "f-bl-helltalon-flight",
+        "f-bl-spacecraft",
+        "f-bl-decimators",
+        "f-bl-death-wheels",
+        "f-bl-feral-titan",
+        "f-bl-ravager-titan",
+        "f-bl-banelord-titan"
+      ]
+    },
+    {
+      "id": "daemons",
+      "name": "Daemons of Chaos",
+      "formations": [
+        "f-lesser-daemon-pool",
+        "f-greater-daemon-pool"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "id": "f-bl-retinue",
+      "name": "Black Legion Retinue",
+      "pts": 275,
+      "tags": [
+        "core",
+        "retinue"
+      ],
+      "units": [
+        {
+          "unit": "bl-lord",
+          "count": 1
+        },
+        {
+          "unit": "bl-chaos-marine",
+          "count": 8
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and eight Chaos Space Marine units",
+      "upgrades": [
+        "u-bl-warlord",
+        "u-bl-champion",
+        "u-bl-land-raiders",
+        "u-bl-vindicators",
+        "u-bl-cult-marines",
+        "u-bl-daemon-prince",
+        "u-bl-daemonic-pact",
+        "u-bl-defilers",
+        "u-bl-dreadclaws",
+        "u-bl-dreadnoughts",
+        "u-bl-havocs",
+        "u-bl-icon-bearer",
+        "u-bl-obliterators",
+        "u-bl-rhinos"
+      ]
+    },
+    {
+      "id": "f-bl-armoured-company",
+      "name": "Armoured Company",
+      "pts": 175,
+      "tags": [
+        "core"
+      ],
+      "units": [
+        {
+          "unit": "bl-predator",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Predators",
+      "upgrades": [
+        "u-bl-armoured-predators",
+        "u-bl-armoured-land-raiders",
+        "u-bl-vindicators",
+        "u-bl-defilers"
+      ]
+    },
+    {
+      "id": "f-bl-terminators",
+      "name": "Chaos Space Marine Terminators",
+      "pts": 225,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "bl-lord",
+          "count": 1
+        },
+        {
+          "unit": "bl-terminator",
+          "count": 4
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and four Chaos Space Marine Terminator units",
+      "upgrades": [
+        "u-bl-warlord",
+        "u-bl-champion",
+        "u-bl-daemonic-pact",
+        "u-bl-daemon-prince",
+        "u-bl-dreadnoughts",
+        "u-bl-defilers",
+        "u-bl-icon-bearer",
+        "u-bl-land-raiders",
+        "u-bl-obliterators",
+        "u-bl-terminator-extra",
+        "u-bl-teleport"
+      ]
+    },
+    {
+      "id": "f-bl-chosen",
+      "name": "Chaos Space Marine Chosen",
+      "pts": 125,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "bl-chosen",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Space Marine Chosen units",
+      "upgrades": [
+        "u-bl-daemonic-pact",
+        "u-bl-dreadclaws",
+        "u-bl-dreadnoughts",
+        "u-bl-rhinos"
+      ]
+    },
+    {
+      "id": "f-bl-bike-company",
+      "name": "Bike Company",
+      "pts": 300,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "bl-lord",
+          "count": 1
+        },
+        {
+          "unit": "bl-bike",
+          "count": 8
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and eight Chaos Space Marine Bike units",
+      "upgrades": [
+        "u-bl-daemonic-pact",
+        "u-bl-icon-bearer",
+        "u-bl-warlord"
+      ]
+    },
+    {
+      "id": "f-bl-havocs",
+      "name": "Chaos Space Marine Havocs",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "bl-lord",
+          "count": 1
+        },
+        {
+          "unit": "bl-havoc",
+          "count": 4
+        },
+        {
+          "unit": "bl-rhino",
+          "count": 2
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character, four Chaos Space Marine Havoc units and two Chaos Space Marine Rhinos",
+      "upgrades": [
+        "u-bl-champion",
+        "u-bl-daemonic-pact",
+        "u-bl-daemon-prince",
+        "u-bl-dreadnoughts",
+        "u-bl-icon-bearer",
+        "u-bl-havoc-land-raiders"
+      ]
+    },
+    {
+      "id": "f-bl-defiler-assault-pack",
+      "name": "Defiler Assault Pack",
+      "pts": 275,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "bl-defiler",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Defilers",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-raptor-cult",
+      "name": "Raptor Cult",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "bl-lord",
+          "count": 1
+        },
+        {
+          "unit": "bl-raptor",
+          "count": 4
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and four Chaos Raptor units",
+      "upgrades": [
+        "u-bl-daemonic-pact",
+        "u-bl-raptor-extra",
+        "u-bl-warlord"
+      ]
+    },
+    {
+      "id": "f-bl-hellblade-flight",
+      "name": "Hellblade Flight",
+      "pts": 200,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "bl-hellblade",
+          "count": 3
+        }
+      ],
+      "unitsText": "Three Chaos Hellblade Fighters",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-helltalon-flight",
+      "name": "Helltalon Flight",
+      "pts": 225,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "bl-helltalon",
+          "count": 2
+        }
+      ],
+      "unitsText": "Two Chaos Helltalon Fighter Bombers",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-spacecraft",
+      "name": "0-1 Spacecraft",
+      "pts": 150,
+      "tags": [
+        "spacecraft",
+        "navy"
+      ],
+      "sizes": [
+        {
+          "id": "devastation",
+          "label": "One Devastation Class Cruiser",
+          "pts": 150,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-devastation-cruiser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "despoiler",
+          "label": "One Despoiler Class Battleship",
+          "pts": 250,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-despoiler-battleship",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "bl-devastation-cruiser",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Devastation Class Cruiser or One Despoiler Class Battleship",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-decimators",
+      "name": "Decimators",
+      "pts": 225,
+      "tags": [
+        "war-engine"
+      ],
+      "sizes": [
+        {
+          "id": "1",
+          "label": "One Chaos Decimator",
+          "pts": 225,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-decimator",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Two Chaos Decimators",
+          "pts": 450,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-decimator",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "Three Chaos Decimators",
+          "pts": 675,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-decimator",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "bl-decimator",
+          "count": 1
+        }
+      ],
+      "unitsText": "One to three Chaos Decimators",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-death-wheels",
+      "name": "Death Wheels",
+      "pts": 275,
+      "tags": [
+        "war-engine"
+      ],
+      "sizes": [
+        {
+          "id": "1",
+          "label": "One Chaos Death Wheel",
+          "pts": 275,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-death-wheel",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Two Chaos Death Wheels",
+          "pts": 550,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-death-wheel",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "Three Chaos Death Wheels",
+          "pts": 825,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "bl-death-wheel",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "bl-death-wheel",
+          "count": 1
+        }
+      ],
+      "unitsText": "One to three Chaos Death Wheels",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-feral-titan",
+      "name": "Feral Titan",
+      "pts": 275,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "bl-feral-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Feral Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-ravager-titan",
+      "name": "Ravager Titan",
+      "pts": 650,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "bl-ravager-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Ravager Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-bl-banelord-titan",
+      "name": "Banelord Titan",
+      "pts": 800,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "bl-banelord-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Banelord Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-lesser-daemon-pool",
+      "name": "Lesser Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Lesser Daemons",
+      "upgrades": [
+        "u-bl-lesser-daemonic-beasts",
+        "u-bl-lesser-bloodletters",
+        "u-bl-lesser-daemonettes",
+        "u-bl-lesser-flamers",
+        "u-bl-lesser-plague-bearers"
+      ]
+    },
+    {
+      "id": "f-greater-daemon-pool",
+      "name": "Greater Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Greater Daemons",
+      "upgrades": [
+        "u-bl-greater-bloodthirster",
+        "u-bl-greater-great-unclean-one",
+        "u-bl-greater-keeper-of-secrets",
+        "u-bl-greater-lord-of-change"
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "u-bl-warlord",
+      "name": "0-1 Warlord",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace one Chaos Space Marine Lord with a Chaos Space Marine Warlord",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-lord",
+              "to": "bl-warlord",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-champion",
+      "name": "Champion",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Champion",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-champion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "One Chaos Space Marine Land Raider (up to eight)",
+          "pts": 75,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Two Chaos Space Marine Land Raiders (up to eight)",
+          "pts": 125,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-land-raider",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-vindicators",
+      "name": "Vindicators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Chaos Space Marine Vindicator (up to three)",
+          "pts": 35,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-vindicator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-cult-marines",
+      "name": "Cult Marines",
+      "variants": [
+        {
+          "id": "khorne",
+          "label": "Four Berzerkers (Khorne)",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-berzerker",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "slaanesh",
+          "label": "Four Noise Marines (Slaanesh)",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-noise-marine",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "nurgle",
+          "label": "Four Plague Marines (Nurgle)",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-plague-marine",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "tzeentch",
+          "label": "Four Thousand Sons (Tzeentch)",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-thousand-son",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-daemon-prince",
+      "name": "Daemon Prince",
+      "variants": [
+        {
+          "id": "prince",
+          "label": "Replace the Chaos Space Marine Lord with a Daemon Prince",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-lord",
+              "to": "bl-daemon-prince",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-winged",
+          "label": "Replace the Chaos Space Marine Lord with a Daemon Prince with Wings",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-lord",
+              "to": "bl-daemon-prince-winged",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme",
+          "label": "Replace the Chaos Space Marine Warlord with a Daemon Prince (Supreme Commander)",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-warlord",
+              "to": "bl-daemon-prince-supreme",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme-winged",
+          "label": "Replace the Chaos Space Marine Warlord with a Daemon Prince with Wings (Supreme Commander)",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-warlord",
+              "to": "bl-daemon-prince-supreme-winged",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-daemonic-pact",
+      "name": "Daemonic Pact",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Pact (adds 1 lesser daemon to the lesser daemon pool)",
+          "pts": 25
+        }
+      ]
+    },
+    {
+      "id": "u-bl-defilers",
+      "name": "Defilers",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Chaos Defiler (up to three)",
+          "pts": 65,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-defiler",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-dreadclaws",
+      "name": "Dreadclaws",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Transport one unit in Dreadclaws",
+          "pts": 5,
+          "perUnit": true,
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "u-bl-dreadnoughts",
+      "name": "Dreadnoughts",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Chaos Dreadnought (up to three)",
+          "pts": 50,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-dreadnought",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-havocs",
+      "name": "Havocs",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Four Chaos Space Marine Havocs",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-havoc",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-icon-bearer",
+      "name": "Icon Bearer",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Icon Bearer",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-icon-bearer",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-obliterators",
+      "name": "Obliterators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Chaos Obliterator (up to three)",
+          "pts": 75,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-obliterator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-rhinos",
+      "name": "Rhinos",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Chaos Space Marine Rhino (up to eight)",
+          "pts": 10,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-rhino",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-teleport",
+      "name": "Teleport",
+      "variants": [
+        {
+          "id": "1",
+          "label": "All Terminators may have Teleport",
+          "pts": 50
+        }
+      ]
+    },
+    {
+      "id": "u-bl-armoured-predators",
+      "name": "Predators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add a Chaos Predator (up to four)",
+          "pts": 50,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-predator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-armoured-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace any number of Chaos Predators with Chaos Land Raiders (+25 each)",
+          "pts": 25,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-predator",
+              "to": "bl-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-terminator-extra",
+      "name": "Terminators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add a Chaos Space Marine Terminator unit (one or two)",
+          "pts": 60,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-terminator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-raptor-extra",
+      "name": "Raptors",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add a Chaos Raptor unit (one to four)",
+          "pts": 35,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-raptor",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-havoc-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace two Chaos Space Marine Rhinos with two Chaos Space Marine Land Raiders",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "bl-rhino",
+              "to": "bl-land-raider",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-lesser-daemonic-beasts",
+      "name": "Daemonic Beasts",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Beasts – Lesser Daemons (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-daemonic-beasts",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-lesser-bloodletters",
+      "name": "Bloodletters",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Bloodletters – Lesser Daemons of Khorne (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-bloodletters",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-lesser-daemonettes",
+      "name": "Daemonettes",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonettes – Lesser Daemons of Slaanesh (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-daemonettes",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-lesser-flamers",
+      "name": "Flamers",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Flamers – Lesser Daemons of Tzeentch (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-flamers",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-lesser-plague-bearers",
+      "name": "Plague Bearers",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Plague Bearers – Lesser Daemons of Nurgle (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-plague-bearers",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-greater-bloodthirster",
+      "name": "Bloodthirster",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Bloodthirster – Greater Daemon of Khorne (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-bloodthirster",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-greater-great-unclean-one",
+      "name": "Great Unclean One",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Great Unclean One – Greater Daemon of Nurgle (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-great-unclean-one",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-greater-keeper-of-secrets",
+      "name": "Keeper of Secrets",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Keeper of Secrets – Greater Daemon of Slaanesh (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-keeper-of-secrets",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-bl-greater-lord-of-change",
+      "name": "Lord of Change",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Lord of Change – Greater Daemon of Tzeentch (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bl-lord-of-change",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "id": "csm-rhino",
+      "vehicle": "bl-rhino",
+      "capacity": 2,
+      "minimum": true,
+      "pts": 10,
+      "appliesTo": [
+        "f-bl-retinue",
+        "f-bl-chosen",
+        "f-bl-havocs"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "bl-terminator",
+          "bl-obliterator",
+          "bl-daemon-prince",
+          "bl-daemon-prince-winged",
+          "bl-daemon-prince-supreme",
+          "bl-daemon-prince-supreme-winged"
+        ],
+        "excludeRules": [
+          "Mounted",
+          "Jump Packs"
+        ]
+      },
+      "rule": "Add up to eight Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible."
+    }
+  ],
+  "formationConstraints": [
+    {
+      "id": "elite-per-retinue",
+      "from": [
+        "tag:elite"
+      ],
+      "forEach": [
+        "tag:retinue"
+      ],
+      "max": 1,
+      "description": "Up to one Elite formation for each Black Legion Retinue taken."
+    },
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2,
+      "description": "Up to two Support formations for each Black Legion core formation taken."
+    },
+    {
+      "id": "titans-navy-share",
+      "from": [
+        "tag:aircraft",
+        "tag:spacecraft",
+        "tag:war-engine"
+      ],
+      "maxShare": [
+        1,
+        3
+      ],
+      "description": "No more than one third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans."
+    },
+    {
+      "id": "spacecraft-limit",
+      "from": [
+        "f-bl-spacecraft"
+      ],
+      "max": 1
+    },
+    {
+      "id": "lesser-daemon-pool-limit",
+      "from": [
+        "f-lesser-daemon-pool"
+      ],
+      "max": 1
+    },
+    {
+      "id": "greater-daemon-pool-limit",
+      "from": [
+        "f-greater-daemon-pool"
+      ],
+      "max": 1
+    }
+  ],
+  "upgradeConstraints": [
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true,
+      "description": "Each different allowed upgrade may be taken once by each formation."
+    },
+    {
+      "id": "formation-max-four",
+      "from": [
+        "*"
+      ],
+      "maxTotal": 4,
+      "perFormation": true,
+      "description": "Up to four allowed upgrades may be taken by each formation."
+    },
+    {
+      "id": "warlord-per-army",
+      "from": [
+        "u-bl-warlord"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Warlord per army."
+    }
+  ]
+}

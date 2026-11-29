@@ -513,6 +513,13 @@
       "version": "090625"
     },
     {
+      "id": "euk/chaos/blacklegion",
+      "ruleset": "euk",
+      "faction": "Chaos",
+      "name": "Black Legion",
+      "version": "210826"
+    },
+    {
       "id": "euk/chaos/ts",
       "ruleset": "euk",
       "faction": "Chaos",
@@ -675,10 +682,31 @@
     },
     {
       "id": "netea/eldar/alaitoc",
-      "ruleset": "netea",
+      "name": "Eldar Alaitoc",
       "faction": "Eldar",
-      "name": "Alaitoc",
-      "version": "1.0.Beta-2"
+      "ruleset": "netea",
+      "version": "1.0"
+    },
+    {
+      "id": "netea/eldar/biel-tan",
+      "name": "Eldar Biel-Tan",
+      "faction": "Eldar",
+      "ruleset": "netea",
+      "version": "1.0"
+    },
+    {
+      "id": "netea/eldar/iyanden",
+      "name": "Eldar Iyanden",
+      "faction": "Eldar",
+      "ruleset": "netea",
+      "version": "1.0"
+    },
+    {
+      "id": "netea/eldar/saim-hann",
+      "name": "Eldar Saim-Hann",
+      "faction": "Eldar",
+      "ruleset": "netea",
+      "version": "1.0"
     }
   ]
 }
