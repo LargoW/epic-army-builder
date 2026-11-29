@@ -17,7 +17,8 @@
                 "tag:aspect",
                 "tag:phantom",
                 "tag:revenant",
-                "tag:warlock"
+                "tag:warlock",
+                "tag:avatar"
             ],
             "value": "1+"
         },
@@ -29,10 +30,6 @@
         }
     ],
     "units": {
-        "avatar": {
-            "name": "Avatar of Khaine",
-            "type": "WE"
-        },
         "farseer": {
             "name": "Farseer",
             "type": "INF"
@@ -55,11 +52,11 @@
         },
         "wraithlord": {
             "name": "Wraithlord",
-            "type": "INF"
+            "type": "AV"
         },
         "wave-serpent": {
             "name": "Wave Serpent",
-            "type": "LV"
+            "type": "AV"
         },
         "rangers": {
             "name": "Rangers",
@@ -179,11 +176,19 @@
         },
         "vampire-raider": {
             "name": "Vampire Raider",
-            "type": "AC"
+            "type": "AC/WE"
         },
         "warlock-titan": {
             "name": "Warlock Titan",
             "type": "WE"
+        },
+        "avatar": {
+            "name": "Avatar of Khaine",
+            "type": "WE"
+        },
+        "wraithgate": {
+            "name": "Wraithgate",
+            "type": "SPECIAL"
         }
     },
     "sections": [
@@ -225,45 +230,12 @@
                 "f-phoenix",
                 "f-revenants",
                 "f-spacecraft",
+                "f-vampire-raider",
                 "f-warlock"
             ]
         }
     ],
     "formations": [
-        {
-            "id": "f-avatar",
-            "name": "Avatar of Khaine",
-            "pts": 0,
-            "tags": [
-                "avatar"
-            ],
-            "units": [
-                {
-                    "unit": "avatar",
-                    "count": 1
-                },
-                {
-                    "unit": "court-of-the-young-king",
-                    "count": 1
-                }
-            ],
-            "upgrades": []
-        },
-        {
-            "id": "f-wraithgate",
-            "name": "Wraithgate",
-            "pts": 50,
-            "tags": [
-                "wraithgate"
-            ],
-            "units": [
-                {
-                    "unit": "wraithgate",
-                    "count": 1
-                }
-            ],
-            "upgrades": []
-        },
         {
             "id": "f-aspect-warrior",
             "name": "Aspect Warrior",
@@ -312,12 +284,47 @@
                 }
             ],
             "upgrades": [
+                "u-wraithgate",
                 "u-guardian-heavy-weapons",
                 "u-guardian-support",
                 "u-guardian-wraithguard",
                 "u-guardian-wraithlords",
                 "u-guardian-wave-serpents"
             ]
+        },
+        {
+            "id": "f-avatar",
+            "name": "Avatar of Khaine",
+            "pts": 0,
+            "tags": [
+                "avatar"
+            ],
+            "units": [
+                {
+                    "unit": "avatar",
+                    "count": 1
+                },
+                {
+                    "unit": "court-of-the-young-king",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-wraithgate",
+            "name": "Wraithgate",
+            "pts": 50,
+            "tags": [
+                "wraithgate"
+            ],
+            "units": [
+                {
+                    "unit": "wraithgate",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
         },
         {
             "id": "f-engine-of-vaul",
@@ -513,12 +520,37 @@
             "tags": [
                 "navy"
             ],
-            "units": [],
-            "upgrades": [
-                "u-spacecraft-wraithship",
-                "u-spacecraft-dragonship",
-                "u-spacecraft-vampire"
-            ]
+            "units": [
+                {
+                    "oneOf": [
+                        {
+                            "unit": "wraithship",
+                            "pts": 150
+                        },
+                        {
+                            "unit": "dragonship",
+                            "pts": 300
+                        }
+                    ],
+                    "count": 1
+                }
+            ],
+            "upgrades": []
+        },
+        {
+            "id": "f-vampire-raider",
+            "name": "Vampire Raider",
+            "pts": 200,
+            "tags": [
+                "navy"
+            ],
+            "units": [
+                {
+                    "unit": "vampire-raider",
+                    "count": 1
+                }
+            ],
+            "upgrades": []
         },
         {
             "id": "f-warlock",
@@ -678,7 +710,7 @@
             "variants": [
                 {
                     "id": "std",
-                    "label": "Add 4 Wave Serpents",
+                    "label": "Add 4 Wave Serpents (only Farseer/Guardians/HWP)",
                     "pts": 200,
                     "effects": [
                         {
@@ -826,60 +858,6 @@
                     ]
                 }
             ]
-        },
-        {
-            "id": "u-spacecraft-wraithship",
-            "name": "Wraithship",
-            "variants": [
-                {
-                    "id": "std",
-                    "label": "Wraithship",
-                    "pts": 150,
-                    "effects": [
-                        {
-                            "op": "add",
-                            "unit": "wraithship",
-                            "count": 1
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "u-spacecraft-dragonship",
-            "name": "Dragonship",
-            "variants": [
-                {
-                    "id": "std",
-                    "label": "Dragonship",
-                    "pts": 300,
-                    "effects": [
-                        {
-                            "op": "add",
-                            "unit": "dragonship",
-                            "count": 1
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "u-spacecraft-vampire",
-            "name": "Vampire Raider",
-            "variants": [
-                {
-                    "id": "std",
-                    "label": "Vampire Raider",
-                    "pts": 200,
-                    "effects": [
-                        {
-                            "op": "add",
-                            "unit": "vampire-raider",
-                            "count": 1
-                        }
-                    ]
-                }
-            ]
         }
     ],
     "transport": [],
@@ -903,6 +881,34 @@
                 1,
                 3
             ]
+        },
+        {
+            "id": "spacecraft-limit",
+            "from": [
+                "f-spacecraft"
+            ],
+            "max": 1
+        },
+        {
+            "id": "warlock-limit",
+            "from": [
+                "f-warlock"
+            ],
+            "max": 1
+        },
+        {
+            "id": "avatar-limit",
+            "from": [
+                "f-avatar"
+            ],
+            "max": 1
+        },
+        {
+            "id": "gate-limit",
+            "from": [
+                "f-wraithgate"
+            ],
+            "max": 1
         }
     ]
 }

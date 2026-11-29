@@ -509,8 +509,7 @@
             "units": [],
             "upgrades": [
                 "u-spacecraft-wraithship",
-                "u-spacecraft-dragonship",
-                "u-spacecraft-vampire"
+                "u-spacecraft-dragonship"
             ]
         },
         {
