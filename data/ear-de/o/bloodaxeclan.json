@@ -34,7 +34,7 @@
     "ba-boss": {
       "name": "Bosse",
       "from": "ORK.json",
-      "type": "CH"
+      "type": "INF"
     },
     "ba-boys": {
       "name": "Boys",
@@ -56,20 +56,40 @@
       "from": "ORK.json",
       "type": "INF"
     },
+    "ba-kanonabatterie": {
+      "name": "Kanonänbatterie",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "ba-waghbikes": {
+      "name": "Waaghbikes",
+      "from": "ORK.json",
+      "type": "INF"
+    },
     "ba-deffkopta": {
       "name": "Deffkopta",
       "from": "ORK.json",
-      "type": "AV"
+      "type": "LV"
     },
     "ba-waaghkopta": {
       "name": "Waaghkopta",
       "from": "ORK.json",
-      "type": "AV"
+      "type": "LV"
+    },
+    "ba-brennabuggy": {
+      "name": "Brennabuggy",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "ba-buggy": {
+      "name": "Buggy",
+      "from": "ORK.json",
+      "type": "LV"
     },
     "ba-transportpanza": {
       "name": "Transportpanza",
       "from": "ORK.json",
-      "type": "LV"
+      "type": "AV"
     },
     "ba-flakpanza": {
       "name": "Flakpanza",
@@ -78,6 +98,16 @@
     },
     "ba-kampfpanza": {
       "name": "Kampfpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "ba-erbeuteter-leman-russ": {
+      "name": "Erbeuteter Leman Russ/Land Raider",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "ba-erbeutete-hydra": {
+      "name": "Erbeutete Hydra/Stalker",
       "from": "ORK.json",
       "type": "AV"
     },
@@ -96,15 +126,35 @@
       "from": "ORK.json",
       "type": "AV"
     },
+    "ba-stampfa": {
+      "name": "Stampfa",
+      "from": "ORK.json",
+      "type": "H-AV"
+    },
     "ba-mega-transportpanza": {
       "name": "Mega Transportpanza",
       "from": "ORK.json",
-      "type": "AV"
+      "type": "WE"
     },
     "ba-mega-wummenpanza": {
       "name": "Mega Wummenpanza",
       "from": "ORK.json",
-      "type": "AV"
+      "type": "WE"
+    },
+    "ba-supap": {
+      "name": "Supa-Stampfa",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "ba-gargant": {
+      "name": "Gargant",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "ba-greatgargant": {
+      "name": "Großer Gargant",
+      "from": "ORK.json",
+      "type": "WE"
     },
     "ba-jagdbomma": {
       "name": "Jagdbomma",
@@ -114,7 +164,7 @@
     "ba-landingsschiff": {
       "name": "Landungsschiff",
       "from": "ORK.json",
-      "type": "SC"
+      "type": "AC/WE"
     },
     "ba-killkreuzer": {
       "name": "Blood Axes Kill Kroozer",
@@ -125,52 +175,13 @@
       "name": "Blood Axes Battlekroozer",
       "from": "ORK.json",
       "type": "SC"
-    },
-    "ba-brennabuggy": {
-      "name": "Brennabuggy",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-buggy": {
-      "name": "Buggy",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-kanonabatterie": {
-      "name": "Kanonänbatterie",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-waghbikes": {
-      "name": "Waaghbikes",
-      "from": "ORK.json",
-      "type": "LV"
-    },
-    "ba-stampfa": {
-      "name": "Stampfa",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-supap": {
-      "name": "Supa-Stampfa",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-gargant": {
-      "name": "Gargant",
-      "from": "ORK.json",
-      "type": "AV"
-    },
-    "ba-greatgargant": {
-      "name": "Großer Gargant",
-      "from": "ORK.json",
-      "type": "AV"
     }
   },
   "sections": [
     {
       "id": "main",
       "name": "Ork-Verbände",
+      "description": "Normal, groß (doppelt so viele Einheiten und doppelte Aufwertungslimits) oder riesig (dreifach).",
       "formations": [
         "ba-mob",
         "ba-pluenderer",
@@ -178,6 +189,7 @@
         "ba-kommando",
         "ba-stormboyz",
         "ba-mekwummen",
+        "ba-mekstampfa",
         "ba-mekdread",
         "ba-killkroozer"
       ]
@@ -185,6 +197,7 @@
     {
       "id": "fleet",
       "name": "Ork-Flugzeug- und Gargant-Verbände",
+      "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden",
       "formations": [
         "ba-jagdbomma",
         "ba-landingsschiff",
@@ -198,6 +211,26 @@
       "id": "ba-mob",
       "name": "Mob der Blood Axes",
       "pts": 200,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 200
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 325
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 450
+        }
+      ],
       "tags": [
         "main"
       ],
@@ -216,39 +249,89 @@
         }
       ],
       "upgrades": [
-        "ba-upgrade-boss"
+        "ba-upgrade-transportpanza-25",
+        "ba-upgrade-killa-bot-25",
+        "ba-upgrade-kommandos-25",
+        "ba-upgrade-stormboys-25",
+        "ba-upgrade-deffkopta-35",
+        "ba-upgrade-deffdread-35",
+        "ba-upgrade-erbeutete-hydra-35",
+        "ba-upgrade-erbeuteter-russ-35",
+        "ba-upgrade-stampfa-50",
+        "ba-upgrade-mega-transportpanza-115",
+        "ba-upgrade-mega-wummenpanza-115",
+        "ba-upgrade-boss-max2",
+        "ba-upgrade-oddboy-mob"
       ]
     },
     {
       "id": "ba-pluenderer",
       "name": "Plünderer-Brigade",
       "pts": 150,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 150
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 250
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 350
+        }
+      ],
       "tags": [
         "main"
       ],
       "units": [
         {
-          "oneOf": [
-            "ba-killa-bot",
-            "ba-brennabuggy",
-            "ba-waghbikes",
-            "ba-buggy",
-            "ba-flakpanza",
-            "ba-kampfpanza",
-            "ba-deffkopta",
-            "ba-mega-wummenpanza",
-            "ba-mega-transportpanza"
-          ],
-          "count": 4,
-          "mixed": true
+          "unit": "ba-erbeuteter-leman-russ",
+          "count": 4
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-brennabuggy-25",
+        "ba-upgrade-waghbikes-25",
+        "ba-upgrade-buggy-25",
+        "ba-upgrade-deffkopta-35",
+        "ba-upgrade-flakpanza-35",
+        "ba-upgrade-kampfpanza-35",
+        "ba-upgrade-mega-wummenpanza-115-max1",
+        "ba-upgrade-oddboy-pluenderer"
+      ]
     },
     {
       "id": "ba-heizakult",
       "name": "Kult des Heizakults",
       "pts": 200,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 200
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 350
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 500
+        }
+      ],
       "tags": [
         "main"
       ],
@@ -263,7 +346,15 @@
           "mixed": true
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-brennabuggy-25",
+        "ba-upgrade-waghbikes-25",
+        "ba-upgrade-buggy-25",
+        "ba-upgrade-deffkopta-35",
+        "ba-upgrade-flakpanza-35",
+        "ba-upgrade-kampfpanza-35",
+        "ba-upgrade-oddboy-heizakult"
+      ]
     },
     {
       "id": "ba-kommando",
@@ -278,7 +369,13 @@
           "count": 6
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-brennabuggy-25",
+        "ba-upgrade-waghbikes-25",
+        "ba-upgrade-buggy-25",
+        "ba-upgrade-kommandos-25",
+        "ba-upgrade-stormboys-25"
+      ]
     },
     {
       "id": "ba-stormboyz",
@@ -293,12 +390,38 @@
           "count": 6
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-brennabuggy-25",
+        "ba-upgrade-waghbikes-25",
+        "ba-upgrade-buggy-25",
+        "ba-upgrade-kommandos-25",
+        "ba-upgrade-stormboys-25"
+      ]
     },
     {
       "id": "ba-mekwummen",
       "name": "Mekwummen-Mob",
       "pts": 125,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 125
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 225
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 325
+        }
+      ],
       "tags": [
         "main"
       ],
@@ -308,18 +431,85 @@
           "count": 5
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-transportpanza-25",
+        "ba-upgrade-kanonabatterie-25",
+        "ba-upgrade-flakpanza-35",
+        "ba-upgrade-boss-max1",
+        "ba-upgrade-oddboy-mekwummen"
+      ]
     },
     {
-      "id": "ba-mekdread",
-      "name": "Mek-Dread-Mob",
-      "pts": 125,
+      "id": "ba-mekstampfa",
+      "name": "Mek-Stampfa-Mob",
+      "pts": 225,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 225
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 375
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 525
+        }
+      ],
       "tags": [
         "main"
       ],
       "units": [
         {
-          "unit": "ba-mekadread",
+          "unit": "ba-stampfa",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-killa-bot-25",
+        "ba-upgrade-deffdread-35",
+        "ba-upgrade-flakpanza-35",
+        "ba-upgrade-stampfa-50",
+        "ba-upgrade-supap-275-max1"
+      ]
+    },
+    {
+      "id": "ba-mekdread",
+      "name": "Mek-Dread-Mob",
+      "pts": 125,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 125
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 200
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 275
+        }
+      ],
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "unit": "ba-deffdread",
           "count": 1
         },
         {
@@ -327,7 +517,11 @@
           "count": 3
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "ba-upgrade-killa-bot-25",
+        "ba-upgrade-deffdread-35",
+        "ba-upgrade-flakpanza-35"
+      ]
     },
     {
       "id": "ba-killkroozer",
@@ -411,35 +605,18 @@
   ],
   "upgrades": [
     {
-      "id": "ba-upgrade-boss",
-      "name": "Bosse",
-      "variants": [
-        {
-          "id": "1",
-          "label": "Füge bis zu 2 Bosse hinzu",
-          "pts": 35,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "ba-boss",
-              "count": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ba-upgrade-boys",
-      "name": "Boys",
+      "id": "ba-upgrade-transportpanza-25",
+      "name": "Looted Chimären/Rhinos (Transportpanza)",
       "variants": [
         {
           "id": "n",
-          "label": "Boys",
-          "pts": 15,
+          "label": "Looted Chimären/Rhinos (Transportpanza)",
+          "pts": 25,
+          "perUnit": true,
           "effects": [
             {
               "op": "add",
-              "unit": "ba-boys",
+              "unit": "ba-transportpanza",
               "count": 1
             }
           ]
@@ -447,17 +624,479 @@
       ]
     },
     {
-      "id": "ba-upgrade-grots",
-      "name": "Grots",
+      "id": "ba-upgrade-killa-bot-25",
+      "name": "Killa Bot",
       "variants": [
         {
           "id": "n",
-          "label": "Grots",
-          "pts": 35,
+          "label": "Killa Bot",
+          "pts": 25,
+          "perUnit": true,
           "effects": [
             {
               "op": "add",
-              "unit": "ba-grots",
+              "unit": "ba-killa-bot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-kommandos-25",
+      "name": "Kommandos",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kommandos",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-kommandos",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-stormboys-25",
+      "name": "Stormboys",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Stormboys",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stormboys",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-brennabuggy-25",
+      "name": "Brennabuggy",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Brennabuggy",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-brennabuggy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-waghbikes-25",
+      "name": "Waaghbikes",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Waaghbikes",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-waghbikes",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-buggy-25",
+      "name": "Buggy",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Buggy",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-buggy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-kanonabatterie-25",
+      "name": "Kanonänbatterie",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kanonänbatterie",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-kanonabatterie",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-deffkopta-35",
+      "name": "Deffkopta",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deffkopta",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-deffkopta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-deffdread-35",
+      "name": "Deff-Dread (Cybot)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deff-Dread (Cybot)",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-deffdread",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-erbeutete-hydra-35",
+      "name": "Looted Hydra",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Looted Hydra",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-erbeutete-hydra",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-erbeuteter-russ-35",
+      "name": "Looted Leman Russ/Land Raider",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Looted Leman Russ/Land Raider",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-erbeuteter-leman-russ",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-flakpanza-35",
+      "name": "Flakpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Flakpanza",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-flakpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-kampfpanza-35",
+      "name": "Kampfpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kampfpanza",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-kampfpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-stampfa-50",
+      "name": "Stampfa",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Stampfa",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stampfa",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-mega-transportpanza-115",
+      "name": "Mega Transportpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mega Transportpanza",
+          "pts": 115,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-mega-transportpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-mega-wummenpanza-115",
+      "name": "Mega Wummenpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mega Wummenpanza",
+          "pts": 115,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-mega-wummenpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-mega-wummenpanza-115-max1",
+      "name": "Mega Wummenpanza (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mega Wummenpanza",
+          "pts": 115,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-mega-wummenpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-boss-max2",
+      "name": "Bosse (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Bosse",
+          "pts": 35,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-boss",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-boss-max1",
+      "name": "Bosse (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Bosse",
+          "pts": 35,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-boss",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-supap-275-max1",
+      "name": "Supa-Stampfa (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Supa-Stampfa",
+          "pts": 275,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-supap",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-oddboy-mob",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "ba-mega-transportpanza",
+            "ba-mega-wummenpanza",
+            "ba-kampfpanza",
+            "ba-kanonabatterie"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-oddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-oddboy-pluenderer",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "ba-mega-wummenpanza",
+            "ba-kampfpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-oddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-oddboy-heizakult",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "ba-kampfpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-oddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-oddboy-mekwummen",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "ba-kanonabatterie"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-oddboy",
               "count": 1
             }
           ]
@@ -466,12 +1105,14 @@
     },
     {
       "id": "ba-upgrade-jagdbomma",
-      "name": "Jagdbomma",
+      "name": "Jagdbomma (0–6)",
       "variants": [
         {
           "id": "n",
           "label": "Jagdbomma",
           "pts": 50,
+          "perUnit": true,
+          "max": 6,
           "effects": [
             {
               "op": "add",
@@ -503,7 +1144,26 @@
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "kroozer-once",
+      "from": [
+        "ba-killkroozer"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
     {
       "id": "once-per-formation",

@@ -6,79 +6,143 @@
   "name": "Snakebite-Klan, WAAAGH! Ghazghkull",
   "faction": "Orks",
   "version": "1.0.Beta-2",
-  "source": { "file": "lists_de/O/snakebiteclan.json", "version": "1.0.Beta-2", "commit": null },
+  "source": {
+    "file": "lists_de/O/snakebiteclan.json",
+    "version": "1.0.Beta-2",
+    "commit": null
+  },
   "strategy": 3,
-  "initiative": [{ "formations": ["*"], "value": "3+" }],
+  "initiative": [
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "3+"
+    }
+  ],
   "units": {
-    "sn-wyrdboy": { "name": "Wyrdboy", "from": "ORK.json", "type": "CH" },
-    "sn-pigdok": { "name": "Pigdok", "from": "ORK.json", "type": "CH" },
-    "sn-boys": { "name": "Boys", "from": "ORK.json", "type": "INF" },
-    "sn-grots": { "name": "Grots", "from": "ORK.json", "type": "INF" },
-    "sn-wildorks": { "name": "Wildorks", "from": "ORK.json", "type": "INF" },
-    "sn-jager": { "name": "Jäger", "from": "ORK.json", "type": "INF" },
-    "sn-schrottkarren": { "name": "Schrottkarren", "from": "ORK.json", "type": "INF" },
-    "sn-lobba": { "name": "Lobba", "from": "ORK.json", "type": "INF" },
-    "sn-fallensteller": { "name": "Fallensteller", "from": "ORK.json", "type": "INF" },
-    "sn-irreboys": { "name": "Irre Boys", "from": "ORK.json", "type": "INF" },
-    "sn-squiggokatapult": { "name": "Squig-Katapult", "from": "ORK.json", "type": "INF" },
-    "sn-schrottpikkup": { "name": "Schrott-Pikk-Up", "from": "ORK.json", "type": "LV" },
-    "sn-squiggofant": { "name": "Squiggofant", "from": "ORK.json", "type": "LV" },
-    "sn-flakkasquiggofant": { "name": "Flakka-Squiggofant", "from": "ORK.json", "type": "LV" },
-    "sn-supalobbasquiggofant": { "name": "Supa-Lobba-Squiggofant", "from": "ORK.json", "type": "LV" },
-    "sn-riesensquiggofant": { "name": "Riesensquiggofant", "from": "ORK.json", "type": "WE" },
-    "sn-orkosaurus": { "name": "Orkeosaurus", "from": "ORK.json", "type": "WE" },
-    "sn-dampfgargant": { "name": "Dampf-Gargant", "from": "ORK.json", "type": "WE" },
-    "sn-waghbikes": { "name": "Waaghbikes", "from": "ORK.json", "type": "INF" },
-    "sn-waghbikeaufklarer": { "name": "Waaghbike-Aufklärer", "from": "ORK.json", "type": "INF" },
-    "sn-mekadread": { "name": "Mek-Speedsta", "from": "ORK.json", "type": "AV" },
-    "sn-deffkopta": { "name": "Deffkopta", "from": "ORK.json", "type": "LV" },
-    "sn-buggy": { "name": "Buggy", "from": "ORK.json", "type": "LV" },
-    "sn-brennabuggy": { "name": "Brennabuggy", "from": "ORK.json", "type": "LV" },
-    "sn-flakpanza": { "name": "Flakpanza", "from": "ORK.json", "type": "AV" },
-    "sn-kampfpanza": { "name": "Kampfpanza", "from": "ORK.json", "type": "AV" },
-    "sn-heizakultkampfpanza": { "name": "Heizakult-Kampfpanza", "from": "ORK.json", "type": "AV" },
-    "sn-heizakultflakpanza": { "name": "Heizakult-Flakpanza", "from": "ORK.json", "type": "AV" },
-    "sn-killabot": { "name": "Killa Bot", "from": "ORK.json", "type": "AV" },
-    "sn-deffdread": { "name": "Deff-Dread", "from": "ORK.json", "type": "AV" },
-    "sn-mekadread2": { "name": "Meka-Dread", "from": "ORK.json", "type": "AV" },
-    "sn-stampfa": { "name": "Stampfa", "from": "ORK.json", "type": "H-AV" },
-    "sn-megatransportpanza": { "name": "Mega Transportpanza", "from": "ORK.json", "type": "WE" },
-    "sn-megawummenpanza": { "name": "Mega Wummenpanza", "from": "ORK.json", "type": "WE" },
-    "sn-gargant": { "name": "Gargant", "from": "ORK.json", "type": "WE" },
-    "sn-groessergargant": { "name": "Großer Gargant", "from": "ORK.json", "type": "WE" },
-    "sn-megagargant": { "name": "Mega-Gargant", "from": "ORK.json", "type": "WE" },
-    "sn-jagdbomma": { "name": "Jagdbomma", "from": "ORK.json", "type": "AC" },
-    "sn-dakkajet": { "name": "Dakkajet", "from": "ORK.json", "type": "AC" },
-    "sn-blitza": { "name": "Blitza-Bomma", "from": "ORK.json", "type": "AC" },
-    "sn-bomba": { "name": "Bomma", "from": "ORK.json", "type": "AC/WE" },
-    "sn-landingsschiff": { "name": "Landungsschiff", "from": "ORK.json", "type": "AC/WE" },
-    "sn-landungsrakete": { "name": "Landungsrakete", "from": "ORK.json", "type": "WE" },
-    "sn-killkreuzer": { "name": "Kill-Kreuzer", "from": "ORK.json", "type": "SC" },
-    "sn-blaekillkreuzer": { "name": "Blood Axes Kill Kroozer", "from": "ORK.json", "type": "SC" },
-    "sn-schlachtkreuzer": { "name": "Schlachtkreuzer", "from": "ORK.json", "type": "SC" },
-    "sn-battlekroozer": { "name": "Blood Axes Battlekroozer", "from": "ORK.json", "type": "SC" },
-    "sn-mehbikerboys": { "name": "Mek des Bad-Ork-Bikerboys", "from": "ORK.json", "type": "INF" },
-    "sn-heizakultoddboy": { "name": "Heizakult-Oddboy", "from": "ORK.json", "type": "CH" },
-    "sn-bigmek": { "name": "Big Mek", "from": "ORK.json", "type": "CH" },
-    "sn-badmoonsoddboy": { "name": "Bad-Moons-Oddboy", "from": "ORK.json", "type": "CH" },
-    "sn-posas": { "name": "Posas", "from": "ORK.json", "type": "INF" },
-    "sn-kanonabatterie": { "name": "Kanonänbatterie", "from": "ORK.json", "type": "INF" }
+    "sn-wyrdboy": {
+      "name": "Wyrdboy",
+      "from": "ORK.json",
+      "type": "CH"
+    },
+    "sn-pigdok": {
+      "name": "Pigdok",
+      "from": "ORK.json",
+      "type": "CH"
+    },
+    "sn-grobiane": {
+      "name": "Grobiane",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-jager": {
+      "name": "Jäger",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-grots": {
+      "name": "Grots",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-wildschweinreiter": {
+      "name": "Wildschweinreiter",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-wildorks": {
+      "name": "Wildorks",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-schrottkarren": {
+      "name": "Schrottkarren",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-lobba": {
+      "name": "Lobba",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-fallensteller": {
+      "name": "Fallensteller",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-irreboys": {
+      "name": "Irre Boys",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-squiggokatapult": {
+      "name": "Squig-Katapult",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sn-schrottpikkup": {
+      "name": "Schrott-Pikk-Up",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sn-squiggofant": {
+      "name": "Squiggofant",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sn-flakkasquiggofant": {
+      "name": "Flakka-Squiggofant",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sn-supalobbasquiggofant": {
+      "name": "Supa-Lobba-Squiggofant",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sn-riesensquiggofant": {
+      "name": "Riesensquiggofant",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "sn-orkosaurus": {
+      "name": "Orkeosaurus",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "sn-dampfgargant": {
+      "name": "Dampf-Gargant",
+      "from": "ORK.json",
+      "type": "WE"
+    }
   },
   "sections": [
     {
       "id": "snakebite",
       "name": "Kriegerscharen der Snakebites",
-      "formations": ["sn-mob", "sn-boarboyz"]
+      "formations": [
+        "sn-mob",
+        "sn-boarboyz"
+      ]
     },
     {
       "id": "support",
       "name": "Unterstützungsmobs der Snakebites",
-      "formations": ["sn-junka", "sn-lobba", "sn-madboyz", "sn-trappas", "sn-wildboyz"]
+      "formations": [
+        "sn-junka",
+        "sn-lobba",
+        "sn-madboyz",
+        "sn-trappas",
+        "sn-wildboyz"
+      ]
     },
     {
       "id": "gargant",
       "name": "Gargants der Snakebites",
-      "formations": ["sn-dampfgargant"]
+      "formations": [
+        "sn-dampfgargant"
+      ]
     }
   ],
   "formations": [
@@ -86,71 +150,611 @@
       "id": "sn-mob",
       "name": "Mob der Snakebites",
       "pts": 200,
-      "tags": ["snakebite"],
-      "units": [{ "unit": "sn-boys", "count": 6 }, { "unit": "sn-grots", "count": 3 }],
-      "upgrades": []
+      "tags": [
+        "snakebite"
+      ],
+      "units": [
+        {
+          "unit": "sn-grobiane",
+          "count": 2
+        },
+        {
+          "unit": "sn-jager",
+          "count": 6
+        },
+        {
+          "unit": "sn-grots",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-huntas",
+        "sn-upgrade-wildboyz",
+        "sn-upgrade-boarboyz",
+        "sn-upgrade-squigkatapult",
+        "sn-upgrade-huntas-grots",
+        "sn-upgrade-brutes",
+        "sn-upgrade-wyrdboy-brute",
+        "sn-upgrade-flakkas",
+        "sn-upgrade-supalobbas",
+        "sn-upgrade-squiggofants",
+        "sn-upgrade-gross-squig-transport"
+      ]
     },
     {
       "id": "sn-boarboyz",
       "name": "Boarboyz-Mob",
       "pts": 200,
-      "tags": ["snakebite"],
-      "units": [{ "unit": "sn-boys", "count": 8 }, { "unit": "sn-wyrdboy", "count": 1 }],
-      "upgrades": []
+      "tags": [
+        "snakebite"
+      ],
+      "units": [
+        {
+          "unit": "sn-pigdok",
+          "count": 1
+        },
+        {
+          "unit": "sn-wildschweinreiter",
+          "count": 8
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-boarboyz",
+        "sn-upgrade-wyrdboy-max1"
+      ]
     },
     {
       "id": "sn-junka",
       "name": "Junka-Brigade",
       "pts": 225,
-      "tags": ["support"],
-      "units": [{ "unit": "sn-mehbikerboys", "count": 1 }, { "unit": "sn-waghbikes", "count": 5 }, { "unit": "sn-buggy", "count": 6 }],
-      "upgrades": []
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sn-grobiane",
+          "count": 1
+        },
+        {
+          "unit": "sn-schrottkarren",
+          "count": 5
+        },
+        {
+          "unit": "sn-schrottpikkup",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-junkas",
+        "sn-upgrade-brute-junkatrukk",
+        "sn-upgrade-wyrdboy-brute"
+      ]
     },
     {
       "id": "sn-lobba",
       "name": "Lobba-Mob",
       "pts": 150,
-      "tags": ["support"],
-      "units": [{ "unit": "sn-lobba", "count": 6 }],
-      "upgrades": []
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sn-lobba",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-brutes-max1"
+      ]
     },
     {
       "id": "sn-madboyz",
       "name": "Madboyz-Mob",
       "pts": 150,
-      "tags": ["support"],
-      "units": [{ "unit": "sn-irreboys", "count": 6 }],
-      "upgrades": []
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sn-irreboys",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-madboyz-max6",
+        "sn-upgrade-wyrdboy-max3"
+      ]
     },
     {
       "id": "sn-trappas",
       "name": "Trappas-Mob",
       "pts": 175,
-      "tags": ["support"],
-      "units": [{ "unit": "sn-fallensteller", "count": 8 }],
-      "upgrades": []
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sn-fallensteller",
+          "count": 8
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-trappas"
+      ]
     },
     {
       "id": "sn-wildboyz",
       "name": "Wildboyz-Mob",
       "pts": 150,
-      "tags": ["support"],
-      "units": [{ "unit": "sn-wildorks", "count": 7 }],
-      "upgrades": []
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sn-grobiane",
+          "count": 1
+        },
+        {
+          "unit": "sn-wildorks",
+          "count": 7
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-wildboyz",
+        "sn-upgrade-brutes",
+        "sn-upgrade-wyrdboy-brute",
+        "sn-upgrade-flakkas",
+        "sn-upgrade-supalobbas",
+        "sn-upgrade-squiggofants",
+        "sn-upgrade-gross-squig-transport"
+      ]
     },
     {
       "id": "sn-dampfgargant",
       "name": "Gargant-Mob der Snakebites",
       "pts": 225,
-      "tags": ["gargant"],
-      "units": [{ "unit": "sn-dampfgargant", "count": 1 }],
-      "upgrades": []
+      "tags": [
+        "gargant"
+      ],
+      "units": [
+        {
+          "unit": "sn-dampfgargant",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "sn-upgrade-dampfgargant"
+      ]
     }
   ],
-  "upgrades": [],
+  "upgrades": [
+    {
+      "id": "sn-upgrade-huntas",
+      "name": "Huntas (Jäger)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Huntas (Jäger)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-jager",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-wildboyz",
+      "name": "Wildboyz (Wildorks)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Wildboyz (Wildorks)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-wildorks",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-boarboyz",
+      "name": "Boarboyz (Wildschweinreiter)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Boarboyz (Wildschweinreiter)",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-wildschweinreiter",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-squigkatapult",
+      "name": "Squig-Katapult (0–3)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Squig-Katapult",
+          "pts": 25,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-squiggokatapult",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-huntas-grots",
+      "name": "Huntas + Grots",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Huntas + Grots (Paar)",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-jager",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "sn-grots",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-brutes",
+      "name": "Brutes (Grobiane)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Brutes (Grobiane)",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-grobiane",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-brutes-max1",
+      "name": "Brutes (Grobiane) (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Brutes (Grobiane)",
+          "pts": 35,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-grobiane",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-wyrdboy-brute",
+      "name": "Wyrdboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Wyrdboy",
+          "pts": 25,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "sn-grobiane"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-wyrdboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-wyrdboy-max1",
+      "name": "Wyrdboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Wyrdboy",
+          "pts": 25,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-wyrdboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-wyrdboy-max3",
+      "name": "Wyrdboy (0–3)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Wyrdboy",
+          "pts": 25,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-wyrdboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-flakkas",
+      "name": "Flakka-Squiggofant (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Flakka-Squiggofant",
+          "pts": 40,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-flakkasquiggofant",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-supalobbas",
+      "name": "Supa-Lobba-Squiggofants",
+      "variants": [
+        {
+          "id": "3",
+          "label": "Füge 3 Supa-Lobba-Squiggofants hinzu",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-supalobbasquiggofant",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-squiggofants",
+      "name": "Squiggofants",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Squiggofants",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-squiggofant",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-gross-squig-transport",
+      "name": "Riesensquiggofant / Orkeosaurus",
+      "variants": [
+        {
+          "id": "riesensquiggofant",
+          "label": "Füge 1 Riesensquiggofant hinzu",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-riesensquiggofant",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "orkosaurus",
+          "label": "Füge 1 Orkeosaurus hinzu",
+          "pts": 175,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-orkosaurus",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-junkas",
+      "name": "Junkas + Junkatrukk",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Schrottkarren + Schrott-Pikk-Up (Paar)",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-schrottkarren",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "sn-schrottpikkup",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-brute-junkatrukk",
+      "name": "Brutes + Junkatrukk",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge eine Brutes-Einheit und einen Junkatrukk hinzu",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-grobiane",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "sn-schrottpikkup",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-madboyz-max6",
+      "name": "Madboyz (Irre Boys) (0–6)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Madboyz (Irre Boys)",
+          "pts": 25,
+          "perUnit": true,
+          "max": 6,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-irreboys",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-trappas",
+      "name": "Trappas (Fallensteller)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Trappas (Fallensteller)",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-fallensteller",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-upgrade-dampfgargant",
+      "name": "Zusätzlicher Dampf-Gargant",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Dampf-Gargant hinzu",
+          "pts": 175,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sn-dampfgargant",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "support-per-mob",
+      "from": [
+        "tag:support"
+      ],
+      "max": 1,
+      "forEach": [
+        "tag:snakebite"
+      ]
+    },
+    {
+      "id": "gargant-share",
+      "from": [
+        "tag:gargant"
+      ],
+      "maxShare": [
+        1,
+        4
+      ]
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
   ]
 }

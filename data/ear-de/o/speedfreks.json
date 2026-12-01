@@ -6,44 +6,158 @@
   "name": "Speedfreaks der Evil Sunz, WAAAGH! Gazbag",
   "faction": "Orks",
   "version": "1.0.Beta",
-  "source": { "file": "lists_de/O/speedfreeks.json", "version": "1.0.Beta", "commit": null },
+  "source": {
+    "file": "lists_de/O/speedfreeks.json",
+    "version": "1.0.Beta",
+    "commit": null
+  },
   "strategy": 3,
-  "initiative": [{ "formations": ["*"], "value": "3+" }],
+  "initiative": [
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "3+"
+    }
+  ],
   "units": {
-    "sef-mekbikerboys": { "name": "Mek des Bad-Ork-Bikerboys", "from": "ORK.json", "type": "INF" },
-    "sef-heizakultoddboy": { "name": "Heizakult-Oddboy", "from": "ORK.json", "type": "CH" },
-    "sef-boys": { "name": "Boys", "from": "ORK.json", "type": "INF" },
-    "sef-grots": { "name": "Grots", "from": "ORK.json", "type": "INF" },
-    "sef-boss": { "name": "Bosse", "from": "ORK.json", "type": "INF" },
-    "sef-bosswaaghbikes": { "name": "Boss-Waaghbikes", "from": "ORK.json", "type": "INF" },
-    "sef-waghbikes": { "name": "Waaghbikes", "from": "ORK.json", "type": "INF" },
-    "sef-waghbikeaufklarer": { "name": "Waaghbike-Aufklärer", "from": "ORK.json", "type": "INF" },
-    "sef-mekspeedsta": { "name": "Mek-Speedsta", "from": "ORK.json", "type": "AV" },
-    "sef-deffkopta": { "name": "Deffkopta", "from": "ORK.json", "type": "LV" },
-    "sef-brennabuggy": { "name": "Brennabuggy", "from": "ORK.json", "type": "LV" },
-    "sef-buggy": { "name": "Buggy", "from": "ORK.json", "type": "LV" },
-    "sef-heizakultpikkup": { "name": "Heizakult-Pikk-Up", "from": "ORK.json", "type": "LV" },
-    "sef-kampfpanza": { "name": "Kampfpanza", "from": "ORK.json", "type": "AV" },
-    "sef-spleenrippa": { "name": "Spleenrippa", "from": "ORK.json", "type": "AV" },
-    "sef-flakpanza": { "name": "Flakpanza", "from": "ORK.json", "type": "AV" },
-    "sef-megawummenpanza": { "name": "Mega Wummenpanza", "from": "ORK.json", "type": "WE" },
-    "sef-megatransportpanza": { "name": "Mega Transportpanza", "from": "ORK.json", "type": "WE" },
-    "sef-dakkajet": { "name": "Dakkajet", "from": "ORK.json", "type": "AC" },
-    "sef-landingsschiff": { "name": "Landungsschiff", "from": "ORK.json", "type": "AC/WE" },
-    "sef-blitza": { "name": "Blitza-Bomma", "from": "ORK.json", "type": "AC" },
-    "sef-killkreuzer": { "name": "Kill-Kreuzer", "from": "ORK.json", "type": "SC" },
-    "sef-schlachtkreuzer": { "name": "Schlachtkreuzer", "from": "ORK.json", "type": "SC" }
+    "sef-mekbikerboys": {
+      "name": "Mek des Bad-Ork-Bikerboys",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-heizakultoddboy": {
+      "name": "Heizakult-Oddboy",
+      "from": "ORK.json",
+      "type": "CH"
+    },
+    "sef-boys": {
+      "name": "Boys",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-grots": {
+      "name": "Grots",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-boss": {
+      "name": "Bosse",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-bosswaaghbikes": {
+      "name": "Boss-Waaghbikes",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-waghbikes": {
+      "name": "Waaghbikes",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-waghbikeaufklarer": {
+      "name": "Waaghbike-Aufklärer",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "sef-mekspeedsta": {
+      "name": "Mek-Speedsta",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "sef-deffkopta": {
+      "name": "Deffkopta",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sef-brennabuggy": {
+      "name": "Brennabuggy",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sef-buggy": {
+      "name": "Buggy",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sef-heizakultpikkup": {
+      "name": "Heizakult-Pikk-Up",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "sef-kampfpanza": {
+      "name": "Kampfpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "sef-spleenrippa": {
+      "name": "Spleenrippa",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "sef-flakpanza": {
+      "name": "Flakpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "sef-megawummenpanza": {
+      "name": "Mega Wummenpanza",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "sef-megatransportpanza": {
+      "name": "Mega Transportpanza",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "sef-dakkajet": {
+      "name": "Dakkajet",
+      "from": "ORK.json",
+      "type": "AC"
+    },
+    "sef-landingsschiff": {
+      "name": "Landungsschiff",
+      "from": "ORK.json",
+      "type": "AC/WE"
+    },
+    "sef-blitza": {
+      "name": "Blitza-Bomma",
+      "from": "ORK.json",
+      "type": "AC"
+    },
+    "sef-killkreuzer": {
+      "name": "Kill-Kreuzer",
+      "from": "ORK.json",
+      "type": "SC"
+    },
+    "sef-schlachtkreuzer": {
+      "name": "Schlachtkreuzer",
+      "from": "ORK.json",
+      "type": "SC"
+    }
   },
   "sections": [
     {
       "id": "main",
       "name": "Ork-Verbände",
-      "formations": ["sef-blitz", "sef-festung", "sef-heizakult", "sef-mob", "sef-waghbikeaufklarer"]
+      "formations": [
+        "sef-blitz",
+        "sef-festung",
+        "sef-heizakult",
+        "sef-mob",
+        "sef-waghbikeaufklarer"
+      ]
     },
     {
       "id": "konstruktionen",
       "name": "Konstruktionen des Heizakults",
-      "formations": ["sef-jagdbomma", "sef-blitza", "sef-landingsschiff", "sef-kroozer"]
+      "formations": [
+        "sef-jagdbomma",
+        "sef-blitza",
+        "sef-landingsschiff",
+        "sef-kroozer"
+      ]
     }
   ],
   "formations": [
@@ -51,103 +165,843 @@
       "id": "sef-blitz",
       "name": "Blitz-Brigade der Evil Sunz",
       "pts": 150,
-      "tags": ["main"],
-      "units": [
-        { "oneOf": ["sef-deffkopta", "sef-flakpanza", "sef-kampfpanza"], "count": 4, "mixed": true }
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 150
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 250
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 350
+        }
       ],
-      "upgrades": []
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "sef-deffkopta",
+            "sef-flakpanza",
+            "sef-kampfpanza"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-flakpanza",
+        "sef-upgrade-kampfpanza",
+        "sef-upgrade-deffkopta-30",
+        "sef-upgrade-boys-blitz",
+        "sef-upgrade-spleenrippa",
+        "sef-upgrade-mekspeedsta-replace",
+        "sef-upgrade-megafortress-1",
+        "sef-upgrade-oddboy-fortress"
+      ]
     },
     {
       "id": "sef-festung",
       "name": "Festungsmob der Evil Sunz",
       "pts": 250,
-      "tags": ["main"],
-      "units": [{ "unit": "sef-megatransportpanza", "count": 2 }],
-      "upgrades": []
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "sef-megatransportpanza",
+            "sef-megawummenpanza"
+          ],
+          "count": 2,
+          "mixed": true
+        }
+      ],
+      "unitLimits": [
+        {
+          "id": "festung-max",
+          "label": "Mega Transportpanza / Mega Wummenpanza",
+          "units": [
+            "sef-megatransportpanza",
+            "sef-megawummenpanza"
+          ],
+          "max": 4
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-boys",
+        "sef-upgrade-flakpanza",
+        "sef-upgrade-kampfpanza",
+        "sef-upgrade-boss-max2",
+        "sef-upgrade-oddboy-festung",
+        "sef-upgrade-megatransport-max2",
+        "sef-upgrade-megawummen-max2"
+      ]
     },
     {
       "id": "sef-heizakult",
       "name": "Heizakult der Evil Sunz",
       "pts": 200,
-      "tags": ["main"],
-      "units": [
-        { "oneOf": ["sef-brennabuggy", "sef-waghbikes", "sef-buggy"], "count": 8, "mixed": true }
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 200
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 350
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 500
+        }
       ],
-      "upgrades": []
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "sef-brennabuggy",
+            "sef-waghbikes",
+            "sef-buggy"
+          ],
+          "count": 8,
+          "mixed": true
+        }
+      ],
+      "unitLimits": [
+        {
+          "id": "heizakult-char",
+          "label": "Boss-Waaghbikes / Mek-Speedstas",
+          "units": [
+            "sef-bosswaaghbikes",
+            "sef-mekspeedsta"
+          ],
+          "max": 2,
+          "scale": true
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-brennabuggy",
+        "sef-upgrade-waghbikes",
+        "sef-upgrade-buggy",
+        "sef-upgrade-flakpanza",
+        "sef-upgrade-kampfpanza",
+        "sef-upgrade-deffkopta-35",
+        "sef-upgrade-bosswaaghbikes-max2",
+        "sef-upgrade-mekspeedsta-max2"
+      ]
     },
     {
       "id": "sef-mob",
       "name": "Mob der Evil Sunz",
       "pts": 200,
-      "tags": ["main"],
-      "units": [
-        { "unit": "sef-boss", "count": 1 },
-        { "unit": "sef-boys", "count": 3 },
-        { "unit": "sef-grots", "count": 4 },
-        { "unit": "sef-waghbikes", "count": 4 }
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 200
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 350
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 500
+        }
       ],
-      "upgrades": []
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "unit": "sef-boss",
+          "count": 1
+        },
+        {
+          "unit": "sef-boys",
+          "count": 3
+        },
+        {
+          "unit": "sef-heizakultpikkup",
+          "count": 4
+        },
+        {
+          "oneOf": [
+            "sef-waghbikes",
+            "sef-brennabuggy",
+            "sef-buggy"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-mob-bossbike-replace",
+        "sef-upgrade-boys-pikkup",
+        "sef-upgrade-brennabuggy",
+        "sef-upgrade-waghbikes",
+        "sef-upgrade-buggy",
+        "sef-upgrade-flakpanza",
+        "sef-upgrade-mob-char"
+      ]
     },
     {
       "id": "sef-waghbikeaufklarer",
       "name": "Waaghbike-Aufklärer der Evil Sunz",
       "pts": 175,
-      "tags": ["main"],
-      "units": [{ "unit": "sef-waghbikeaufklarer", "count": 6 }],
+      "tags": [
+        "main"
+      ],
+      "units": [
+        {
+          "unit": "sef-waghbikeaufklarer",
+          "count": 6
+        }
+      ],
       "upgrades": []
     },
     {
       "id": "sef-jagdbomma",
       "name": "Jagdbomma-Staffel",
       "pts": 200,
-      "tags": ["fleet"],
-      "units": [{ "unit": "sef-dakkajet", "count": 4 }],
-      "upgrades": ["sef-upgrade-dakkajet"]
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sef-dakkajet",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-dakkajet"
+      ]
     },
     {
       "id": "sef-blitza",
       "name": "Blitza-Staffel",
       "pts": 200,
-      "tags": ["fleet"],
-      "units": [{ "unit": "sef-blitza", "count": 3 }],
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sef-blitza",
+          "count": 3
+        }
+      ],
       "upgrades": []
     },
     {
       "id": "sef-landingsschiff",
       "name": "Landungsschiff",
       "pts": 225,
-      "tags": ["fleet"],
-      "units": [{ "unit": "sef-landingsschiff", "count": 1 }],
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sef-landingsschiff",
+          "count": 1
+        }
+      ],
       "upgrades": []
     },
     {
       "id": "sef-kroozer",
       "name": "0–1 Kroozer",
       "pts": 100,
-      "tags": ["fleet"],
-      "units": [{ "unit": "sef-killkreuzer", "count": 1 }],
-      "upgrades": ["sef-upgrade-schlachtkreuzer"]
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sef-killkreuzer",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "sef-upgrade-schlachtkreuzer"
+      ]
     }
   ],
   "upgrades": [
     {
-      "id": "sef-upgrade-dakkajet",
-      "name": "Dakkajet",
+      "id": "sef-upgrade-flakpanza",
+      "name": "Flakpanza",
       "variants": [
-        { "id": "1", "label": "Füge bis zu 4 Dakkajets hinzu", "pts": 35, "effects": [{ "op": "add", "unit": "sef-dakkajet", "count": 4 }] }
+        {
+          "id": "n",
+          "label": "Flakpanza",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-flakpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-kampfpanza",
+      "name": "Kampfpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kampfpanza",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-kampfpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-deffkopta-30",
+      "name": "Deffkopta",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deffkopta",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-deffkopta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-deffkopta-35",
+      "name": "Deffkopta",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deffkopta",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-deffkopta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-boys",
+      "name": "Boys",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Boys",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-boys",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-boys-blitz",
+      "name": "Boys",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Boys",
+          "pts": 15,
+          "perUnit": true,
+          "requires": [
+            "sef-kampfpanza",
+            "sef-flakpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-boys",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-spleenrippa",
+      "name": "Spleenrippa",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Ersetze Kampfpanza durch Spleenrippa",
+          "pts": 20,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sef-kampfpanza",
+              "to": "sef-spleenrippa",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-mekspeedsta-replace",
+      "name": "Mek-Speedsta (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Ersetze 1 Kampfpanza durch 1 Mek-Speedsta",
+          "pts": 30,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sef-kampfpanza",
+              "to": "sef-mekspeedsta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-megafortress-1",
+      "name": "Mega Transportpanza / Mega Wummenpanza (0–1)",
+      "variants": [
+        {
+          "id": "transport",
+          "label": "Füge 1 Mega Transportpanza hinzu",
+          "pts": 100,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-megatransportpanza",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "wummen",
+          "label": "Füge 1 Mega Wummenpanza hinzu",
+          "pts": 100,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-megawummenpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-megatransport-max2",
+      "name": "Mega Transportpanza (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mega Transportpanza",
+          "pts": 100,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-megatransportpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-megawummen-max2",
+      "name": "Mega Wummenpanza (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mega Wummenpanza",
+          "pts": 100,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-megawummenpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-oddboy-fortress",
+      "name": "Heizakult-Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Heizakult-Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
+            "sef-megatransportpanza",
+            "sef-megawummenpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-heizakultoddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-oddboy-festung",
+      "name": "Heizakult-Oddboy (0–4)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Heizakult-Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 4,
+          "requires": [
+            "sef-megatransportpanza",
+            "sef-megawummenpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-heizakultoddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-boss-max2",
+      "name": "Bosse (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Bosse",
+          "pts": 35,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-boss",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-brennabuggy",
+      "name": "Brennabuggy",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Brennabuggy",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-brennabuggy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-waghbikes",
+      "name": "Waaghbikes",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Waaghbikes",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-waghbikes",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-buggy",
+      "name": "Buggy",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Buggy",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-buggy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-bosswaaghbikes-max2",
+      "name": "Boss-Waaghbikes (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Boss-Waaghbikes",
+          "pts": 35,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-bosswaaghbikes",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-mekspeedsta-max2",
+      "name": "Mek-Speedsta (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Mek-Speedsta",
+          "pts": 50,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-mekspeedsta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-mob-bossbike-replace",
+      "name": "Boss-Waaghbikes (Tausch)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Ersetze 1 Bosse und 1 Heizakult-Pikk-Up durch 1 Boss-Waaghbikes",
+          "pts": 0,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sef-boss",
+              "to": "sef-bosswaaghbikes",
+              "count": 1
+            },
+            {
+              "op": "replace",
+              "from": "sef-heizakultpikkup",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-boys-pikkup",
+      "name": "Boys + Heizakult-Pikk-Up",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Boys + Heizakult-Pikk-Up (Paar)",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-boys",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "sef-heizakultpikkup",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-mob-char",
+      "name": "Boss-Waaghbikes / Mek-Speedsta (0–1)",
+      "variants": [
+        {
+          "id": "bossbikes",
+          "label": "Füge 1 Boss-Waaghbikes hinzu",
+          "pts": 35,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-bosswaaghbikes",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "speedsta",
+          "label": "Füge 1 Mek-Speedsta hinzu",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-mekspeedsta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sef-upgrade-dakkajet",
+      "name": "Dakkajet (0–4)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Dakkajet",
+          "pts": 35,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sef-dakkajet",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "sef-upgrade-schlachtkreuzer",
       "name": "Schlachtkreuzer",
       "variants": [
-        { "id": "1", "label": "Ersetze den Kill-Kreuzer durch einen Schlachtkreuzer", "pts": 50, "effects": [{ "op": "replace", "from": "sef-killkreuzer", "to": "sef-schlachtkreuzer", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "Ersetze den Kill-Kreuzer durch einen Schlachtkreuzer",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sef-killkreuzer",
+              "to": "sef-schlachtkreuzer",
+              "count": 1
+            }
+          ]
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "kroozer-once",
+      "from": [
+        "sef-kroozer"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
   ]
 }

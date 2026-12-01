@@ -58,53 +58,6 @@
         }
       ]
     },
-    "bam-boss": {
-      "name": "Bosse",
-      "type": "INF",
-      "speed": 15,
-      "armour": 4,
-      "cc": 3,
-      "ff": 5,
-      "weapons": [
-        {
-          "name": "Fette Wumme",
-          "count": 2,
-          "modes": [
-            {
-              "firepower": "AP6+/AT6+",
-              "range": 30,
-              "specialRules": []
-            }
-          ]
-        },
-        {
-          "name": "Fette Spalta",
-          "modes": [
-            {
-              "firepower": "Sturmwaffen",
-              "specialRules": [
-                {
-                  "name": "EA(+1)",
-                  "description": "Zusätzliche Angriffe +1"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Anführer",
-          "description": null
-        },
-        {
-          "name": "Los geht's",
-          "description": [
-            "Einheiten mit der Sonderregel Los geht's erhalten zusätzlich 5cm Geschwindigkeit, wenn ihr Verband eine Offensive durchführt."
-          ]
-        }
-      ]
-    },
     "bam-oddboy": {
       "name": "Oddboy",
       "type": "CH",
@@ -1411,79 +1364,6 @@
           "description": null
         }
       ]
-    },
-    "bam-brennabuggy": {
-      "name": "Brennabuggy",
-      "type": "LV",
-      "speed": 35,
-      "armour": 6,
-      "cc": 6,
-      "ff": 4,
-      "weapons": [
-        {
-          "name": "Brenna",
-          "modes": [
-            {
-              "firepower": "AP4+",
-              "range": 15,
-              "specialRules": [
-                {
-                  "name": "IC",
-                  "description": "Deckung ignorieren"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": []
-    },
-    "bam-waaghbike": {
-      "name": "Waaghbikes",
-      "type": "INF",
-      "speed": 35,
-      "armour": 5,
-      "cc": 4,
-      "ff": 6,
-      "weapons": [
-        {
-          "name": "Zwillings-Abgesägtä Fette Wumme",
-          "modes": [
-            {
-              "firepower": "AP5+/AT5+",
-              "range": 15,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Beritten",
-          "description": null
-        }
-      ]
-    },
-    "bam-buggy": {
-      "name": "Buggy",
-      "type": "LV",
-      "speed": 35,
-      "armour": 5,
-      "cc": 5,
-      "ff": 5,
-      "weapons": [
-        {
-          "name": "Zwillings-Fette Wumme",
-          "modes": [
-            {
-              "firepower": "AP5+/AT6+",
-              "range": 30,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": []
     }
   }
 }

@@ -296,6 +296,52 @@
         }
       ]
     },
+    "ba-kanonabatterie": {
+      "name": "Kanonänbatterie",
+      "type": "INF",
+      "speed": 10,
+      "cc": 6,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Kanonä",
+          "modes": [
+            {
+              "firepower": "AP5+/AT5+",
+              "range": 45,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": []
+    },
+    "ba-waghbikes": {
+      "name": "Waaghbikes",
+      "type": "INF",
+      "speed": 35,
+      "armour": 5,
+      "cc": 4,
+      "ff": 6,
+      "weapons": [
+        {
+          "name": "Zwillings-Abgesägtä Fette Wumme",
+          "modes": [
+            {
+              "firepower": "AP5+/AT5+",
+              "range": 15,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Beritten",
+          "description": null
+        }
+      ]
+    },
     "ba-deffkopta": {
       "name": "Deffkopta",
       "type": "LV",
@@ -351,6 +397,53 @@
           "description": null
         }
       ]
+    },
+    "ba-brennabuggy": {
+      "name": "Brennabuggy",
+      "type": "LV",
+      "speed": 35,
+      "armour": 6,
+      "cc": 6,
+      "ff": 4,
+      "weapons": [
+        {
+          "name": "Brenna",
+          "modes": [
+            {
+              "firepower": "AP4+",
+              "range": 15,
+              "specialRules": [
+                {
+                  "name": "IC",
+                  "description": "Deckung ignorieren"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": []
+    },
+    "ba-buggy": {
+      "name": "Buggy",
+      "type": "LV",
+      "speed": 35,
+      "armour": 5,
+      "cc": 5,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Zwillings-Fette Wumme",
+          "modes": [
+            {
+              "firepower": "AP5+/AT6+",
+              "range": 30,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": []
     },
     "ba-transportpanza": {
       "name": "Transportpanza",
@@ -422,6 +515,71 @@
             {
               "firepower": "AP5+/AT5+",
               "range": 45,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Transport",
+          "description": null
+        }
+      ]
+    },
+    "ba-erbeuteter-leman-russ": {
+      "name": "Erbeuteter Leman Russ/Land Raider",
+      "type": "AV",
+      "speed": 25,
+      "armour": 3,
+      "cc": 5,
+      "ff": 5,
+      "notes": "1 Einheit Boys, Bosse, Kommandos oder Grots.",
+      "weapons": [
+        {
+          "name": "Kanonä",
+          "modes": [
+            {
+              "firepower": "AP5+/AT5+",
+              "range": 45,
+              "specialRules": []
+            }
+          ]
+        },
+        {
+          "name": "Fette Wumme",
+          "count": 2,
+          "modes": [
+            {
+              "firepower": "AP6+/AT6+",
+              "range": 30,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Transport",
+          "description": null
+        }
+      ]
+    },
+    "ba-erbeutete-hydra": {
+      "name": "Erbeutete Hydra/Stalker",
+      "type": "AV",
+      "speed": 25,
+      "armour": 4,
+      "cc": 5,
+      "ff": 5,
+      "notes": "1 Einheit Boys, Bosse, Kommandos oder Grots.",
+      "weapons": [
+        {
+          "name": "Flakgeschütz",
+          "modes": [
+            {
+              "firepower": "2x AP6+/AT6+/AA6+",
+              "range": 30,
               "specialRules": []
             }
           ]
@@ -589,6 +747,69 @@
         }
       ]
     },
+    "ba-stampfa": {
+      "name": "Stampfa",
+      "type": "H-AV",
+      "speed": 15,
+      "armour": 5,
+      "cc": 4,
+      "ff": 5,
+      "notes": "Bewaffnet entweder mit drei Kanonän oder mit zwei Kanonän und einem Kampfhammer.",
+      "weapons": [
+        {
+          "name": "Kanonä",
+          "count": "2-3",
+          "modes": [
+            {
+              "firepower": "AP5+/AT5+",
+              "range": 45,
+              "specialRules": []
+            }
+          ]
+        },
+        {
+          "name": "Kampfhammer",
+          "count": "0-1",
+          "modes": [
+            {
+              "firepower": "AP6+/AT6+",
+              "range": 30,
+              "specialRules": []
+            },
+            {
+              "firepower": "Sturmwaffen",
+              "join": "und",
+              "specialRules": [
+                {
+                  "name": "EA(+1)",
+                  "description": "Zusätzliche Angriffe +1"
+                },
+                {
+                  "name": "MW",
+                  "description": "Makrowaffe"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Verstärkte Panzerung",
+          "description": null
+        },
+        {
+          "name": "Geländegängig",
+          "description": null
+        },
+        {
+          "name": "Los geht's",
+          "description": [
+            "Einheiten mit der Sonderregel Los geht's erhalten zusätzlich 5cm Geschwindigkeit, wenn ihr Verband eine Offensive durchführt."
+          ]
+        }
+      ]
+    },
     "ba-mega-transportpanza": {
       "name": "Mega Transportpanza",
       "type": "WE",
@@ -673,299 +894,6 @@
         {
           "name": "Transport",
           "description": null
-        }
-      ]
-    },
-    "ba-jagdbomma": {
-      "name": "Jagdbomma",
-      "type": "AC",
-      "speed": "Jagdbomber (FB)",
-      "armour": 6,
-      "weapons": [
-        {
-          "name": "AC Zwillings-Fette Wumme",
-          "modes": [
-            {
-              "firepower": "AP5+/AT6+/AA5+",
-              "range": 15,
-              "specialRules": [
-                {
-                  "name": "FxF",
-                  "description": "Fixed Forward"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "AC-Panzerknacker-Raketen",
-          "modes": [
-            {
-              "firepower": "AT4+",
-              "range": 30,
-              "specialRules": [
-                {
-                  "name": "FxF",
-                  "description": "Fixed Forward"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": []
-    },
-    "ba-landingsschiff": {
-      "name": "Landungsschiff",
-      "type": "AC/WE",
-      "speed": "Bomber (B)",
-      "armour": 5,
-      "cc": 6,
-      "ff": 4,
-      "notes": "10 Killa Bots, Waaghbikes, Boys, Bosse, Kommandos, Stormboys oder Grots. Kanonänbatterie, Warbuggies, Brennabuggies und Deff Dreads belegen jeweils 2 Plätze. Zusätzlich zu anderen transportierten Einheiten dürfen 4 Grots-Einheiten mitgeführt werden.",
-      "crit": "Das Landungsschiff und alle transportierten Einheiten werden zerstört.",
-      "weapons": [
-        {
-          "name": "AC-Flakka-Dakka-Türme",
-          "modes": [
-            {
-              "firepower": "W3+1x AP5+/AA6+",
-              "range": 15,
-              "specialRules": []
-            }
-          ]
-        },
-        {
-          "name": "AC-Panzerknacker-Raketen",
-          "count": 2,
-          "modes": [
-            {
-              "firepower": "AT4+",
-              "range": 30,
-              "specialRules": [
-                {
-                  "name": "FxF",
-                  "description": "Fixed Forward"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Schadenskapazität 3",
-          "description": null
-        },
-        {
-          "name": "Planetfall",
-          "description": null
-        },
-        {
-          "name": "Verstärkte Panzerung",
-          "description": null
-        },
-        {
-          "name": "Transport",
-          "description": null
-        }
-      ]
-    },
-    "ba-killkreuzer": {
-      "name": "Blood Axes Kill Kroozer",
-      "type": "SC",
-      "notes": "Kann 1 Drop Rok und die darin mitgeführten Einheiten transportieren.",
-      "weapons": [
-        {
-          "name": "Orbitalbombardement",
-          "modes": [
-            {
-              "firepower": "1D6BP, MW"
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Transport",
-          "description": null
-        }
-      ]
-    },
-    "ba-battlekroozer": {
-      "name": "Blood Axes Battlekroozer",
-      "type": "SC",
-      "notes": "Kann 4 Drop Roks und die darin mitgeführten Einheiten transportieren.",
-      "weapons": [
-        {
-          "name": "Orbitalbombardement",
-          "modes": [
-            {
-              "firepower": "1D6+3BP, MW"
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Transport",
-          "description": null
-        }
-      ]
-    },
-    "ba-brennabuggy": {
-      "name": "Brennabuggy",
-      "type": "LV",
-      "speed": 35,
-      "armour": 6,
-      "cc": 6,
-      "ff": 4,
-      "weapons": [
-        {
-          "name": "Brenna",
-          "modes": [
-            {
-              "firepower": "AP4+",
-              "range": 15,
-              "specialRules": [
-                {
-                  "name": "IC",
-                  "description": "Deckung ignorieren"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": []
-    },
-    "ba-buggy": {
-      "name": "Buggy",
-      "type": "LV",
-      "speed": 35,
-      "armour": 5,
-      "cc": 5,
-      "ff": 5,
-      "weapons": [
-        {
-          "name": "Zwillings-Fette Wumme",
-          "modes": [
-            {
-              "firepower": "AP5+/AT6+",
-              "range": 30,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": []
-    },
-    "ba-kanonabatterie": {
-      "name": "Kanonänbatterie",
-      "type": "INF",
-      "speed": 10,
-      "cc": 6,
-      "ff": 5,
-      "weapons": [
-        {
-          "name": "Kanonä",
-          "modes": [
-            {
-              "firepower": "AP5+/AT5+",
-              "range": 45,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": []
-    },
-    "ba-waghbikes": {
-      "name": "Waaghbikes",
-      "type": "INF",
-      "speed": 35,
-      "armour": 5,
-      "cc": 4,
-      "ff": 6,
-      "weapons": [
-        {
-          "name": "Zwillings-Abgesägtä Fette Wumme",
-          "modes": [
-            {
-              "firepower": "AP5+/AT5+",
-              "range": 15,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Beritten",
-          "description": null
-        }
-      ]
-    },
-    "ba-stampfa": {
-      "name": "Stampfa",
-      "type": "H-AV",
-      "speed": 15,
-      "armour": 5,
-      "cc": 4,
-      "ff": 5,
-      "notes": "Bewaffnet entweder mit drei Kanonän oder mit zwei Kanonän und einem Kampfhammer.",
-      "weapons": [
-        {
-          "name": "Kanonä",
-          "count": "2-3",
-          "modes": [
-            {
-              "firepower": "AP5+/AT5+",
-              "range": 45,
-              "specialRules": []
-            }
-          ]
-        },
-        {
-          "name": "Kampfhammer",
-          "count": "0-1",
-          "modes": [
-            {
-              "firepower": "AP6+/AT6+",
-              "range": 30,
-              "specialRules": []
-            },
-            {
-              "firepower": "Sturmwaffen",
-              "join": "und",
-              "specialRules": [
-                {
-                  "name": "EA(+1)",
-                  "description": "Zusätzliche Angriffe +1"
-                },
-                {
-                  "name": "MW",
-                  "description": "Makrowaffe"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Verstärkte Panzerung",
-          "description": null
-        },
-        {
-          "name": "Geländegängig",
-          "description": null
-        },
-        {
-          "name": "Los geht's",
-          "description": [
-            "Einheiten mit der Sonderregel Los geht's erhalten zusätzlich 5cm Geschwindigkeit, wenn ihr Verband eine Offensive durchführt."
-          ]
         }
       ]
     },
@@ -1336,6 +1264,143 @@
         },
         {
           "name": "Bewaffnet entweder mit zwei Zwillings-Mega-Kanonäs oder mit einer Zwillings-Mega-Kanonä und einem Lifta Droppa",
+          "description": null
+        }
+      ]
+    },
+    "ba-jagdbomma": {
+      "name": "Jagdbomma",
+      "type": "AC",
+      "speed": "Jagdbomber (FB)",
+      "armour": 6,
+      "weapons": [
+        {
+          "name": "AC Zwillings-Fette Wumme",
+          "modes": [
+            {
+              "firepower": "AP5+/AT6+/AA5+",
+              "range": 15,
+              "specialRules": [
+                {
+                  "name": "FxF",
+                  "description": "Fixed Forward"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AC-Panzerknacker-Raketen",
+          "modes": [
+            {
+              "firepower": "AT4+",
+              "range": 30,
+              "specialRules": [
+                {
+                  "name": "FxF",
+                  "description": "Fixed Forward"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": []
+    },
+    "ba-landingsschiff": {
+      "name": "Landungsschiff",
+      "type": "AC/WE",
+      "speed": "Bomber (B)",
+      "armour": 5,
+      "cc": 6,
+      "ff": 4,
+      "notes": "10 Killa Bots, Waaghbikes, Boys, Bosse, Kommandos, Stormboys oder Grots. Kanonänbatterie, Warbuggies, Brennabuggies und Deff Dreads belegen jeweils 2 Plätze. Zusätzlich zu anderen transportierten Einheiten dürfen 4 Grots-Einheiten mitgeführt werden.",
+      "crit": "Das Landungsschiff und alle transportierten Einheiten werden zerstört.",
+      "weapons": [
+        {
+          "name": "AC-Flakka-Dakka-Türme",
+          "modes": [
+            {
+              "firepower": "W3+1x AP5+/AA6+",
+              "range": 15,
+              "specialRules": []
+            }
+          ]
+        },
+        {
+          "name": "AC-Panzerknacker-Raketen",
+          "count": 2,
+          "modes": [
+            {
+              "firepower": "AT4+",
+              "range": 30,
+              "specialRules": [
+                {
+                  "name": "FxF",
+                  "description": "Fixed Forward"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Schadenskapazität 3",
+          "description": null
+        },
+        {
+          "name": "Planetfall",
+          "description": null
+        },
+        {
+          "name": "Verstärkte Panzerung",
+          "description": null
+        },
+        {
+          "name": "Transport",
+          "description": null
+        }
+      ]
+    },
+    "ba-killkreuzer": {
+      "name": "Blood Axes Kill Kroozer",
+      "type": "SC",
+      "notes": "Kann 1 Drop Rok und die darin mitgeführten Einheiten transportieren.",
+      "weapons": [
+        {
+          "name": "Orbitalbombardement",
+          "modes": [
+            {
+              "firepower": "1D6BP, MW"
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Transport",
+          "description": null
+        }
+      ]
+    },
+    "ba-battlekroozer": {
+      "name": "Blood Axes Battlekroozer",
+      "type": "SC",
+      "notes": "Kann 4 Drop Roks und die darin mitgeführten Einheiten transportieren.",
+      "weapons": [
+        {
+          "name": "Orbitalbombardement",
+          "modes": [
+            {
+              "firepower": "1D6+3BP, MW"
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Transport",
           "description": null
         }
       ]

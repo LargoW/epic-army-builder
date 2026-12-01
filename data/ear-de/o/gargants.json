@@ -21,36 +21,136 @@
     }
   ],
   "units": {
-    "bam-bigmek": { "name": "Big Mek", "from": "ORK.json", "type": "CH" },
-    "bam-boss": { "name": "Bosse", "from": "ORK.json", "type": "INF" },
-    "bam-oddboy": { "name": "Oddboy", "from": "ORK.json", "type": "CH" },
-    "bam-boys": { "name": "Boys", "from": "ORK.json", "type": "INF" },
-    "bam-grots": { "name": "Grots", "from": "ORK.json", "type": "INF" },
-    "bam-kanonen": { "name": "Kanonänbatterie", "from": "ORK.json", "type": "INF" },
-    "bam-kommandos": { "name": "Kommandos", "from": "ORK.json", "type": "INF" },
-    "bam-posas": { "name": "Posas", "from": "ORK.json", "type": "INF" },
-    "bam-pulsa": { "name": "Pulsa-Raketen", "from": "ORK.json", "type": "LV" },
-    "bam-deffkopta": { "name": "Deffkopta", "from": "ORK.json", "type": "LV" },
-    "bam-transportpanza": { "name": "Transportpanza", "from": "ORK.json", "type": "AV" },
-    "bam-kampfpanza": { "name": "Kampfpanza", "from": "ORK.json", "type": "AV" },
-    "bam-flakpanza": { "name": "Flakpanza", "from": "ORK.json", "type": "AV" },
-    "bam-killa-bot": { "name": "Killa Bot", "from": "ORK.json", "type": "AV" },
-    "bam-deffdread": { "name": "Deff-Dread", "from": "ORK.json", "type": "AV" },
-    "bam-mekadread": { "name": "Meka-Dread", "from": "ORK.json", "type": "AV" },
-    "bam-stampfa": { "name": "Stampfa", "from": "ORK.json", "type": "H-AV" },
-    "bam-megatransport": { "name": "Mega Transportpanza", "from": "ORK.json", "type": "WE" },
-    "bam-megawummen": { "name": "Mega Wummenpanza", "from": "ORK.json", "type": "WE" },
-    "bam-supap": { "name": "Supa-Stampfa", "from": "ORK.json", "type": "WE" },
-    "bam-gargant": { "name": "Gargant", "from": "ORK.json", "type": "WE" },
-    "bam-greatgargant": { "name": "Großer Gargant", "from": "ORK.json", "type": "WE" },
-    "bam-megagargant": { "name": "Mega-Gargant", "from": "ORK.json", "type": "WE" },
-    "bam-jagdbomma": { "name": "Jagdbomma", "from": "ORK.json", "type": "AC" },
-    "bam-bomma": { "name": "Bomma", "from": "ORK.json", "type": "AC" },
-    "bam-killkreuzer": { "name": "Kill-Kreuzer", "from": "ORK.json", "type": "SC" },
-    "bam-schlachtkreuzer": { "name": "Schlachtkreuzer", "from": "ORK.json", "type": "SC" },
-    "bam-brennabuggy": { "name": "Brennabuggy", "from": "ORK.json", "type": "INF" },
-    "bam-waaghbike": { "name": "Waaghbikes", "from": "ORK.json", "type": "INF" },
-    "bam-buggy": { "name": "Buggy", "from": "ORK.json", "type": "INF" }
+    "bam-bigmek": {
+      "name": "Big Mek",
+      "from": "ORK.json",
+      "type": "CH"
+    },
+    "bam-oddboy": {
+      "name": "Oddboy",
+      "from": "ORK.json",
+      "type": "CH"
+    },
+    "bam-boys": {
+      "name": "Boys",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "bam-grots": {
+      "name": "Grots",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "bam-kanonen": {
+      "name": "Kanonänbatterie",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "bam-kommandos": {
+      "name": "Kommandos",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "bam-posas": {
+      "name": "Posas",
+      "from": "ORK.json",
+      "type": "INF"
+    },
+    "bam-pulsa": {
+      "name": "Pulsa-Raketen",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "bam-deffkopta": {
+      "name": "Deffkopta",
+      "from": "ORK.json",
+      "type": "LV"
+    },
+    "bam-transportpanza": {
+      "name": "Transportpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-kampfpanza": {
+      "name": "Kampfpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-flakpanza": {
+      "name": "Flakpanza",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-killa-bot": {
+      "name": "Killa Bot",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-deffdread": {
+      "name": "Deff-Dread",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-mekadread": {
+      "name": "Meka-Dread",
+      "from": "ORK.json",
+      "type": "AV"
+    },
+    "bam-stampfa": {
+      "name": "Stampfa",
+      "from": "ORK.json",
+      "type": "H-AV"
+    },
+    "bam-megatransport": {
+      "name": "Mega Transportpanza",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-megawummen": {
+      "name": "Mega Wummenpanza",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-supap": {
+      "name": "Supa-Stampfa",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-gargant": {
+      "name": "Gargant",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-greatgargant": {
+      "name": "Großer Gargant",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-megagargant": {
+      "name": "Mega-Gargant",
+      "from": "ORK.json",
+      "type": "WE"
+    },
+    "bam-jagdbomma": {
+      "name": "Jagdbomma",
+      "from": "ORK.json",
+      "type": "AC"
+    },
+    "bam-bomma": {
+      "name": "Bomma",
+      "from": "ORK.json",
+      "type": "AC"
+    },
+    "bam-killkreuzer": {
+      "name": "Kill-Kreuzer",
+      "from": "ORK.json",
+      "type": "SC"
+    },
+    "bam-schlachtkreuzer": {
+      "name": "Schlachtkreuzer",
+      "from": "ORK.json",
+      "type": "SC"
+    }
   },
   "sections": [
     {
@@ -94,7 +194,7 @@
       "name": "0–1 Mega Gargant",
       "pts": 950,
       "tags": [
-        "fleet"
+        "gargant"
       ],
       "units": [
         {
@@ -111,7 +211,7 @@
       "name": "Großer Gargant",
       "pts": 750,
       "tags": [
-        "fleet"
+        "gargant"
       ],
       "units": [
         {
@@ -120,8 +220,7 @@
         }
       ],
       "upgrades": [
-        "bam-upgrade-banner-gork",
-        "bam-upgrade-banner-mork"
+        "bam-upgrade-banner-greatgargant"
       ]
     },
     {
@@ -129,7 +228,7 @@
       "name": "Gargant",
       "pts": 550,
       "tags": [
-        "fleet"
+        "gargant"
       ],
       "units": [
         {
@@ -166,10 +265,17 @@
         "bam-upgrade-boys",
         "bam-upgrade-transportpanza",
         "bam-upgrade-killa-bot",
+        "bam-upgrade-kanonen",
+        "bam-upgrade-kommandos",
         "bam-upgrade-flakpanza",
+        "bam-upgrade-kampfpanza",
+        "bam-upgrade-deffkopta-35",
         "bam-upgrade-deffdread",
         "bam-upgrade-boysgrots",
-        "bam-upgrade-stampfa"
+        "bam-upgrade-stampfa",
+        "bam-upgrade-megatransport",
+        "bam-upgrade-oddboy-mob",
+        "bam-upgrade-posas-max2"
       ]
     },
     {
@@ -181,19 +287,22 @@
       ],
       "units": [
         {
-          "unit": "bam-deffkopta",
-          "count": 4
+          "oneOf": [
+            "bam-deffkopta",
+            "bam-flakpanza",
+            "bam-kampfpanza"
+          ],
+          "count": 4,
+          "mixed": true
         }
       ],
       "upgrades": [
-        "bam-upgrade-brennabuggy",
-        "bam-upgrade-waaghbike",
-        "bam-upgrade-buggy",
+        "bam-upgrade-deffkopta-30",
         "bam-upgrade-flakpanza",
         "bam-upgrade-kampfpanza",
-        "bam-upgrade-deffkopta",
+        "bam-upgrade-posas-max1",
         "bam-upgrade-mega-wummenpanza",
-        "bam-upgrade-oddboy"
+        "bam-upgrade-oddboy-blitz"
       ]
     },
     {
@@ -215,13 +324,17 @@
         {
           "unit": "bam-grots",
           "count": 1
+        },
+        {
+          "unit": "bam-megawummen",
+          "count": 1
         }
       ],
       "upgrades": [
         "bam-upgrade-flakpanza",
         "bam-upgrade-kampfpanza",
-        "bam-upgrade-deffkopta",
-        "bam-upgrade-mega-wummenpanza"
+        "bam-upgrade-deffkopta-35",
+        "bam-upgrade-oddboy-blitz"
       ]
     },
     {
@@ -241,8 +354,8 @@
         "bam-upgrade-kanonen",
         "bam-upgrade-pulsa",
         "bam-upgrade-flakpanza",
-        "bam-upgrade-deffdread",
-        "bam-upgrade-oddboy"
+        "bam-upgrade-oddboy-kanonen",
+        "bam-upgrade-posas-max1"
       ]
     },
     {
@@ -259,17 +372,37 @@
         }
       ],
       "upgrades": [
-        "bam-upgrade-transportpanza",
-        "bam-upgrade-kanonen",
+        "bam-upgrade-kanonen-20",
         "bam-upgrade-flakpanza",
-        "bam-upgrade-boss",
-        "bam-upgrade-oddboy"
+        "bam-upgrade-stampfa-unlim",
+        "bam-upgrade-posas-max1",
+        "bam-upgrade-oddboy-kanonen"
       ]
     },
     {
       "id": "bam-mekdread",
       "name": "Big Mek-Dread-Mob",
       "pts": 125,
+      "sizes": [
+        {
+          "id": "n",
+          "label": "Normal",
+          "mult": 1,
+          "pts": 125
+        },
+        {
+          "id": "g",
+          "label": "Groß (×2)",
+          "mult": 2,
+          "pts": 225
+        },
+        {
+          "id": "r",
+          "label": "Riesig (×3)",
+          "mult": 3,
+          "pts": 325
+        }
+      ],
       "tags": [
         "main"
       ],
@@ -308,8 +441,8 @@
         "bam-upgrade-flakpanza",
         "bam-upgrade-deffdread",
         "bam-upgrade-stampfa",
-        "bam-upgrade-supap",
-        "bam-upgrade-mekadread"
+        "bam-upgrade-mekadread",
+        "bam-upgrade-supap"
       ]
     },
     {
@@ -388,6 +521,24 @@
       ]
     },
     {
+      "id": "bam-upgrade-banner-greatgargant",
+      "name": "Banner des Garganten",
+      "variants": [
+        {
+          "id": "gork",
+          "label": "Riesenbanner des Gork (Inspirierend)",
+          "pts": 50,
+          "effects": []
+        },
+        {
+          "id": "mork",
+          "label": "Großbanner des Mork (Anführer; darf nicht mit Big Mek kombiniert werden)",
+          "pts": 25,
+          "effects": []
+        }
+      ]
+    },
+    {
       "id": "bam-upgrade-boys",
       "name": "Boys",
       "variants": [
@@ -445,6 +596,63 @@
       ]
     },
     {
+      "id": "bam-upgrade-kanonen",
+      "name": "Kanonänbatterie",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kanonänbatterie",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-kanonen",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-kanonen-20",
+      "name": "Kanonänbatterie",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kanonänbatterie",
+          "pts": 20,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-kanonen",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-kommandos",
+      "name": "Kommandos",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kommandos",
+          "pts": 25,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-kommandos",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bam-upgrade-flakpanza",
       "name": "Flakpanza",
       "variants": [
@@ -457,6 +665,82 @@
             {
               "op": "add",
               "unit": "bam-flakpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-kampfpanza",
+      "name": "Kampfpanza",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Kampfpanza",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-kampfpanza",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-deffkopta-30",
+      "name": "Deffkopta",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deffkopta",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-deffkopta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-deffkopta-35",
+      "name": "Deffkopta",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Deffkopta",
+          "pts": 35,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-deffkopta",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-pulsa",
+      "name": "Pulsa-Raketen",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Pulsa-Raketen",
+          "pts": 30,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-pulsa",
               "count": 1
             }
           ]
@@ -507,8 +791,48 @@
       ]
     },
     {
+      "id": "bam-upgrade-posas-max2",
+      "name": "Posas (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Posas",
+          "pts": 35,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-posas",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-posas-max1",
+      "name": "Posas (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Posas",
+          "pts": 35,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-posas",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bam-upgrade-stampfa",
-      "name": "Stampfa",
+      "name": "Stampfa (0–3)",
       "variants": [
         {
           "id": "n",
@@ -527,19 +851,18 @@
       ]
     },
     {
-      "id": "bam-upgrade-jagdbomma",
-      "name": "Jagdbomma",
+      "id": "bam-upgrade-stampfa-unlim",
+      "name": "Stampfa",
       "variants": [
         {
           "id": "n",
-          "label": "Jagdbomma",
-          "pts": 50,
+          "label": "Stampfa",
+          "pts": 60,
           "perUnit": true,
-          "max": 6,
           "effects": [
             {
               "op": "add",
-              "unit": "bam-jagdbomma",
+              "unit": "bam-stampfa",
               "count": 1
             }
           ]
@@ -547,18 +870,19 @@
       ]
     },
     {
-      "id": "bam-upgrade-brennabuggy",
-      "name": "Brennabuggy",
+      "id": "bam-upgrade-mekadread",
+      "name": "Meka-Dread (0–1)",
       "variants": [
         {
           "id": "n",
-          "label": "Brennabuggy",
-          "pts": 25,
+          "label": "Meka-Dread",
+          "pts": 60,
           "perUnit": true,
+          "max": 1,
           "effects": [
             {
               "op": "add",
-              "unit": "bam-brennabuggy",
+              "unit": "bam-mekadread",
               "count": 1
             }
           ]
@@ -566,56 +890,19 @@
       ]
     },
     {
-      "id": "bam-upgrade-waaghbike",
-      "name": "Waaghbikes",
+      "id": "bam-upgrade-megatransport",
+      "name": "Mega Transportpanza (0–1)",
       "variants": [
         {
           "id": "n",
-          "label": "Waaghbikes",
-          "pts": 25,
+          "label": "Mega Transportpanza",
+          "pts": 100,
           "perUnit": true,
+          "max": 1,
           "effects": [
             {
               "op": "add",
-              "unit": "bam-waaghbike",
-              "count": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bam-upgrade-buggy",
-      "name": "Buggy",
-      "variants": [
-        {
-          "id": "n",
-          "label": "Buggy",
-          "pts": 25,
-          "perUnit": true,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-buggy",
-              "count": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bam-upgrade-deffkopta",
-      "name": "Deffkopta",
-      "variants": [
-        {
-          "id": "n",
-          "label": "Deffkopta",
-          "pts": 35,
-          "perUnit": true,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-deffkopta",
+              "unit": "bam-megatransport",
               "count": 1
             }
           ]
@@ -624,14 +911,14 @@
     },
     {
       "id": "bam-upgrade-mega-wummenpanza",
-      "name": "Mega Wummenpanza",
+      "name": "Mega Wummenpanza (0–1)",
       "variants": [
         {
           "id": "n",
           "label": "Mega Wummenpanza",
           "pts": 100,
           "perUnit": true,
-          "max": 2,
+          "max": 1,
           "effects": [
             {
               "op": "add",
@@ -643,8 +930,8 @@
       ]
     },
     {
-      "id": "bam-upgrade-oddboy",
-      "name": "Oddboy",
+      "id": "bam-upgrade-oddboy-mob",
+      "name": "Oddboy (0–1)",
       "variants": [
         {
           "id": "n",
@@ -654,8 +941,54 @@
           "max": 1,
           "requires": [
             "bam-megatransport",
+            "bam-kanonen",
+            "bam-kampfpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-oddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-oddboy-blitz",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
             "bam-megawummen",
-            "bam-kampfpanza",
+            "bam-kampfpanza"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "bam-oddboy",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bam-upgrade-oddboy-kanonen",
+      "name": "Oddboy (0–1)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Oddboy",
+          "pts": 50,
+          "perUnit": true,
+          "max": 1,
+          "requires": [
             "bam-kanonen"
           ],
           "effects": [
@@ -669,18 +1002,17 @@
       ]
     },
     {
-      "id": "bam-upgrade-kanonen",
-      "name": "Kanonänbatterie",
+      "id": "bam-upgrade-supap",
+      "name": "Supa-Stampfa (0–1)",
       "variants": [
         {
-          "id": "n",
-          "label": "Kanonänbatterie",
-          "pts": 25,
-          "perUnit": true,
+          "id": "1",
+          "label": "Füge 1 Supa-Stampfa hinzu",
+          "pts": 225,
           "effects": [
             {
               "op": "add",
-              "unit": "bam-kanonen",
+              "unit": "bam-supap",
               "count": 1
             }
           ]
@@ -688,38 +1020,19 @@
       ]
     },
     {
-      "id": "bam-upgrade-kampfpanza",
-      "name": "Kampfpanza",
+      "id": "bam-upgrade-jagdbomma",
+      "name": "Jagdbomma (0–6)",
       "variants": [
         {
           "id": "n",
-          "label": "Kampfpanza",
-          "pts": 30,
+          "label": "Jagdbomma",
+          "pts": 50,
           "perUnit": true,
+          "max": 6,
           "effects": [
             {
               "op": "add",
-              "unit": "bam-kampfpanza",
-              "count": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bam-upgrade-boss",
-      "name": "Bosse",
-      "variants": [
-        {
-          "id": "n",
-          "label": "Bosse",
-          "pts": 35,
-          "perUnit": true,
-          "max": 1,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-boss",
+              "unit": "bam-jagdbomma",
               "count": 1
             }
           ]
@@ -744,68 +1057,47 @@
           ]
         }
       ]
-    },
-    {
-      "id": "bam-upgrade-pulsa",
-      "name": "Pulsa-Raketen",
-      "variants": [
-        {
-          "id": "n",
-          "label": "Pulsa-Raketen",
-          "pts": 60,
-          "perUnit": true,
-          "max": 3,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-pulsa",
-              "count": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bam-upgrade-mekadread",
-      "name": "Meka-Dread",
-      "variants": [
-        {
-          "id": "n",
-          "label": "Meka-Dread",
-          "pts": 50,
-          "perUnit": true,
-          "max": 1,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-mekadread",
-              "count": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bam-upgrade-supap",
-      "name": "Supa-Stampfa",
-      "variants": [
-        {
-          "id": "1",
-          "label": "Füge 1 Supa-Stampfa hinzu",
-          "pts": 225,
-          "effects": [
-            {
-              "op": "add",
-              "unit": "bam-supap",
-              "count": 1
-            }
-          ]
-        }
-      ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "mob-per-gargant",
+      "from": [
+        "tag:main"
+      ],
+      "max": 3,
+      "forEach": [
+        "tag:gargant"
+      ]
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "mega-gargant-once",
+      "from": [
+        "bam-mega-gargant"
+      ],
+      "max": 1,
+      "perArmy": true
+    },
+    {
+      "id": "kroozer-once",
+      "from": [
+        "bam-kroozer"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
     {
       "id": "once-per-formation",
