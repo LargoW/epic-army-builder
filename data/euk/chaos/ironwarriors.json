@@ -1,0 +1,1173 @@
+{
+  "schema": 0,
+  "ruleset": "epic-uk",
+  "lang": "en",
+  "id": "euk/chaos/ironwarriors",
+  "name": "Iron Warriors",
+  "faction": "Chaos Space Marines",
+  "version": "210826",
+  "source": {
+    "file": "Iron Warriors Quick Ref 210826.pdf",
+    "version": "210826"
+  },
+  "strategy": 4,
+  "initiative": [
+    {
+      "formations": [
+        "tag:navy"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
+  ],
+  "pools": [],
+  "units": {
+    "iw-lord": {
+      "name": "Iron Warriors Lord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "iw-warsmith": {
+      "name": "Iron Warriors Warsmith",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "iw-daemon-prince": {
+      "name": "Daemon Prince",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-daemon-prince-winged": {
+      "name": "Daemon Prince with Wings",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-daemon-prince-supreme": {
+      "name": "Daemon Prince (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-daemon-prince-supreme-winged": {
+      "name": "Daemon Prince with Wings (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-csm": {
+      "name": "Chaos Space Marine",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-chosen": {
+      "name": "Chaos Space Marine Chosen",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-havoc": {
+      "name": "Chaos Space Marine Havocs",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-assault-marine": {
+      "name": "Iron Warriors Assault Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-breacher": {
+      "name": "Breachers",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-terminator": {
+      "name": "Iron Warriors Terminators",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-obliterator": {
+      "name": "Chaos Obliterators",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "iw-dreadnought": {
+      "name": "Chaos Siege Dreadnought",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-basilisk": {
+      "name": "Chaos Basilisk",
+      "type": "AV",
+      "from": "IG.json"
+    },
+    "iw-hunter": {
+      "name": "Chaos Hunter",
+      "type": "AV",
+      "from": "IG.json"
+    },
+    "iw-defiler": {
+      "name": "Chaos Defiler",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "iw-stormsword": {
+      "name": "Chaos Stormsword",
+      "type": "WE",
+      "from": "IG.json"
+    },
+    "iw-decimator": {
+      "name": "Chaos Decimator",
+      "type": "WE",
+      "from": "darkmechanicus.json"
+    },
+    "iw-ordinatus-chaotica": {
+      "name": "Chaos Ordinatus Chaotica",
+      "type": "WE",
+      "from": "darkmechanicus.json"
+    },
+    "iw-ravager-titan": {
+      "name": "Chaos Ravager Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "iw-siegelord-titan": {
+      "name": "Chaos Siegelord Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "iw-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "iw-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "iw-harbinger": {
+      "name": "Chaos Harbinger Bomber",
+      "type": "WE",
+      "from": "chaosnavy.json"
+    },
+    "iw-devastation-cruiser": {
+      "name": "Chaos Devastation Class Cruiser",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "iw-despoiler-battleship": {
+      "name": "Chaos Despoiler Class Battleship",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    }
+  },
+  "sections": [
+    {
+      "id": "core",
+      "name": "Iron Warriors Core Formations",
+      "formations": [
+        "f-iw-company",
+        "f-iw-defiler-assault-pack",
+        "f-iw-vindicator-company"
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "Iron Warriors Elite Formations",
+      "description": "Up to one for each Iron Warriors Core Formation taken",
+      "formations": [
+        "f-iw-obliterators",
+        "f-iw-decimators",
+        "f-iw-chosen",
+        "f-iw-terminators",
+        "f-iw-dreadnought-pack"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Iron Warriors Support Formations",
+      "description": "Up to two for each Iron Warriors Core Formation taken",
+      "formations": [
+        "f-iw-armoured-company",
+        "f-iw-artillery-battery",
+        "f-iw-havocs",
+        "f-iw-stormsword-company",
+        "f-iw-siegehammer"
+      ]
+    },
+    {
+      "id": "titans",
+      "name": "Aircraft, Spacecraft, War Engines and Titans",
+      "formations": [
+        "f-iw-hellblade-flight",
+        "f-iw-helltalon-flight",
+        "f-iw-harbinger",
+        "f-iw-spacecraft",
+        "f-iw-ordinatus-chaotica",
+        "f-iw-ravager-titan",
+        "f-iw-siegelord-titan"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "id": "f-iw-company",
+      "name": "Iron Warriors Company",
+      "pts": 300,
+      "tags": [
+        "core"
+      ],
+      "units": [
+        {
+          "unit": "iw-lord",
+          "count": 1
+        },
+        {
+          "unit": "iw-csm",
+          "count": 6
+        },
+        {
+          "unit": "iw-havoc",
+          "count": 2
+        }
+      ],
+      "unitsText": "One Iron Warriors Lord character, six Chaos Space Marines units and two Chaos Space Marine Havocs units",
+      "upgrades": [
+        "u-iw-warsmith",
+        "u-iw-daemon-prince",
+        "u-iw-dreadnoughts",
+        "u-iw-land-raiders",
+        "u-iw-vindicators",
+        "u-iw-rhinos",
+        "u-iw-obliterators",
+        "u-iw-havocs"
+      ]
+    },
+    {
+      "id": "f-iw-defiler-assault-pack",
+      "name": "Defiler Assault Pack",
+      "pts": 275,
+      "tags": [
+        "core"
+      ],
+      "units": [
+        {
+          "unit": "iw-defiler",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Defilers",
+      "upgrades": [
+        "u-iw-defilers",
+        "u-iw-dreadnoughts"
+      ]
+    },
+    {
+      "id": "f-iw-vindicator-company",
+      "name": "Vindicator Company",
+      "pts": 250,
+      "tags": [
+        "core"
+      ],
+      "units": [
+        {
+          "unit": "iw-vindicator",
+          "count": 6
+        }
+      ],
+      "unitsText": "Six Chaos Vindicators",
+      "upgrades": [
+        "u-iw-vindicators",
+        "u-iw-hunter"
+      ]
+    },
+    {
+      "id": "f-iw-armoured-company",
+      "name": "Armoured Company",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "iw-predator",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Predators",
+      "upgrades": [
+        "u-iw-armoured-predators",
+        "u-iw-armoured-land-raiders",
+        "u-iw-basilisk",
+        "u-iw-hunter"
+      ]
+    },
+    {
+      "id": "f-iw-artillery-battery",
+      "name": "Artillery Battery",
+      "pts": 275,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "iw-basilisk",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Basilisks",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-havocs",
+      "name": "Havocs",
+      "pts": 350,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "iw-lord",
+          "count": 1
+        },
+        {
+          "unit": "iw-havoc",
+          "count": 4
+        },
+        {
+          "unit": "iw-land-raider",
+          "count": 2
+        }
+      ],
+      "unitsText": "One Iron Warriors Lord character, four Chaos Havocs units and two Chaos Land Raiders",
+      "upgrades": [
+        "u-iw-basilisk",
+        "u-iw-vindicators",
+        "u-iw-dreadnoughts",
+        "u-iw-warsmith",
+        "u-iw-havocs"
+      ]
+    },
+    {
+      "id": "f-iw-stormsword-company",
+      "name": "Stormsword Company",
+      "pts": 550,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "iw-stormsword",
+          "count": 3
+        }
+      ],
+      "unitsText": "Three Chaos Stormswords",
+      "upgrades": [
+        "u-iw-basilisk",
+        "u-iw-vindicators",
+        "u-iw-defiler"
+      ]
+    },
+    {
+      "id": "f-iw-siegehammer",
+      "name": "Siegehammer",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "iw-lord",
+          "count": 1
+        },
+        {
+          "oneOf": [
+            "iw-assault-marine",
+            "iw-breacher"
+          ],
+          "mixed": true,
+          "count": 6
+        }
+      ],
+      "unitsText": "One Iron Warriors Lord character and six of any mix of Iron Warriors Assault Marines or Breachers",
+      "upgrades": [
+        "u-iw-warsmith",
+        "u-iw-rhinos",
+        "u-iw-vindicators",
+        "u-iw-dreadnoughts",
+        "u-iw-dreadclaws"
+      ]
+    },
+    {
+      "id": "f-iw-obliterators",
+      "name": "Obliterators",
+      "pts": 425,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "iw-obliterator",
+          "count": 5
+        }
+      ],
+      "unitsText": "Five Chaos Obliterators",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-decimators",
+      "name": "Decimators",
+      "pts": 225,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "iw-decimator",
+          "count": 1
+        }
+      ],
+      "unitsText": "One to three Chaos Decimators",
+      "upgrades": [
+        "u-iw-basilisk",
+        "u-iw-vindicators",
+        "u-iw-defiler"
+      ]
+    },
+    {
+      "id": "f-iw-chosen",
+      "name": "Chosen",
+      "pts": 125,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "iw-chosen",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Space Marine Chosen units",
+      "upgrades": [
+        "u-iw-rhinos",
+        "u-iw-dreadclaws"
+      ]
+    },
+    {
+      "id": "f-iw-terminators",
+      "name": "Terminators",
+      "pts": 225,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "iw-lord",
+          "count": 1
+        },
+        {
+          "unit": "iw-terminator",
+          "count": 4
+        }
+      ],
+      "unitsText": "One Iron Warriors Lord character and four Iron Warriors Terminators units",
+      "upgrades": [
+        "u-iw-dreadnoughts",
+        "u-iw-land-raiders",
+        "u-iw-defilers",
+        "u-iw-warsmith",
+        "u-iw-daemon-prince",
+        "u-iw-obliterators",
+        "u-iw-terminator-extra",
+        "u-iw-teleport"
+      ]
+    },
+    {
+      "id": "f-iw-dreadnought-pack",
+      "name": "Dreadnought Pack",
+      "pts": 250,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "iw-dreadnought",
+          "count": 5
+        }
+      ],
+      "unitsText": "Five Chaos Siege Dreadnoughts",
+      "upgrades": [
+        "u-iw-defilers",
+        "u-iw-dreadclaws"
+      ]
+    },
+    {
+      "id": "f-iw-hellblade-flight",
+      "name": "Hellblade Flight",
+      "pts": 200,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "iw-hellblade",
+          "count": 3
+        }
+      ],
+      "unitsText": "Three Chaos Hellblade Fighters",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-helltalon-flight",
+      "name": "Helltalon Flight",
+      "pts": 225,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "iw-helltalon",
+          "count": 2
+        }
+      ],
+      "unitsText": "Two Chaos Helltalon Fighter Bombers",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-harbinger",
+      "name": "Harbinger Bomber",
+      "pts": 400,
+      "tags": [
+        "war-engine",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "iw-harbinger",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Harbinger Bomber",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-spacecraft",
+      "name": "0-1 Spacecraft",
+      "pts": 150,
+      "tags": [
+        "spacecraft",
+        "navy"
+      ],
+      "sizes": [
+        {
+          "id": "devastation",
+          "label": "One Devastation Class Cruiser",
+          "pts": 150,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "iw-devastation-cruiser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "despoiler",
+          "label": "One Despoiler Class Battleship",
+          "pts": 250,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "iw-despoiler-battleship",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "iw-devastation-cruiser",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Devastation Class Cruiser or One Chaos Despoiler Class Battleship",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-ordinatus-chaotica",
+      "name": "Chaos Ordinatus Chaotica",
+      "pts": 525,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "iw-ordinatus-chaotica",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Ordinatus Chaotica",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-ravager-titan",
+      "name": "Chaos Ravager Titan",
+      "pts": 650,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "iw-ravager-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Ravager Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-iw-siegelord-titan",
+      "name": "Chaos Siegelord Titan",
+      "pts": 800,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "iw-siegelord-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Siegelord Titan",
+      "upgrades": []
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "u-iw-warsmith",
+      "name": "Warsmith",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace one Iron Warriors Lord character with an Iron Warriors Warsmith character",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-lord",
+              "to": "iw-warsmith",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-daemon-prince",
+      "name": "Daemon Prince",
+      "variants": [
+        {
+          "id": "prince",
+          "label": "Replace the unit in the formation that includes the Iron Warriors Lord or Warsmith character with a Daemon Prince unit",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-lord",
+              "to": "iw-daemon-prince",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-winged",
+          "label": "Replace the unit in the formation that includes the Iron Warriors Lord or Warsmith character with a Daemon Prince with Wings",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-lord",
+              "to": "iw-daemon-prince-winged",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme",
+          "label": "Replace the Iron Warriors Warsmith character with a Daemon Prince unit as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-warsmith",
+              "to": "iw-daemon-prince-supreme",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme-winged",
+          "label": "Replace the Iron Warriors Warsmith character with a Daemon Prince with Wings as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-warsmith",
+              "to": "iw-daemon-prince-supreme-winged",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-terminator-extra",
+      "name": "Terminators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one or two Iron Warriors Terminators units for 60 points each",
+          "pts": 60,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-terminator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-teleport",
+      "name": "Teleport",
+      "variants": [
+        {
+          "id": "1",
+          "label": "All Iron Warriors Terminators may have Teleport",
+          "pts": 50
+        }
+      ]
+    },
+    {
+      "id": "u-iw-havocs",
+      "name": "Havocs",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add two Chaos Havocs units for 75 points",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-havoc",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Add two Chaos Havocs units and one Chaos Land Raider for 150 points",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-havoc",
+              "count": 2
+            },
+            {
+              "op": "add",
+              "unit": "iw-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-dreadclaws",
+      "name": "Dreadclaws",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add enough Dreadclaws to transport all units in the formation",
+          "pts": 5,
+          "perUnit": true,
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "u-iw-dreadnoughts",
+      "name": "Dreadnoughts",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one or two Chaos Siege Dreadnoughts",
+          "pts": 50,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-dreadnought",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-defilers",
+      "name": "Defilers",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one to three Chaos Defilers",
+          "pts": 65,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-defiler",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-vindicators",
+      "name": "Vindicators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one to three Chaos Vindicators",
+          "pts": 35,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-vindicator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-rhinos",
+      "name": "Rhinos",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add exactly enough Chaos Rhinos to transport all units in the formation after any upgrades have been added. No transport spaces may be left over if possible.",
+          "pts": 10,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-rhino",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-basilisk",
+      "name": "Basilisks",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one to three Chaos Basilisks",
+          "pts": 60,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-basilisk",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Land Raider",
+          "pts": 75,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Add two Chaos Land Raiders",
+          "pts": 125,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-land-raider",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-armoured-predators",
+      "name": "Predators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to four Chaos Predators",
+          "pts": 50,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-predator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-armoured-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace any number of Chaos Predators with Chaos Land Raiders for +25 points each",
+          "pts": 25,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "iw-predator",
+              "to": "iw-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-obliterators",
+      "name": "Obliterators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one to three Chaos Obliterators",
+          "pts": 75,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-obliterator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-iw-hunter",
+      "name": "Chaos Hunter",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Hunter",
+          "pts": 50,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-hunter",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Add two Chaos Hunters",
+          "pts": 75,
+          "perUnit": true,
+          "max": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "iw-hunter",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "id": "csm-rhino",
+      "vehicle": "iw-rhino",
+      "capacity": 2,
+      "minimum": true,
+      "pts": 10,
+      "appliesTo": [
+        "f-iw-company",
+        "f-iw-chosen",
+        "f-iw-havocs",
+        "f-iw-siegehammer"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "iw-terminator",
+          "iw-obliterator",
+          "iw-daemon-prince",
+          "iw-daemon-prince-winged",
+          "iw-daemon-prince-supreme",
+          "iw-daemon-prince-supreme-winged"
+        ],
+        "excludeRules": [
+          "Mounted",
+          "Jump Packs"
+        ]
+      },
+      "rule": "Add exactly enough Chaos Rhinos to transport all units in the formation after any upgrades have been added. No transport spaces may be left over if possible."
+    }
+  ],
+  "formationConstraints": [
+    {
+      "id": "elite-per-core",
+      "from": [
+        "tag:elite"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 1,
+      "description": "Up to one Elite formation for each Iron Warriors Core Formation taken."
+    },
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2,
+      "description": "Up to two Support formations for each Iron Warriors Core Formation taken."
+    },
+    {
+      "id": "titans-navy-share",
+      "from": [
+        "tag:aircraft",
+        "tag:spacecraft",
+        "tag:war-engine"
+      ],
+      "maxShare": [
+        1,
+        3
+      ],
+      "description": "No more than one third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans."
+    },
+    {
+      "id": "spacecraft-limit",
+      "from": [
+        "f-iw-spacecraft"
+      ],
+      "max": 1
+    }
+  ],
+  "upgradeConstraints": [
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true,
+      "description": "Each different allowed upgrade may be taken once by each formation."
+    },
+    {
+      "id": "formation-max-four",
+      "from": [
+        "*"
+      ],
+      "maxTotal": 4,
+      "perFormation": true,
+      "description": "Up to four allowed upgrades may be taken by each formation."
+    },
+    {
+      "id": "warlord-per-army",
+      "from": [
+        "u-iw-warsmith"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Warsmith per army."
+    },
+    {
+      "id": "daemon-prince-per-army",
+      "from": [
+        "u-iw-daemon-prince"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Daemon Prince per army."
+    }
+  ]
+}

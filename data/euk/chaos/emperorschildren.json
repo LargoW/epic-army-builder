@@ -1,0 +1,1180 @@
+{
+  "schema": 0,
+  "ruleset": "epic-uk",
+  "lang": "en",
+  "id": "euk/chaos/emperorschildren",
+  "name": "Emperor's Children",
+  "faction": "Chaos Space Marines",
+  "version": "171126",
+  "source": {
+    "file": "Emperor's Children Quick Ref 171126.pdf",
+    "version": "171126"
+  },
+  "strategy": 4,
+  "initiative": [
+    {
+      "formations": [
+        "tag:navy"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "f-ec-daemonic-knights"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
+  ],
+  "pools": [
+    {
+      "id": "lesser",
+      "name": "Lesser Daemon Pool",
+      "paid": [
+        "f-ec-lesser-daemon-pool"
+      ],
+      "free": [
+        {
+          "upgrade": "u-ec-daemonic-pact",
+          "label": "Daemonic Pact"
+        }
+      ]
+    },
+    {
+      "id": "greater",
+      "name": "Greater Daemon Pool",
+      "paid": [
+        "f-ec-greater-daemon-pool"
+      ],
+      "free": []
+    }
+  ],
+  "units": {
+    "ec-lord": {
+      "name": "Chaos Space Marine Lord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "ec-warlord": {
+      "name": "Chaos Space Marine Warlord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "ec-champion": {
+      "name": "Chaos Space Marine Champion",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "ec-icon-bearer": {
+      "name": "Chaos Space Marine Icon Bearer",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "ec-daemon-prince": {
+      "name": "Emperor's Children Daemon Prince",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-daemon-prince-winged": {
+      "name": "Emperor's Children Daemon Prince with Wings",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-daemon-prince-supreme": {
+      "name": "Emperor's Children Daemon Prince (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-daemon-prince-supreme-winged": {
+      "name": "Emperor's Children Daemon Prince with Wings (Supreme Commander)",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-csm": {
+      "name": "Chaos Space Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-noise-marine": {
+      "name": "Noise Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-havoc": {
+      "name": "Emperor's Children Havocs",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-infractor": {
+      "name": "Infractors",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-flawless-blade": {
+      "name": "Flawless Blade",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-terminator": {
+      "name": "Emperor's Children Terminators",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-bike": {
+      "name": "Emperor's Children Bikes",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "ec-dreadnought": {
+      "name": "Chaos Dreadnought",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-defiler": {
+      "name": "Emperor's Children Defiler",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-daemon-knight": {
+      "name": "Chaos Daemon Knight",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "ec-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "ec-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "ec-devastation-cruiser": {
+      "name": "Chaos Devastation Class Cruiser",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "ec-despoiler-battleship": {
+      "name": "Chaos Despoiler Class Battleship",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "ec-questor-titan": {
+      "name": "Chaos Questor Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "ec-subjugator-titan": {
+      "name": "Chaos Subjugator Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "ec-reviler-titan": {
+      "name": "Chaos Reviler Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "ec-painlord-titan": {
+      "name": "Chaos Painlord Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "ec-daemon-beasts": {
+      "name": "Daemonic Beasts – Lesser Daemons",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "ec-daemonettes": {
+      "name": "Daemonettes – Lesser Daemons of Slaanesh",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "ec-daemonettes-steeds": {
+      "name": "Daemonettes on Steeds – Lesser Daemons of Slaanesh",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "ec-keeper-of-secrets": {
+      "name": "Keeper of Secrets – Greater Daemon of Slaanesh",
+      "type": "WE",
+      "from": "daemons.json"
+    }
+  },
+  "sections": [
+    {
+      "id": "core",
+      "name": "Emperor's Children Core Formations",
+      "formations": [
+        "f-ec-retinue",
+        "f-ec-blade-host"
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "Emperor's Children Elite Formations",
+      "description": "Up to one for each Emperor’s Children Core Formations taken",
+      "formations": [
+        "f-ec-terminators",
+        "f-ec-bike-company"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Emperor's Children Support Formations",
+      "description": "Up to two for each Emperor’s Children Core Formation taken",
+      "formations": [
+        "f-ec-armoured-company",
+        "f-ec-defiler-pack",
+        "f-ec-chaos-space-marines",
+        "f-ec-daemonic-knights"
+      ]
+    },
+    {
+      "id": "titans",
+      "name": "Aircraft, Spacecraft, War Engines and Titans",
+      "formations": [
+        "f-ec-hellblade-flight",
+        "f-ec-helltalon-flight",
+        "f-ec-spacecraft",
+        "f-ec-questor-titan",
+        "f-ec-subjugator-titan",
+        "f-ec-reviler-titan",
+        "f-ec-painlord-titan"
+      ]
+    },
+    {
+      "id": "daemons",
+      "name": "Daemons of Chaos",
+      "formations": [
+        "f-ec-lesser-daemon-pool",
+        "f-ec-greater-daemon-pool"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "id": "f-ec-retinue",
+      "name": "Emperor's Children Retinue",
+      "pts": 275,
+      "tags": [
+        "core",
+        "retinue"
+      ],
+      "units": [
+        {
+          "unit": "ec-lord",
+          "count": 1
+        },
+        {
+          "unit": "ec-noise-marine",
+          "count": 6
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and six Noise Marine units",
+      "upgrades": [
+        "u-ec-warlord",
+        "u-ec-champion",
+        "u-ec-land-raiders",
+        "u-ec-vindicators",
+        "u-ec-daemon-prince",
+        "u-ec-daemonic-pact",
+        "u-ec-defilers",
+        "u-ec-dreadnoughts",
+        "u-ec-havocs",
+        "u-ec-icon-bearer",
+        "u-ec-rhinos"
+      ]
+    },
+    {
+      "id": "f-ec-blade-host",
+      "name": "Emperor's Children Blade Host",
+      "pts": 275,
+      "tags": [
+        "core"
+      ],
+      "units": [
+        {
+          "unit": "ec-lord",
+          "count": 1
+        },
+        {
+          "unit": "ec-infractor",
+          "count": 6
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and six Infractor units",
+      "upgrades": [
+        "u-ec-flawless-blade",
+        "u-ec-daemonic-pact",
+        "u-ec-warlord",
+        "u-ec-icon-bearer",
+        "u-ec-champion",
+        "u-ec-daemon-prince"
+      ]
+    },
+    {
+      "id": "f-ec-terminators",
+      "name": "Emperor's Children Terminators",
+      "pts": 350,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "ec-lord",
+          "count": 1
+        },
+        {
+          "unit": "ec-terminator",
+          "count": 4
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and four Emperor’s Children Terminator units",
+      "upgrades": [
+        "u-ec-warlord",
+        "u-ec-champion",
+        "u-ec-daemonic-pact",
+        "u-ec-daemon-prince",
+        "u-ec-defilers",
+        "u-ec-dreadnoughts",
+        "u-ec-icon-bearer",
+        "u-ec-land-raiders",
+        "u-ec-teleport"
+      ]
+    },
+    {
+      "id": "f-ec-bike-company",
+      "name": "Bike Company",
+      "pts": 300,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "ec-lord",
+          "count": 1
+        },
+        {
+          "unit": "ec-bike",
+          "count": 6
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and six Emperor’s Children Bike units",
+      "upgrades": [
+        "u-ec-daemonic-pact"
+      ]
+    },
+    {
+      "id": "f-ec-armoured-company",
+      "name": "Armoured Company",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ec-predator",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Predators",
+      "upgrades": [
+        "u-ec-armoured-predators",
+        "u-ec-armoured-land-raiders",
+        "u-ec-vindicators",
+        "u-ec-defilers"
+      ]
+    },
+    {
+      "id": "f-ec-defiler-pack",
+      "name": "Emperor's Children Defiler Pack",
+      "pts": 275,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ec-defiler",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Emperor’s Children Defilers",
+      "upgrades": [
+        "u-ec-dreadnoughts"
+      ]
+    },
+    {
+      "id": "f-ec-chaos-space-marines",
+      "name": "Chaos Space Marines",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ec-csm",
+          "count": 6
+        },
+        {
+          "unit": "ec-rhino",
+          "count": 3
+        }
+      ],
+      "unitsText": "Six Chaos Space Marine units and three Chaos Space Marine Rhinos",
+      "upgrades": [
+        "u-ec-daemonic-pact"
+      ]
+    },
+    {
+      "id": "f-ec-daemonic-knights",
+      "name": "Daemonic Knights",
+      "pts": 300,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ec-daemon-knight",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Daemon Knights",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-hellblade-flight",
+      "name": "Hellblade Flight",
+      "pts": 200,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "ec-hellblade",
+          "count": 3
+        }
+      ],
+      "unitsText": "Three Chaos Hellblade Fighters",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-helltalon-flight",
+      "name": "Helltalon Flight",
+      "pts": 225,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "ec-helltalon",
+          "count": 2
+        }
+      ],
+      "unitsText": "Two Chaos Helltalon Fighter Bombers",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-spacecraft",
+      "name": "0-1 Spacecraft",
+      "pts": 150,
+      "tags": [
+        "spacecraft",
+        "navy"
+      ],
+      "sizes": [
+        {
+          "id": "devastation",
+          "label": "One Chaos Devastation Class Cruiser",
+          "pts": 150,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "ec-devastation-cruiser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "despoiler",
+          "label": "One Chaos Despoiler Class Battleship",
+          "pts": 250,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "ec-despoiler-battleship",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "ec-devastation-cruiser",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Devastation Class Cruiser or One Chaos Despoiler Class Battleship",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-questor-titan",
+      "name": "Chaos Questor Titan",
+      "pts": 275,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "ec-questor-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Questor Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-subjugator-titan",
+      "name": "Chaos Subjugator Titan",
+      "pts": 225,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "ec-subjugator-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Subjugator Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-reviler-titan",
+      "name": "Chaos Reviler Titan",
+      "pts": 650,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "ec-reviler-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Reviler Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-painlord-titan",
+      "name": "Chaos Painlord Titan",
+      "pts": 800,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "ec-painlord-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Painlord Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-ec-lesser-daemon-pool",
+      "name": "Lesser Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Lesser Daemons",
+      "upgrades": [
+        "u-ec-daemon-beasts",
+        "u-ec-daemonettes",
+        "u-ec-daemonettes-steeds"
+      ]
+    },
+    {
+      "id": "f-ec-greater-daemon-pool",
+      "name": "Greater Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Greater Daemons",
+      "upgrades": [
+        "u-ec-greater-keeper-of-secrets"
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "u-ec-warlord",
+      "name": "0-1 Warlord",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace one Chaos Space Marine Lord character with a Chaos Space Marine Warlord character",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-lord",
+              "to": "ec-warlord",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-champion",
+      "name": "Champion",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Champion character associated with the formations faction",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-champion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to four Chaos Space Marine Land Raiders",
+          "pts": 75,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Add two Chaos Space Marine Land Raiders",
+          "pts": 125,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-land-raider",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-vindicators",
+      "name": "Vindicators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Space Marine Vindicators",
+          "pts": 35,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-vindicator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-daemon-prince",
+      "name": "Daemon Prince",
+      "variants": [
+        {
+          "id": "prince",
+          "label": "Replace the unit in the formation that includes a Chaos Space Marine Lord or Chaos Space Marine Warlord character with an Emperor's Children Daemon Prince unit",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-lord",
+              "to": "ec-daemon-prince",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-winged",
+          "label": "Replace the unit in the formation that includes a Chaos Space Marine Lord or Chaos Space Marine Warlord character with an Emperor's Children Daemon Prince with Wings",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-lord",
+              "to": "ec-daemon-prince-winged",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme",
+          "label": "Replace the Chaos Space Marine Warlord character with an Emperor's Children Daemon Prince unit as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-warlord",
+              "to": "ec-daemon-prince-supreme",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme-winged",
+          "label": "Replace the Chaos Space Marine Warlord character with an Emperor's Children Daemon Prince with Wings as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-warlord",
+              "to": "ec-daemon-prince-supreme-winged",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-daemonic-pact",
+      "name": "Daemonic Pact",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Pact (adds 1 lesser daemon to the lesser daemon pool)",
+          "pts": 25
+        }
+      ]
+    },
+    {
+      "id": "u-ec-defilers",
+      "name": "Defilers",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Emperor's Children Defilers",
+          "pts": 75,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-defiler",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-dreadnoughts",
+      "name": "Dreadnoughts",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Dreadnoughts",
+          "pts": 50,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-dreadnought",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-havocs",
+      "name": "Havocs",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace two Noise Marine units with Emperor’s Children Havocs",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-noise-marine",
+              "to": "ec-havoc",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-icon-bearer",
+      "name": "Icon Bearer",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Icon Bearer",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-icon-bearer",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-rhinos",
+      "name": "Rhinos",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible.",
+          "pts": 0,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-rhino",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-flawless-blade",
+      "name": "Flawless Blade",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace up to two Infractor units with Flawless Blade units",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-infractor",
+              "to": "ec-flawless-blade",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-armoured-predators",
+      "name": "Predators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to two Chaos Predators for 50 points each",
+          "pts": 50,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-predator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-armoured-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace any number of Chaos Predators with Chaos Land Raiders for +25 points each",
+          "pts": 25,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ec-predator",
+              "to": "ec-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-teleport",
+      "name": "Teleport",
+      "variants": [
+        {
+          "id": "1",
+          "label": "All Emperor's Children Terminators may have Teleport",
+          "pts": 50
+        }
+      ]
+    },
+    {
+      "id": "u-ec-daemon-beasts",
+      "name": "Daemonic Beasts",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Beasts – Lesser Daemons (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-daemon-beasts",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-daemonettes",
+      "name": "Daemonettes",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonettes – Lesser Daemons of Slaanesh (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-daemonettes",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-daemonettes-steeds",
+      "name": "Daemonettes on Steeds",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonettes on Steeds – Lesser Daemons of Slaanesh (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-daemonettes-steeds",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-ec-greater-keeper-of-secrets",
+      "name": "Keeper of Secrets",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Keeper of Secrets – Greater Daemon of Slaanesh (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ec-keeper-of-secrets",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "id": "csm-rhino",
+      "vehicle": "ec-rhino",
+      "capacity": 2,
+      "minimum": true,
+      "pts": 10,
+      "appliesTo": [
+        "f-ec-retinue",
+        "f-ec-blade-host",
+        "f-ec-chaos-space-marines"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "ec-terminator",
+          "ec-daemon-prince",
+          "ec-daemon-prince-winged",
+          "ec-daemon-prince-supreme",
+          "ec-daemon-prince-supreme-winged"
+        ],
+        "excludeRules": [
+          "Mounted",
+          "Jump Packs"
+        ]
+      },
+      "rule": "Add up to three Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible."
+    }
+  ],
+  "formationConstraints": [
+    {
+      "id": "elite-per-core",
+      "from": [
+        "tag:elite"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 1,
+      "description": "Up to one Elite formation for each Emperor’s Children core formation taken."
+    },
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2,
+      "description": "Up to two Support formations for each Emperor’s Children core formation taken."
+    },
+    {
+      "id": "titans-navy-share",
+      "from": [
+        "tag:aircraft",
+        "tag:spacecraft",
+        "tag:war-engine"
+      ],
+      "maxShare": [
+        1,
+        3
+      ],
+      "description": "No more than one third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans."
+    },
+    {
+      "id": "spacecraft-limit",
+      "from": [
+        "f-ec-spacecraft"
+      ],
+      "max": 1
+    },
+    {
+      "id": "lesser-daemon-pool-limit",
+      "from": [
+        "f-ec-lesser-daemon-pool"
+      ],
+      "max": 1
+    },
+    {
+      "id": "greater-daemon-pool-limit",
+      "from": [
+        "f-ec-greater-daemon-pool"
+      ],
+      "max": 1
+    }
+  ],
+  "upgradeConstraints": [
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true,
+      "description": "Each different allowed upgrade may be taken once by each formation."
+    },
+    {
+      "id": "formation-max-four",
+      "from": [
+        "*"
+      ],
+      "maxTotal": 4,
+      "perFormation": true,
+      "description": "Up to four allowed upgrades may be taken by each formation."
+    },
+    {
+      "id": "warlord-per-army",
+      "from": [
+        "u-ec-warlord"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Warlord per army."
+    },
+    {
+      "id": "daemon-prince-per-army",
+      "from": [
+        "u-ec-daemon-prince"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Daemon Prince per army."
+    }
+  ]
+}

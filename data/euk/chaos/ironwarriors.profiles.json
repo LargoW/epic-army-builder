@@ -1,0 +1,530 @@
+{
+  "units": {
+    "iw-lord": {
+      "name": "Iron Warriors Lord",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Servo arm", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Invulnerable Save",
+        "Commander",
+        "Leader"
+      ]
+    },
+    "iw-warsmith": {
+      "name": "Iron Warriors Warsmith",
+      "type": "CH",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Servo arm", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Invulnerable Save",
+        "Supreme Commander",
+        "Fearless"
+      ]
+    },
+    "iw-daemon-prince": {
+      "name": "Daemon Prince",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport",
+        "May have wings for speed 30cm, Armour 4+"
+      ]
+    },
+    "iw-daemon-prince-winged": {
+      "name": "Daemon Prince with Wings",
+      "type": "INF",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport"
+      ]
+    },
+    "iw-daemon-prince-supreme": {
+      "name": "Daemon Prince (Supreme Commander)",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "3+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Supreme Commander",
+        "Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport",
+        "May have wings for speed 30cm, Armour 4+"
+      ]
+    },
+    "iw-daemon-prince-supreme-winged": {
+      "name": "Daemon Prince with Wings (Supreme Commander)",
+      "type": "INF",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Possessed Weapon", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+2)" },
+        { "name": "Warp Bolt", "range": "15cm", "firepower": "Small Arms, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Supreme Commander",
+        "Commander",
+        "Fearless",
+        "Leader",
+        "Reinforced Armour",
+        "Teleport"
+      ]
+    },
+    "iw-csm": {
+      "name": "Chaos Space Marine",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": []
+    },
+    "iw-chosen": {
+      "name": "Chaos Space Marine Chosen",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": [
+        "Scouts"
+      ]
+    },
+    "iw-havoc": {
+      "name": "Chaos Space Marine Havocs",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "5+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "2 × Autocannon", "range": "45cm", "firepower": "AP5+/AT6+" }
+      ],
+      "specialRules": []
+    },
+    "iw-assault-marine": {
+      "name": "Iron Warriors Assault Marines",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Chainswords", "range": "Base Contact", "firepower": "Assault Wpns" }
+      ],
+      "specialRules": []
+    },
+    "iw-breacher": {
+      "name": "Breachers",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "5+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Breaching Shield", "range": "Base Contact", "firepower": "Assault Wpn" }
+      ],
+      "specialRules": [
+        "Reinforced Armour"
+      ]
+    },
+    "iw-terminator": {
+      "name": "Iron Warriors Terminators",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Combi-Bolters", "range": "15cm", "firepower": "Small Arms" },
+        { "name": "Power Weapons", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" },
+        { "name": "2 × Heavy Flamers", "range": "15cm", "firepower": "AP4+, Ignore Cover" }
+      ],
+      "specialRules": [
+        "Reinforced Armour",
+        "Thick Rear Armour"
+      ]
+    },
+    "iw-obliterator": {
+      "name": "Chaos Obliterators",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "3 × Body Weapons", "range": "45cm", "firepower": "AP5+/AT5+/AA6+" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Teleport",
+        "Thick Rear Armour"
+      ]
+    },
+    "iw-dreadnought": {
+      "name": "Chaos Siege Dreadnought",
+      "type": "AV",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Siege Drill & Heavy Flamer", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" },
+        { "name": "Twin Heavy Bolters", "range": "30cm", "firepower": "AP4+" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Walker"
+      ]
+    },
+    "iw-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "speed": "30cm",
+      "armour": "5+",
+      "cc": "6+",
+      "ff": "6+",
+      "weapons": [
+        { "name": "Twin Bolters", "range": "15cm", "firepower": "Small Arms" }
+      ],
+      "specialRules": [
+        "Transport (up to two: Berzerkers, Chosen, Chaos Space Marines, Chaos Space Marine Havocs, Noise Marines, Plague Marines, Thousand Sons)"
+      ]
+    },
+    "iw-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "speed": "30cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "2 × Heavy Bolter", "range": "30cm", "firepower": "AP5+" },
+        { "name": "Twin Lascannons", "range": "45cm", "firepower": "AT4+" }
+      ],
+      "specialRules": []
+    },
+    "iw-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "speed": "25cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Twin Heavy Bolters", "range": "30cm", "firepower": "AP4+" },
+        { "name": "2 × Twin Lascannons", "range": "45cm", "firepower": "AT4+" }
+      ],
+      "specialRules": [
+        "Reinforced Armour",
+        "Thick Rear Armour",
+        "Transport (one Iron Warriors Terminator or up to two: Chaos Space Marines, Chaos Space Marine Havocs, Iron Warriors Assault Marines, Breachers, Chaos Space Marine Chosen)"
+      ]
+    },
+    "iw-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "speed": "25cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Demolisher Cannon", "range": "30cm", "firepower": "AP3+/AT4+, Ignore Cover" }
+      ],
+      "specialRules": [
+        "Walker"
+      ]
+    },
+    "iw-basilisk": {
+      "name": "Chaos Basilisk",
+      "type": "AV",
+      "speed": "20cm",
+      "armour": "5+",
+      "cc": "6+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "Heavy Bolter", "range": "30cm", "firepower": "AP5+" },
+        { "name": "Earthshaker", "range": "120cm", "firepower": "AP4+/AT4+ or 1BP, Indirect" }
+      ],
+      "specialRules": []
+    },
+    "iw-hunter": {
+      "name": "Chaos Hunter",
+      "type": "AV",
+      "speed": "30cm",
+      "armour": "5+",
+      "cc": "6+",
+      "ff": "6+",
+      "weapons": [
+        { "name": "Hunter Killer", "range": "60cm", "firepower": "AT4+/AA4+" }
+      ],
+      "specialRules": []
+    },
+    "iw-defiler": {
+      "name": "Chaos Defiler",
+      "type": "AV",
+      "speed": "20cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "3+",
+      "weapons": [
+        { "name": "Battlecannon", "range": "75cm", "firepower": "AP4+/AT4+" },
+        { "name": "Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+" },
+        { "name": "Twin Heavy Flamers", "range": "15cm", "firepower": "AP3+, Ignore Cover" },
+        { "name": "Battle Claws", "range": "Base Contact", "firepower": "Assault Wpns, MW, EA (+1)" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Infiltrator",
+        "Invulnerable Save",
+        "Walker"
+      ]
+    },
+    "iw-stormsword": {
+      "name": "Chaos Stormsword",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "6+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Siege Cannon", "range": "45cm", "firepower": "3BP, Disrupt, Ignore Cover, FF Arc" },
+        { "name": "Heavy Bolter", "range": "30cm", "firepower": "AP5+, FF Arc" },
+        { "name": "2 × Twin Heavy Bolters", "range": "30cm", "firepower": "AP4+" },
+        { "name": "2 × Heavy Flamers", "range": "30cm", "firepower": "AP4+, Ignore Cover" }
+      ],
+      "specialRules": [
+        "Reinforced Armour",
+        "Dam Cap: 3",
+        "Crit: Destroyed, models within 5cm hit on 6+"
+      ]
+    },
+    "iw-decimator": {
+      "name": "Chaos Decimator",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "4+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Decimator Cannon", "range": "45cm", "firepower": "3BP, MW, Ignore Cover, FF Arc" },
+        { "name": "2 × Twin Reaper Autocannons", "range": "30cm", "firepower": "AP3+/AT5+, R Arc" },
+        { "name": "2 × Twin Reaper Autocannons", "range": "30cm", "firepower": "AP3+/AT5+, L Arc" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Dam Cap: 3",
+        "Crit: Destroyed, models within 5cm hit on 6+"
+      ]
+    },
+    "iw-ordinatus-chaotica": {
+      "name": "Chaos Ordinatus Chaotica",
+      "type": "WE",
+      "speed": "10cm",
+      "armour": "5+",
+      "cc": "6+",
+      "ff": "5+",
+      "weapons": [
+        { "name": "Doomfire Cannon", "range": "60cm", "firepower": "8BP, Disrupt, Indirect, Forward Arc" },
+        { "name": "2 × Lascannon", "range": "45cm", "firepower": "AT5+" },
+        { "name": "2 × Heavy Bolter", "range": "30cm", "firepower": "AP5+" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Dam Cap: 4",
+        "Void Shields: 4",
+        "Crit: Destroyed, units within 5cm take a hit on a 5+."
+      ]
+    },
+    "iw-ravager-titan": {
+      "name": "Chaos Ravager Titan",
+      "type": "WE",
+      "speed": "20cm",
+      "armour": "4+",
+      "cc": "3+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Battle Head", "range": "15cm", "firepower": "Small Arms, EA (+2), FF Arc" },
+        { "name": "Doom Burner", "range": "45cm", "firepower": "MW2+, TK (D3), Ignore Cover, FF Arc" },
+        { "name": "2 × Death Storm", "range": "45cm", "firepower": "4 × AP4+/AT4+, F Arc" },
+        { "name": "Tail", "range": "75cm", "firepower": "AP4+/AT4+" },
+        { "name": "Tail", "range": "15cm", "firepower": "Small Arms, EA (+1)" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Walker",
+        "May step over units and terrain lower than knees and 2cm across.",
+        "Dam Cap: 6",
+        "Void Shields: 4",
+        "Crit: Roll a D6 every turn: on 1 destroyed, units within 5cm hit on 5+, on 2-3 +1 dam, on 4-6 repaired no further trouble."
+      ]
+    },
+    "iw-siegelord-titan": {
+      "name": "Chaos Siegelord Titan",
+      "type": "WE",
+      "speed": "15cm",
+      "armour": "4+",
+      "cc": "2+",
+      "ff": "4+",
+      "weapons": [
+        { "name": "Siegehead", "range": "15cm", "firepower": "Small Arms, EA (+1), Ignore Cover, FF Arc" },
+        { "name": "Siege Hammer", "range": "Base Contact", "firepower": "Assault Wpn, TK (D3+1), EA (+2), F Arc" },
+        { "name": "Ironfist Assault Pod", "range": "30cm", "firepower": "6 × AP4+/AT6+, F Arc" },
+        { "name": "2 × Hellstrike Cannon", "range": "60cm", "firepower": "3BP, MW, Ignore Cover, F Arc" },
+        { "name": "Tail", "range": "75cm", "firepower": "AP4+/AT4+" }
+      ],
+      "specialRules": [
+        "Fearless",
+        "Reinforced Armour",
+        "Thick Rear Armour",
+        "Walker",
+        "May step over units and terrain lower than knees and 2cm across.",
+        "Dam Cap: 8",
+        "Void Shields: 6",
+        "Crit: +1 dam, rampages 3D6cm in random direction, models contacted hit on 4+."
+      ]
+    },
+    "iw-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "speed": "Fighter",
+      "armour": "6+",
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "2 × Reaper Autocannons", "range": "30cm", "firepower": "AP4+/AT6+/AA6+, FF Arc" }
+      ],
+      "specialRules": []
+    },
+    "iw-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "speed": "Fighter Bomber",
+      "armour": "5+",
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Incendiary Bombs", "range": "15cm", "firepower": "2BP, Ignore Cover, FF Arc" },
+        { "name": "Twin Lascannons", "range": "30cm", "firepower": "AT4+/AA4+, FF Arc" },
+        { "name": "Havoc Launcher", "range": "45cm", "firepower": "AP5+/AT6+, FF Arc" }
+      ],
+      "specialRules": []
+    },
+    "iw-harbinger": {
+      "name": "Chaos Harbinger Bomber",
+      "type": "WE",
+      "speed": "Fighter Bomber",
+      "armour": "5+",
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Incendiary Bombs", "range": "15cm", "firepower": "6BP, Ignore Cover, FF Arc" },
+        { "name": "Reaper Autocannon", "range": "30cm", "firepower": "AP4+/AT6+/AA6+, FF Arc" },
+        { "name": "Reaper Autocannon", "range": "15cm", "firepower": "AP4+/AT6+/AA6+, R Arc" },
+        { "name": "Reaper Autocannon", "range": "15cm", "firepower": "AP4+/AT6+/AA6+, L Arc" }
+      ],
+      "specialRules": [
+        "Reinforced Armour",
+        "Dam Cap: 4",
+        "Crit: Destroyed."
+      ]
+    },
+    "iw-devastation-cruiser": {
+      "name": "Chaos Devastation Class Cruiser",
+      "type": "SC",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "Pin-point Attack", "range": "n/a", "firepower": "MW2+, TK (D3)" },
+        { "name": "Orbital Bombardment", "range": "n/a", "firepower": "3BP, MW" }
+      ],
+      "specialRules": [
+        "May carry up to twenty units to deploy in Dreadclaws"
+      ]
+    },
+    "iw-despoiler-battleship": {
+      "name": "Chaos Despoiler Class Battleship",
+      "type": "SC",
+      "speed": "n/a",
+      "armour": null,
+      "cc": null,
+      "ff": null,
+      "weapons": [
+        { "name": "3 × Pin-point Attack", "range": "n/a", "firepower": "MW2+, TK (D3)" },
+        { "name": "Orbital Bombardment", "range": "n/a", "firepower": "3BP, MW" }
+      ],
+      "specialRules": [
+        "May carry up to forty units to deploy in Dreadclaws",
+        "Slow and Steady"
+      ]
+    }
+  },
+  "specialRules": [
+    {
+      "name": "Dreadclaws",
+      "description": "Dreadclaws allow a chaos formation to enter play using the planetfall rules if a spaceship has been purchased to carry them. Units in a formation with Dreadclaws deploy using the planetfall rules but do not roll for scatter. Place the first unit within 15cm of the pre-plotted drop zone co-ordinates and place all other units in the formation within 15cm of this unit and in coherency. Units may not be placed in impassable terrain or enemy zones of control. The following may be deployed in Dreadclaws: Chaos Siege Dreadnoughts, Chaos Space Marine Chosen, Iron Warriors Assault Marines."
+    },
+    {
+      "name": "Iron Warriors Lords",
+      "description": "Iron Warriors Lord Characters may only be added to core units within a formation. They may not be added to any upgrade units purchased for a formation."
+    }
+  ]
+}

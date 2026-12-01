@@ -31,8 +31,7 @@ test("every pool of every army points at existing formations, upgrades and units
       }
     }
   }
-  assert.equal(armiesWithPools, 8, "six German legions plus the English Thousand Sons and Black Legion");
-});
+  assert.equal(armiesWithPools, 10, "six German legions plus the English Thousand Sons, Black Legion, Death Guard and Emperor’s Children");});
 
 test("armies without pool formations have no pools", () => {
   for (const id of ["ear-de/Chaos/blacklegion", "ear-de/Chaos/thousandsons", "ear-de/Chaos/ironwarriors"]) assert.equal(load(id).pools, undefined, id);

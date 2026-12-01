@@ -1,0 +1,1240 @@
+{
+  "schema": 0,
+  "ruleset": "epic-uk",
+  "lang": "en",
+  "id": "euk/chaos/deathguard",
+  "name": "Death Guard",
+  "faction": "Chaos Space Marines",
+  "version": "210826",
+  "source": {
+    "file": "Death Guard Quick Ref 210826.pdf",
+    "version": "210826"
+  },
+  "strategy": 4,
+  "initiative": [
+    {
+      "formations": [
+        "tag:daemon-pool",
+        "tag:navy"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "f-dg-plague-engines",
+        "f-dg-zombie-infestation"
+      ],
+      "value": "2+"
+    },
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
+  ],
+  "pools": [
+    {
+      "id": "lesser",
+      "name": "Lesser Daemon Pool",
+      "paid": [
+        "f-dg-lesser-daemon-pool"
+      ],
+      "free": [
+        {
+          "upgrade": "u-dg-daemonic-pact",
+          "label": "Daemonic Pact"
+        }
+      ]
+    },
+    {
+      "id": "greater",
+      "name": "Greater Daemon Pool",
+      "paid": [
+        "f-dg-greater-daemon-pool"
+      ],
+      "free": []
+    }
+  ],
+  "units": {
+    "dg-lord": {
+      "name": "Chaos Space Marine Lord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "dg-warlord": {
+      "name": "Chaos Space Marine Warlord",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "dg-champion": {
+      "name": "Chaos Space Marine Champion",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "dg-icon-bearer": {
+      "name": "Chaos Space Marine Icon Bearer",
+      "type": "CH",
+      "from": "CSM.json"
+    },
+    "dg-daemon-prince": {
+      "name": "Death Guard Daemon Prince",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-daemon-prince-winged": {
+      "name": "Death Guard Daemon Prince with Wings",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-plague-marine": {
+      "name": "Plague Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-plague-zombie": {
+      "name": "Plague Zombies",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-csm": {
+      "name": "Chaos Space Marines",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-terminator": {
+      "name": "Death Guard Terminator",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-defiler": {
+      "name": "Death Guard Defiler",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-havoc": {
+      "name": "Death Guard Havoc",
+      "type": "INF",
+      "from": "CSM.json"
+    },
+    "dg-rhino": {
+      "name": "Chaos Space Marine Rhino",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-predator": {
+      "name": "Chaos Space Marine Predator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-vindicator": {
+      "name": "Chaos Space Marine Vindicator",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-land-raider": {
+      "name": "Chaos Space Marine Land Raider",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-dreadnought": {
+      "name": "Chaos Dreadnought",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-contagion-engine": {
+      "name": "Chaos Contagion Engine",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-plague-reaper": {
+      "name": "Chaos Plague Reaper",
+      "type": "WE",
+      "from": "CSM.json"
+    },
+    "dg-blight-drone": {
+      "name": "Chaos Blight Drone",
+      "type": "AV",
+      "from": "CSM.json"
+    },
+    "dg-plague-tower": {
+      "name": "Chaos Plague Tower",
+      "type": "WE",
+      "from": "CSM.json"
+    },
+    "dg-hellblade": {
+      "name": "Chaos Hellblade Fighter",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "dg-helltalon": {
+      "name": "Chaos Helltalon Fighter Bomber",
+      "type": "AC",
+      "from": "chaosnavy.json"
+    },
+    "dg-plagueship": {
+      "name": "Chaos Plagueship",
+      "type": "SC",
+      "from": "chaosnavy.json"
+    },
+    "dg-plaguehound-titan": {
+      "name": "Chaos Plaguehound Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "dg-repugnant-titan": {
+      "name": "Chaos Repugnant Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "dg-plaguelord-titan": {
+      "name": "Chaos Plaguelord Titan",
+      "type": "WE",
+      "from": "traitortitanlegions.json"
+    },
+    "dg-daemon-beasts": {
+      "name": "Daemonic Beasts – Lesser Daemons",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "dg-plague-bearers": {
+      "name": "Plague Bearers – Lesser Daemons of Nurgle",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "dg-nurglings": {
+      "name": "Nurglings – Lesser Daemon",
+      "type": "INF",
+      "from": "daemons.json"
+    },
+    "dg-greater-daemon": {
+      "name": "Great Unclean One – Greater Daemon of Nurgle",
+      "type": "WE",
+      "from": "daemons.json"
+    }
+  },
+  "sections": [
+    {
+      "id": "core",
+      "name": "Death Guard Core Formations",
+      "formations": [
+        "f-dg-retinue"
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "Death Guard Elite Formations",
+      "description": "Up to one for each Death Guard Retinue taken",
+      "formations": [
+        "f-dg-terminators",
+        "f-dg-defiler-pack"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Death Guard Support Formations",
+      "description": "Up to two for each Death Guard Retinue taken",
+      "formations": [
+        "f-dg-armoured-company",
+        "f-dg-plague-reaper-company",
+        "f-dg-plague-engines",
+        "f-dg-chaos-space-marines",
+        "f-dg-blight-drones",
+        "f-dg-zombie-infestation"
+      ]
+    },
+    {
+      "id": "navy-titans",
+      "name": "Aircraft, Spacecraft, War Engines and Titans",
+      "formations": [
+        "f-dg-hellblade-flight",
+        "f-dg-helltalon-flight",
+        "f-dg-spacecraft",
+        "f-dg-plaguehound-titan",
+        "f-dg-repugnant-titan",
+        "f-dg-plaguelord-titan"
+      ]
+    },
+    {
+      "id": "daemons",
+      "name": "Daemons of Chaos",
+      "formations": [
+        "f-dg-lesser-daemon-pool",
+        "f-dg-greater-daemon-pool"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "id": "f-dg-retinue",
+      "name": "Death Guard Retinue",
+      "pts": 300,
+      "tags": [
+        "core",
+        "retinue"
+      ],
+      "units": [
+        {
+          "unit": "dg-lord",
+          "count": 1
+        },
+        {
+          "unit": "dg-plague-marine",
+          "count": 7
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and seven Plague Marine units",
+      "upgrades": [
+        "u-dg-warlord",
+        "u-dg-champion",
+        "u-dg-land-raiders",
+        "u-dg-vindicators",
+        "u-dg-daemon-prince",
+        "u-dg-daemonic-pact",
+        "u-dg-defilers",
+        "u-dg-dreadnoughts",
+        "u-dg-havocs",
+        "u-dg-icon-bearer",
+        "u-dg-rhinos",
+        "u-dg-contagion-engines",
+        "u-dg-plague-tower"
+      ]
+    },
+    {
+      "id": "f-dg-terminators",
+      "name": "Death Guard Terminators",
+      "pts": 350,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "dg-lord",
+          "count": 1
+        },
+        {
+          "unit": "dg-terminator",
+          "count": 4
+        }
+      ],
+      "unitsText": "One Chaos Space Marine Lord character and four Death Guard Terminator units",
+      "upgrades": [
+        "u-dg-warlord",
+        "u-dg-champion",
+        "u-dg-daemonic-pact",
+        "u-dg-daemon-prince",
+        "u-dg-defilers",
+        "u-dg-dreadnoughts",
+        "u-dg-icon-bearer",
+        "u-dg-land-raiders",
+        "u-dg-terminator-extra",
+        "u-dg-teleport"
+      ]
+    },
+    {
+      "id": "f-dg-defiler-pack",
+      "name": "Defiler Pack",
+      "pts": 275,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "dg-defiler",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Death Guard Defilers",
+      "upgrades": [
+        "u-dg-dreadnoughts"
+      ]
+    },
+    {
+      "id": "f-dg-armoured-company",
+      "name": "Armoured Company",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "dg-predator",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Predators",
+      "upgrades": [
+        "u-dg-vindicators",
+        "u-dg-defilers",
+        "u-dg-armoured-predators",
+        "u-dg-armoured-land-raiders"
+      ]
+    },
+    {
+      "id": "f-dg-plague-reaper-company",
+      "name": "Plague Reaper Company",
+      "pts": 200,
+      "tags": [
+        "support",
+        "war-engine"
+      ],
+      "units": [
+        {
+          "unit": "dg-plague-reaper",
+          "count": 1
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1",
+          "label": "One Chaos Plague Reaper",
+          "pts": 200,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "dg-plague-reaper",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Two Chaos Plague Reapers",
+          "pts": 400,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "dg-plague-reaper",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "Three Chaos Plague Reapers",
+          "pts": 600,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "dg-plague-reaper",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "unitsText": "Up to three Chaos Plague Reapers",
+      "upgrades": [
+        "u-dg-defilers",
+        "u-dg-contagion-engines",
+        "u-dg-plague-reapers"
+      ]
+    },
+    {
+      "id": "f-dg-plague-engines",
+      "name": "Plague Engines",
+      "pts": 325,
+      "tags": [
+        "support",
+        "war-engine"
+      ],
+      "units": [
+        {
+          "unit": "dg-contagion-engine",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Contagion Engines",
+      "upgrades": [
+        "u-dg-contagion-engines",
+        "u-dg-plague-tower",
+        "u-dg-defilers"
+      ]
+    },
+    {
+      "id": "f-dg-chaos-space-marines",
+      "name": "Chaos Space Marines",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "dg-csm",
+          "count": 6
+        },
+        {
+          "unit": "dg-rhino",
+          "count": 3
+        }
+      ],
+      "unitsText": "Six Chaos Space Marine units and three Chaos Space Marine Rhinos",
+      "upgrades": [
+        "u-dg-daemonic-pact"
+      ]
+    },
+    {
+      "id": "f-dg-blight-drones",
+      "name": "Blight Drones",
+      "pts": 200,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "dg-blight-drone",
+          "count": 4
+        }
+      ],
+      "unitsText": "Four Chaos Blight Drones",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-zombie-infestation",
+      "name": "Zombie Infestation",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "dg-plague-zombie",
+          "count": 3
+        }
+      ],
+      "unitsText": "Plague Zombie units",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-hellblade-flight",
+      "name": "Hellblade Flight",
+      "pts": 200,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "dg-hellblade",
+          "count": 3
+        }
+      ],
+      "unitsText": "Three Chaos Hellblade Fighters",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-helltalon-flight",
+      "name": "Helltalon Flight",
+      "pts": 225,
+      "tags": [
+        "aircraft",
+        "navy"
+      ],
+      "units": [
+        {
+          "unit": "dg-helltalon",
+          "count": 2
+        }
+      ],
+      "unitsText": "Two Chaos Helltalon Fighter Bombers",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-spacecraft",
+      "name": "0-1 Spacecraft",
+      "pts": 100,
+      "tags": [
+        "spacecraft",
+        "navy"
+      ],
+      "sizes": [
+        {
+          "id": "plagueship",
+          "label": "One Chaos Plagueship",
+          "pts": 100,
+          "mult": 1,
+          "units": [
+            {
+              "unit": "dg-plagueship",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "units": [
+        {
+          "unit": "dg-plagueship",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Plagueship",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-plaguehound-titan",
+      "name": "Plaguehound Titan",
+      "pts": 275,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "dg-plaguehound-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Plaguehound Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-repugnant-titan",
+      "name": "Repugnant Titan",
+      "pts": 650,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "dg-repugnant-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Repugnant Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-plaguelord-titan",
+      "name": "Plaguelord Titan",
+      "pts": 800,
+      "tags": [
+        "war-engine",
+        "titan"
+      ],
+      "units": [
+        {
+          "unit": "dg-plaguelord-titan",
+          "count": 1
+        }
+      ],
+      "unitsText": "One Chaos Plaguelord Titan",
+      "upgrades": []
+    },
+    {
+      "id": "f-dg-lesser-daemon-pool",
+      "name": "Lesser Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Lesser Daemons",
+      "upgrades": [
+        "u-dg-daemon-beasts",
+        "u-dg-plague-bearers",
+        "u-dg-nurglings"
+      ]
+    },
+    {
+      "id": "f-dg-greater-daemon-pool",
+      "name": "Greater Daemon Pool",
+      "pts": 0,
+      "tags": [
+        "daemon-pool"
+      ],
+      "units": [],
+      "unitsText": "Add any number of Greater Daemons",
+      "upgrades": [
+        "u-dg-greater-daemon"
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "u-dg-warlord",
+      "name": "0-1 Warlord",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace one Chaos Space Marine Lord character with a Chaos Space Marine Warlord character",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-lord",
+              "to": "dg-warlord",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-champion",
+      "name": "Champion",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Champion character associated with the formations faction",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-champion",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Space Marine Land Raider (up to four)",
+          "pts": 75,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Add two Chaos Space Marine Land Raiders (up to four)",
+          "pts": 125,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-land-raider",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-vindicators",
+      "name": "Vindicators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Space Marine Vindicators",
+          "pts": 35,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-vindicator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-daemon-prince",
+      "name": "0-1 Daemon Prince",
+      "variants": [
+        {
+          "id": "prince",
+          "label": "Replace the unit in the formation that includes a Chaos Space Marine Lord or Chaos Space Marine Warlord character with a Death Guard Daemon Prince unit",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-lord",
+              "to": "dg-daemon-prince",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-winged",
+          "label": "Replace the unit in the formation that includes a Chaos Space Marine Lord or Chaos Space Marine Warlord character with a Death Guard Daemon Prince with Wings",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-lord",
+              "to": "dg-daemon-prince-winged",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme",
+          "label": "Replace the Chaos Space Marine Warlord character with a Death Guard Daemon Prince as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-warlord",
+              "to": "dg-daemon-prince",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "prince-supreme-winged",
+          "label": "Replace the Chaos Space Marine Warlord character with a Death Guard Daemon Prince with Wings as Supreme Commander",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-warlord",
+              "to": "dg-daemon-prince-winged",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-daemonic-pact",
+      "name": "Daemonic Pact",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Pact (adds 1 lesser daemon to the lesser daemon pool)",
+          "pts": 25
+        }
+      ]
+    },
+    {
+      "id": "u-dg-defilers",
+      "name": "Defilers",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Death Guard Defilers",
+          "pts": 75,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-defiler",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-dreadnoughts",
+      "name": "Dreadnoughts",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Dreadnoughts",
+          "pts": 50,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-dreadnought",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-havocs",
+      "name": "Havocs",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace up to three Plague Marine units with Death Guard Havoc units",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-plague-marine",
+              "to": "dg-havoc",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-icon-bearer",
+      "name": "Icon Bearer",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Icon Bearer character",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-icon-bearer",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-rhinos",
+      "name": "Rhinos",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to four Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible",
+          "pts": 10,
+          "perUnit": true,
+          "max": 4,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-rhino",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-contagion-engines",
+      "name": "Contagion Engines",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Contagion Engines",
+          "pts": 75,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-contagion-engine",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-plague-tower",
+      "name": "Plague Tower",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add one Chaos Plague Tower",
+          "pts": 325,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-plague-tower",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-terminator-extra",
+      "name": "Terminators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add a Death Guard Terminator unit (one or two)",
+          "pts": 60,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-terminator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-teleport",
+      "name": "Teleport",
+      "variants": [
+        {
+          "id": "1",
+          "label": "All Death Guard Terminators may have Teleport",
+          "pts": 50
+        }
+      ]
+    },
+    {
+      "id": "u-dg-armoured-predators",
+      "name": "Predators",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add a Chaos Predator (up to three)",
+          "pts": 50,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-predator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-armoured-land-raiders",
+      "name": "Land Raiders",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Replace any number of Chaos Predators with Chaos Land Raiders (+25 each)",
+          "pts": 25,
+          "perUnit": true,
+          "max": 8,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "dg-predator",
+              "to": "dg-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-plague-reapers",
+      "name": "Plague Reapers",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Add up to three Chaos Plague Reapers",
+          "pts": 200,
+          "perUnit": true,
+          "max": 3,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-plague-reaper",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-daemon-beasts",
+      "name": "Daemonic Beasts",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Daemonic Beasts – Lesser Daemons (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-daemon-beasts",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-plague-bearers",
+      "name": "Plague Bearers",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Plague Bearers – Lesser Daemons of Nurgle (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-plague-bearers",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-nurglings",
+      "name": "Nurglings",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Nurglings – Lesser Daemon (15 points each)",
+          "pts": 15,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-nurglings",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-dg-greater-daemon",
+      "name": "Great Unclean One",
+      "countsAsUpgrade": false,
+      "variants": [
+        {
+          "id": "1",
+          "label": "Great Unclean One – Greater Daemon of Nurgle (50 points each)",
+          "pts": 50,
+          "perUnit": true,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "dg-greater-daemon",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "id": "dg-rhino",
+      "vehicle": "dg-rhino",
+      "capacity": 2,
+      "minimum": true,
+      "pts": 10,
+      "appliesTo": [
+        "f-dg-retinue",
+        "f-dg-chaos-space-marines"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [],
+        "excludeRules": [
+          "Mounted",
+          "Jump Packs"
+        ]
+      },
+      "rule": "Add up to four Chaos Space Marine Rhinos. You must take exactly enough to carry all units in the formation after any upgrades have been added. No transport spaces may be left over if possible."
+    }
+  ],
+  "formationConstraints": [
+    {
+      "id": "elite-per-retinue",
+      "from": [
+        "tag:elite"
+      ],
+      "forEach": [
+        "tag:retinue"
+      ],
+      "max": 1,
+      "description": "Up to one Elite formation for each Death Guard Retinue taken."
+    },
+    {
+      "id": "support-per-retinue",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:retinue"
+      ],
+      "max": 2,
+      "description": "Up to two Support formations for each Death Guard Retinue taken."
+    },
+    {
+      "id": "titans-navy-share",
+      "from": [
+        "tag:aircraft",
+        "tag:spacecraft",
+        "tag:war-engine"
+      ],
+      "maxShare": [
+        1,
+        3
+      ],
+      "description": "No more than one third of the points available to the army may be spent on Aircraft, Spacecraft, War Engines and Titans."
+    },
+    {
+      "id": "spacecraft-limit",
+      "from": [
+        "f-dg-spacecraft"
+      ],
+      "max": 1
+    },
+    {
+      "id": "lesser-daemon-pool-limit",
+      "from": [
+        "f-dg-lesser-daemon-pool"
+      ],
+      "max": 1
+    },
+    {
+      "id": "greater-daemon-pool-limit",
+      "from": [
+        "f-dg-greater-daemon-pool"
+      ],
+      "max": 1
+    }
+  ],
+  "upgradeConstraints": [
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true,
+      "description": "Each different allowed upgrade may be taken once by each formation."
+    },
+    {
+      "id": "formation-max-four",
+      "from": [
+        "*"
+      ],
+      "maxTotal": 4,
+      "perFormation": true,
+      "description": "Up to four allowed upgrades may be taken by each formation."
+    },
+    {
+      "id": "warlord-per-army",
+      "from": [
+        "u-dg-warlord"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Warlord per army."
+    },
+    {
+      "id": "daemon-prince-per-army",
+      "from": [
+        "u-dg-daemon-prince"
+      ],
+      "max": 1,
+      "perArmy": true,
+      "description": "0-1 Daemon Prince per army."
+    }
+  ]
+}

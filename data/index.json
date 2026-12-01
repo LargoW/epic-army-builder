@@ -520,6 +520,27 @@
       "version": "210826"
     },
     {
+      "id": "euk/chaos/deathguard",
+      "ruleset": "euk",
+      "faction": "Chaos",
+      "name": "Death Guard",
+      "version": "210826"
+    },
+    {
+      "id": "euk/chaos/emperorschildren",
+      "ruleset": "euk",
+      "faction": "Chaos",
+      "name": "Emperor's Children",
+      "version": "171126"
+    },
+    {
+      "id": "euk/chaos/ironwarriors",
+      "ruleset": "euk",
+      "faction": "Chaos",
+      "name": "Iron Warriors",
+      "version": "210826"
+    },
+    {
       "id": "euk/chaos/ts",
       "ruleset": "euk",
       "faction": "Chaos",
