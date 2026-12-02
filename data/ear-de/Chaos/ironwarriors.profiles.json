@@ -7,14 +7,14 @@
   },
   "specialRules": [
     {
-      "name": "Dreadclaw-Landungskapseln der Iron Krieger",
+      "name": "Dreadclaw-Landungskapseln der Iron Warriors",
       "description": [
         "Dreadclaws ermöglichen einem Chaos-Verband, gemäss den Regeln für Planetare Landung ins Spiel zu kommen, wenn ein Raumschiff gekauft wurde, um sie zu transportieren. Einheiten eines Verbands mit Dreadclaws werden nach den Regeln für Planetare Landung aufgestellt, würfeln aber nicht auf Abweichung. Stelle die erste Einheit innerhalb von 15 cm zu den vorab festgelegten Koordinaten der Landezone auf und alle übrigen Einheiten des Verbands innerhalb von 15 cm zu dieser Einheit und in Verband. Einheiten dürfen nicht auf unpassierbarem Gelände oder in gegnerischen Kontrollzonen aufgestellt werden.",
         "Folgende Einheiten dürfen mit Dreadclaws aufgestellt werden: Chaos Space Marines, Havocs, Kyborgs, Tyrant Terminatoren, Chaos Cybots und Chaos Siege Cybots."
       ]
     },
     {
-      "name": "Charaktere der Iron Krieger",
+      "name": "Charaktere der Iron Warriors",
       "description": [
         "Iron-Krieger-Charaktere dürfen nur Chaos Space Marines, Iron-Krieger-Sturmmarines, Iron-Krieger-Havocs, Tyrant Terminatoren oder Chaos Cybots hinzugefügt werden."
       ]
@@ -54,7 +54,7 @@
         {
           "name": "Bionik",
           "description": [
-            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Krieger erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
+            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Warriors erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
           ]
         },
         {
@@ -96,7 +96,7 @@
         {
           "name": "Bionik",
           "description": [
-            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Krieger erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
+            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Warriors erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
           ]
         },
         {
@@ -374,7 +374,7 @@
       ]
     },
     "basilisk": {
-      "name": "Basilisk der Iron Krieger",
+      "name": "Basilisk der Iron Warriors",
       "type": "AV",
       "speed": 20,
       "armour": 5,

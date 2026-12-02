@@ -209,6 +209,91 @@
         }
       ]
     },
+    "ba-todeskompanie-marines": {
+      "name": "Todeskompanie-Marines",
+      "type": "INF",
+      "speed": "15cm",
+      "armour": 4,
+      "cc": 3,
+      "ff": 4,
+      "notes": "Zählt beim Transport als Taktische Trupps.",
+      "weapons": [
+        {
+          "name": "Bolter",
+          "modes": [
+            {
+              "firepower": "Handfeuerwaffen",
+              "specialRules": []
+            }
+          ]
+        },
+        {
+          "name": "Kettenschwerter",
+          "modes": [
+            {
+              "firepower": "Sturmwaffen",
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Furchtlos",
+          "description": null
+        },
+        {
+          "name": "Infiltratoren",
+          "description": null
+        }
+      ]
+    },
+    "ba-sanguinische-garde": {
+      "name": "Sanguinische-Garde",
+      "type": "INF",
+      "speed": 30,
+      "armour": 3,
+      "cc": 3,
+      "ff": 4,
+      "notes": "Zählt beim Transport als Sturmtrupps.",
+      "weapons": [
+        {
+          "name": "Angelus-Boltergewehre",
+          "modes": [
+            {
+              "firepower": "Handfeuerwaffen",
+              "specialRules": []
+            }
+          ]
+        },
+        {
+          "name": "Karmesinrote Gleven",
+          "modes": [
+            {
+              "firepower": "Sturmwaffen",
+              "specialRules": [
+                {
+                  "name": "MW",
+                  "description": "Makrowaffe"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Ehrengarde",
+          "description": [
+            "Einheiten mit der Sonderregel Ehrengarde sind Furchtlos, solange ihr Verband einen Charakter mit der Sonderregel Oberbefehlshaber enthält. Befinden sie sich im selben Verband, darf der Oberbefehlshaber einer Einheit mit dieser Sonderregel hinzugefügt werden."
+          ]
+        },
+        {
+          "name": "Sprungmodule",
+          "description": null
+        }
+      ]
+    },
     "ba-scout": {
       "name": "Scout",
       "type": "INF",
@@ -224,6 +309,41 @@
               "firepower": "AP5+",
               "range": 30,
               "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Infiltratoren",
+          "description": null
+        },
+        {
+          "name": "Aufklärer",
+          "description": null
+        }
+      ]
+    },
+    "ba-scout-sniper": {
+      "name": "Scout",
+      "type": "INF",
+      "speed": 15,
+      "armour": 5,
+      "cc": 4,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Schwerer Bolter",
+          "modes": [
+            {
+              "firepower": "AP5+",
+              "range": 30,
+              "specialRules": [
+                {
+                  "name": "S",
+                  "description": "Scharfschütze"
+                }
+              ]
             }
           ]
         }
@@ -423,6 +543,37 @@
       ],
       "specialRules": []
     },
+    "ba-melta-bike": {
+      "name": "Melta-Bike",
+      "type": "LV",
+      "speed": 35,
+      "armour": 4,
+      "cc": 5,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Multimelter",
+          "modes": [
+            {
+              "firepower": "MW4+",
+              "range": 15,
+              "specialRules": []
+            },
+            {
+              "firepower": "Handfeuerwaffen",
+              "join": "und",
+              "specialRules": [
+                {
+                  "name": "MW",
+                  "description": "Makrowaffe"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": []
+    },
     "ba-land-speeder": {
       "name": "Land Speeder",
       "type": "LV",
@@ -543,26 +694,34 @@
         }
       ]
     },
-    "ba-melta-bike": {
-      "name": "Melta-Bike",
-      "type": "LV",
-      "speed": 35,
-      "armour": 4,
-      "cc": 5,
-      "ff": 5,
+    "ba-cybot": {
+      "name": "Cybot",
+      "type": "AV",
+      "speed": 15,
+      "armour": 3,
+      "cc": 3,
+      "ff": 4,
       "weapons": [
         {
-          "name": "Multimelter",
+          "name": "Sturmkanone",
           "modes": [
             {
-              "firepower": "MW4+",
-              "range": 15,
+              "firepower": "AP5+/AT5+",
+              "range": 30,
               "specialRules": []
-            },
+            }
+          ]
+        },
+        {
+          "name": "Energiefaust",
+          "modes": [
             {
-              "firepower": "Handfeuerwaffen",
-              "join": "und",
+              "firepower": "Sturmwaffen",
               "specialRules": [
+                {
+                  "name": "EA(+1)",
+                  "description": "Zusätzliche Angriffe +1"
+                },
                 {
                   "name": "MW",
                   "description": "Makrowaffe"
@@ -572,7 +731,12 @@
           ]
         }
       ],
-      "specialRules": []
+      "specialRules": [
+        {
+          "name": "Geländegängig",
+          "description": null
+        }
+      ]
     },
     "ba-furioso-cybot": {
       "name": "Furioso-Cybot",
@@ -623,29 +787,21 @@
         }
       ]
     },
-    "ba-cybot": {
-      "name": "Cybot",
+    "ba-todeskompanie-cybot": {
+      "name": "Todeskompanie-Cybot",
       "type": "AV",
       "speed": 15,
       "armour": 3,
-      "cc": 3,
-      "ff": 4,
+      "cc": 4,
+      "ff": 5,
+      "notes": "Zählt beim Transport als Cybot.",
       "weapons": [
         {
-          "name": "Sturmkanone",
+          "name": "Blood Kralle",
+          "count": 2,
           "modes": [
             {
-              "firepower": "AP5+/AT5+",
-              "range": 30,
-              "specialRules": []
-            }
-          ]
-        },
-        {
-          "name": "Energiefaust",
-          "modes": [
-            {
-              "firepower": "Sturmwaffen",
+              "firepower": "Sturmwaffe",
               "specialRules": [
                 {
                   "name": "EA(+1)",
@@ -661,6 +817,14 @@
         }
       ],
       "specialRules": [
+        {
+          "name": "Furchtlos",
+          "description": null
+        },
+        {
+          "name": "Infiltratoren",
+          "description": null
+        },
         {
           "name": "Geländegängig",
           "description": null
@@ -681,6 +845,34 @@
             {
               "firepower": "AT4+/AA4+",
               "range": 60,
+              "specialRules": []
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Lucifer-Muster-Maschine",
+          "description": [
+            "Einheiten mit der Sonderregel Lucifer-Muster-Maschine erhalten bei einer Offensive zusätzlich 5cm Geschwindigkeit."
+          ]
+        }
+      ]
+    },
+    "ba-stalker": {
+      "name": "Blood-Angels-Stalker",
+      "type": "AV",
+      "speed": 30,
+      "armour": 5,
+      "cc": 6,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Icarus-Sturmkanonen",
+          "modes": [
+            {
+              "firepower": "2x AP5+/AT5+/AA5+",
+              "range": 45,
               "specialRules": []
             }
           ]
@@ -765,34 +957,6 @@
           "name": "Transport",
           "description": null
         },
-        {
-          "name": "Lucifer-Muster-Maschine",
-          "description": [
-            "Einheiten mit der Sonderregel Lucifer-Muster-Maschine erhalten bei einer Offensive zusätzlich 5cm Geschwindigkeit."
-          ]
-        }
-      ]
-    },
-    "ba-stalker": {
-      "name": "Blood-Angels-Stalker",
-      "type": "AV",
-      "speed": 30,
-      "armour": 5,
-      "cc": 6,
-      "ff": 5,
-      "weapons": [
-        {
-          "name": "Icarus-Sturmkanonen",
-          "modes": [
-            {
-              "firepower": "2x AP5+/AT5+/AA5+",
-              "range": 45,
-              "specialRules": []
-            }
-          ]
-        }
-      ],
-      "specialRules": [
         {
           "name": "Lucifer-Muster-Maschine",
           "description": [
@@ -1244,31 +1408,6 @@
         }
       ],
       "specialRules": [
-        {
-          "name": "Transport",
-          "description": null
-        }
-      ]
-    },
-    "ba-landungskapsel": {
-      "name": "Landungskapsel",
-      "notes": "Kann nur eine Verband aus folgenden Einheiten transportieren: Taktische Trupps, Devastor-Trupps, Cybot, Sternguard-Veteranen, Wolfsgarde-Terminatoren, Grey-Knights-Angriffstrupp oder Grey-Knights-Purgatortrupp. Nach der Landung der Landungskapsel greift ihr Todeswind alle gegnerischen Einheiten innerhalb von 15 cm an. Jede angegriffene gegnerische Verband erhält einen Beschussmarker dafür, dass sie unter Beschuss gerät, sowie einen zusätzlichen Beschussmarker pro Verlust. Anschließend müssen alle in der Landungskapsel transportierten Truppen innerhalb von 5cm zur Landungskapsel oder innerhalb von 5cm zu einer bereits gelandeten Einheit derselben Verband aussteigen, sofern alle Einheiten innerhalb von 15 cm zur Landungskapsel aufgestellt werden. Entferne die Landungskapselmodelle vom Spielfeld, sobald die transportierte Verband ausgestiegen ist.",
-      "weapons": [
-        {
-          "name": "Todeswind",
-          "modes": [
-            {
-              "firepower": "AP6+/AT6+",
-              "range": 15
-            }
-          ]
-        }
-      ],
-      "specialRules": [
-        {
-          "name": "Planetfall",
-          "description": null
-        },
         {
           "name": "Transport",
           "description": null

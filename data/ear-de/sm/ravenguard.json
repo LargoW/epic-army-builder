@@ -6,57 +6,213 @@
   "name": "Ravenguard",
   "faction": "Space Marines",
   "version": "1.0.beta",
-  "source": { "file": "lists_de/SM/ravenguard.json", "version": "1.0.beta", "commit": null },
+  "source": {
+    "file": "lists_de/SM/ravenguard.json",
+    "version": "1.0.beta",
+    "commit": null
+  },
   "strategy": 5,
   "initiative": [
-    { "formations": ["*"], "value": "1+" }
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
   ],
   "units": {
-    "rg-captain": { "name": "Captain", "from": "SM.json", "type": "CH" },
-    "rg-chaplain": { "name": "Ordenspriester", "from": "SM.json", "type": "CH" },
-    "rg-librarian": { "name": "Scriptor", "from": "SM.json", "type": "CH" },
-    "rg-supreme": { "name": "Oberbefehlshaber", "from": "SM.json", "type": "CH" },
-    "rg-assault": { "name": "Sturmtrupps", "from": "SM.json", "type": "INF" },
-    "rg-bike": { "name": "Sturm-Bikes", "from": "SM.json", "type": "INF" },
-    "rg-scout": { "name": "Raven Guard Scouts", "from": "SM.json", "type": "INF" },
-    "rg-protektor": { "name": "Protektorgarde-Veteranen", "from": "SM.json", "type": "INF" },
-    "rg-tactical": { "name": "Taktische Trupps", "from": "SM.json", "type": "INF" },
-    "rg-devastor": { "name": "Devastor-Trupps", "from": "SM.json", "type": "INF" },
-    "rg-cyclone": { "name": "Cyclone-Terminatoren", "from": "SM.json", "type": "INF" },
-    "rg-terminator": { "name": "Terminatoren", "from": "SM.json", "type": "INF" },
-    "rg-expugnator": { "name": "Expugnatorgarde-Veteranen", "from": "SM.json", "type": "INF" },
-    "rg-trike": { "name": "Trike", "from": "SM.json", "type": "INF" },
-    "rg-land-speeder": { "name": "Land Speeder", "from": "SM.json", "type": "AV" },
-    "rg-land-speeder-storm": { "name": "Land Speeder Storm", "from": "SM.json", "type": "AV" },
-    "rg-land-speeder-tempest": { "name": "Land Speeder Tempest", "from": "SM.json", "type": "AV" },
-    "rg-land-speeder-tornado": { "name": "Land Speeder Tornado", "from": "SM.json", "type": "AV" },
-    "rg-land-speeder-typhoon": { "name": "Land Speeder Typhoon", "from": "SM.json", "type": "AV" },
-    "rg-hunter": { "name": "Hunter", "from": "SM.json", "type": "AV" },
-    "rg-razorback": { "name": "Razorback", "from": "SM.json", "type": "AV" },
-    "rg-rhino": { "name": "Rhino", "from": "SM.json", "type": "AV" },
-    "rg-stalker": { "name": "Stalker", "from": "SM.json", "type": "AV" },
-    "rg-sturmadler": { "name": "Sturmadler", "from": "SM.json", "type": "AV" },
-    "rg-sturmtalon": { "name": "Sturmtalon", "from": "SM.json", "type": "AV" },
-    "rg-angriffskreuzer": { "name": "Angriffskreuzer", "from": "SM.json", "type": "AV" },
-    "rg-vanguard-cruiser": { "name": "Vanguard-Klasse-Leichter-Kreuzer", "from": "SM.json", "type": "AV" },
-    "rg-landungskapsel": { "name": "Landungskapsel", "from": "SM.json", "type": "AV" },
-    "rg-warhound": { "name": "Warhound", "from": "ImperialAllies.json", "type": "AV" }
+    "rg-captain": {
+      "name": "Captain",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "rg-chaplain": {
+      "name": "Ordenspriester",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "rg-librarian": {
+      "name": "Scriptor",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "rg-supreme": {
+      "name": "Oberbefehlshaber",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "rg-assault": {
+      "name": "Sturmtrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-bike": {
+      "name": "Sturm-Bikes",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-scout": {
+      "name": "Raven Guard Scouts",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-protektor": {
+      "name": "Protektorgarde-Veteranen",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-tactical": {
+      "name": "Taktische Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-devastor": {
+      "name": "Devastor-Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-cyclone": {
+      "name": "Cyclone-Terminatoren",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-terminator": {
+      "name": "Terminatoren",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-expugnator": {
+      "name": "Expugnatorgarde-Veteranen",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "rg-trike": {
+      "name": "Trike",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-land-speeder": {
+      "name": "Land Speeder",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-land-speeder-storm": {
+      "name": "Land Speeder Storm",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-land-speeder-tempest": {
+      "name": "Land Speeder Tempest",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-land-speeder-tornado": {
+      "name": "Land Speeder Tornado",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-land-speeder-typhoon": {
+      "name": "Land Speeder Typhoon",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rg-hunter": {
+      "name": "Hunter",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "rg-razorback": {
+      "name": "Razorback",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "rg-rhino": {
+      "name": "Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "rg-stalker": {
+      "name": "Stalker",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "rg-sturmadler": {
+      "name": "Sturmadler",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "rg-sturmtalon": {
+      "name": "Sturmtalon",
+      "from": "SM.json",
+      "type": "AC"
+    },
+    "rg-angriffskreuzer": {
+      "name": "Angriffskreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "rg-vanguard-cruiser": {
+      "name": "Vanguard-Klasse-Leichter-Kreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "rg-landungskapsel": {
+      "name": "Landungskapsel",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "rg-warhound": {
+      "name": "Warhound",
+      "from": "ImperialAllies.json",
+      "type": "WE"
+    },
+    "rg-scout-sniper": {
+      "name": "Raven Guard Scouts",
+      "from": "SM.json",
+      "type": "INF"
+    }
   },
   "sections": [
     {
       "id": "core",
       "name": "Ravenguard Kernkontingente",
-      "formations": ["rg-sturmaufklaerer", "rg-tactical"]
+      "formations": [
+        "rg-sturmaufklaerer",
+        "rg-tactical"
+      ]
     },
     {
       "id": "elite",
       "name": "Ravenguard Elitekontingente",
-      "formations": ["rg-sterguard", "rg-expugnatorgarde"]
+      "description": "Pro Kernkontingent darf ein Elitekontingent aufgestellt werden.",
+      "formations": [
+        "rg-sterguard",
+        "rg-expugnatorgarde",
+        "rg-terminatoren"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Ravenguard Unterstützungskontingente",
+      "description": "Pro Kernkontingent dürfen zwei Unterstützungskontingente aufgestellt werden.",
+      "formations": [
+        "rg-sturmtrupps",
+        "rg-bike-verband",
+        "rg-devastor",
+        "rg-land-speeders",
+        "rg-scouts"
+      ]
     },
     {
       "id": "fleet",
-      "name": "Ravenguard Flotten- und Titanenverbünde",
-      "formations": ["rg-warhounds"]
+      "name": "Ravenguard Flotte & Collegia Titanica Verbündete",
+      "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden.",
+      "formations": [
+        "rg-sturmtalons",
+        "rg-sturmadler",
+        "rg-orbital",
+        "rg-warhounds"
+      ]
     }
   ],
   "formations": [
@@ -64,52 +220,270 @@
       "id": "rg-sturmaufklaerer",
       "name": "Sturmaufklärer",
       "pts": 175,
-      "tags": ["core"],
-      "units": [
-        { "unit": "rg-scout", "count": 3 },
-        { "unit": "rg-land-speeder-storm", "count": 3 }
+      "tags": [
+        "core"
       ],
-      "upgrades": ["rg-upgrade-commander"]
+      "units": [
+        {
+          "unit": "rg-scout",
+          "count": 3
+        },
+        {
+          "unit": "rg-land-speeder-storm",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-land-speeders"
+      ]
     },
     {
       "id": "rg-tactical",
       "name": "Taktische Trupps",
       "pts": 200,
-      "tags": ["core"],
-      "units": [
-        { "unit": "rg-tactical", "count": 4 }
+      "tags": [
+        "core",
+        "transport"
       ],
-      "upgrades": ["rg-upgrade-commander", "rg-upgrade-razorbacks"]
+      "units": [
+        {
+          "unit": "rg-tactical",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-flugabwehr",
+        "rg-upgrade-land-speeders",
+        "rg-upgrade-razorbacks"
+      ]
     },
     {
       "id": "rg-sterguard",
       "name": "Sternguard Veteran",
-      "pts": 275,
-      "tags": ["elite"],
-      "units": [
-        { "unit": "rg-protektor", "count": 4 }
+      "pts": 250,
+      "tags": [
+        "elite",
+        "transport"
       ],
-      "upgrades": ["rg-upgrade-commander", "rg-upgrade-land-raider-transport"]
+      "units": [
+        {
+          "unit": "rg-protektor",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-flugabwehr",
+        "rg-upgrade-land-speeders",
+        "rg-upgrade-razorbacks"
+      ]
     },
     {
       "id": "rg-expugnatorgarde",
-      "name": "Expugnatorgarde-Veteranen",
-      "pts": 300,
-      "tags": ["elite"],
-      "units": [
-        { "unit": "rg-expugnator", "count": 4 }
+      "name": "Vanguard Veteran",
+      "pts": 250,
+      "tags": [
+        "elite"
       ],
-      "upgrades": ["rg-upgrade-commander"]
+      "units": [
+        {
+          "unit": "rg-expugnator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-land-speeders"
+      ]
+    },
+    {
+      "id": "rg-terminatoren",
+      "name": "Terminatoren",
+      "pts": 350,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "rg-terminator",
+            "rg-cyclone"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander"
+      ]
+    },
+    {
+      "id": "rg-sturmtrupps",
+      "name": "Sturmtrupps",
+      "pts": 175,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "rg-assault",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-land-speeders"
+      ]
+    },
+    {
+      "id": "rg-bike-verband",
+      "name": "Bike-Verband",
+      "pts": 200,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "rg-bike",
+            "rg-trike"
+          ],
+          "count": 5,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-commander",
+        "rg-upgrade-land-speeders"
+      ]
+    },
+    {
+      "id": "rg-devastor",
+      "name": "Devastor-Trupps",
+      "pts": 250,
+      "tags": [
+        "support",
+        "transport"
+      ],
+      "units": [
+        {
+          "unit": "rg-devastor",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-flugabwehr",
+        "rg-upgrade-commander",
+        "rg-upgrade-land-speeders",
+        "rg-upgrade-razorbacks"
+      ]
+    },
+    {
+      "id": "rg-land-speeders",
+      "name": "Land Speeders",
+      "pts": 200,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "rg-land-speeder",
+            "rg-land-speeder-tornado"
+          ],
+          "count": 5,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-land-speeder-variants"
+      ]
+    },
+    {
+      "id": "rg-scouts",
+      "name": "Scout Trupp",
+      "pts": 150,
+      "tags": [
+        "support",
+        "transport"
+      ],
+      "units": [
+        {
+          "unit": "rg-scout",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-land-speeders",
+        "rg-upgrade-scharfschuetzen",
+        "rg-upgrade-razorbacks"
+      ]
+    },
+    {
+      "id": "rg-sturmtalons",
+      "name": "Sturmtalons",
+      "pts": 200,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "rg-sturmtalon",
+          "count": 2
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "id": "rg-sturmadler",
+      "name": "Sturmadler",
+      "pts": 175,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "rg-sturmadler",
+          "count": 1
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "id": "rg-orbital",
+      "name": "0–1 Orbitale Unterstützung",
+      "pts": 150,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "rg-vanguard-cruiser",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-angriffskreuzer"
+      ]
     },
     {
       "id": "rg-warhounds",
       "name": "Warhounds",
       "pts": 275,
-      "tags": ["fleet"],
-      "units": [
-        { "unit": "rg-warhound", "count": 1 }
+      "tags": [
+        "fleet"
       ],
-      "upgrades": ["rg-upgrade-extra-warhound"]
+      "units": [
+        {
+          "unit": "rg-warhound",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "rg-upgrade-extra-warhound"
+      ]
     }
   ],
   "upgrades": [
@@ -117,38 +491,431 @@
       "id": "rg-upgrade-commander",
       "name": "Befehlshaber",
       "variants": [
-        { "id": "captain", "label": "Captain", "pts": 25, "effects": [{ "op": "add", "unit": "rg-captain", "count": 1 }] },
-        { "id": "librarian", "label": "Scriptor", "pts": 25, "effects": [{ "op": "add", "unit": "rg-librarian", "count": 1 }] },
-        { "id": "chaplain", "label": "Ordenspriester", "pts": 50, "effects": [{ "op": "add", "unit": "rg-chaplain", "count": 1 }] },
-        { "id": "supreme", "label": "0–1 Oberbefehlshaber", "pts": 75, "perArmy": 1, "effects": [{ "op": "add", "unit": "rg-supreme", "count": 1 }] }
+        {
+          "id": "captain",
+          "label": "Captain",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-captain",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "librarian",
+          "label": "Scriptor",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-librarian",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "chaplain",
+          "label": "Ordenspriester",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-chaplain",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "supreme",
+          "label": "0–1 Oberbefehlshaber",
+          "pts": 75,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-supreme",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rg-upgrade-flugabwehr",
+      "name": "Flugabwehr",
+      "variants": [
+        {
+          "id": "hunter",
+          "label": "1 Hunter",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-hunter",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "stalker",
+          "label": "1 Stalker",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-stalker",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rg-upgrade-land-speeders",
+      "name": "Land Speeder der Raven Guard",
+      "variants": [
+        {
+          "id": "ls-2",
+          "label": "2 Land Speeder",
+          "pts": 60,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "tor-2",
+          "label": "2 Land Speeder Tornado",
+          "pts": 60,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-tornado",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "ls-tor",
+          "label": "1 Land Speeder + 1 Tornado",
+          "pts": 60,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-tornado",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "ls-typ",
+          "label": "1 Land Speeder + 1 Typhoon",
+          "pts": 70,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-typhoon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "ls-tem",
+          "label": "1 Land Speeder + 1 Tempest",
+          "pts": 70,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-tempest",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "typ-2",
+          "label": "2 Land Speeder Typhoon",
+          "pts": 80,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-typhoon",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "tem-2",
+          "label": "2 Land Speeder Tempest",
+          "pts": 80,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-tempest",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "typ-tem",
+          "label": "1 Typhoon + 1 Tempest",
+          "pts": 80,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-typhoon",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "rg-land-speeder-tempest",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rg-upgrade-land-speeder-variants",
+      "name": "Land Speeder Variants",
+      "variants": [
+        {
+          "id": "typhoon",
+          "label": "Land Speeder durch Typhoon ersetzen",
+          "pts": 10,
+          "perUnit": true,
+          "max": 5,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "rg-land-speeder",
+              "to": "rg-land-speeder-typhoon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "tempest",
+          "label": "Land Speeder durch Tempest ersetzen",
+          "pts": 10,
+          "perUnit": true,
+          "max": 5,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "rg-land-speeder",
+              "to": "rg-land-speeder-tempest",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "rg-upgrade-razorbacks",
       "name": "Razorbacks",
       "variants": [
-        { "id": "1", "label": "1 Razorback", "pts": 25, "effects": [{ "op": "add", "unit": "rg-razorback", "count": 1 }] },
-        { "id": "2", "label": "2 Razorbacks", "pts": 50, "effects": [{ "op": "add", "unit": "rg-razorback", "count": 2 }] }
+        {
+          "id": "1",
+          "label": "1 Razorback",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-razorback",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Razorbacks",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-razorback",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-razorback",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Razorbacks",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-razorback",
+              "count": 4
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "rg-upgrade-land-raider-transport",
-      "name": "Land Raider-Transporter",
+      "id": "rg-upgrade-scharfschuetzen",
+      "name": "Scharfschützen",
       "variants": [
-        { "id": "1", "label": "1 Land Raider", "pts": 50, "effects": [{ "op": "add", "unit": "rg-rhino", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "Alle Aufklärer: Scharfschützen-Regel für die Schweren Bolter",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "rg-scout",
+              "to": "rg-scout-sniper",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rg-upgrade-angriffskreuzer",
+      "name": "Angriffskreuzer",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze leichten Kreuzer der Vanguard-Klasse durch Angriffskreuzer",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "rg-vanguard-cruiser",
+              "to": "rg-angriffskreuzer",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "rg-upgrade-extra-warhound",
       "name": "Zusatz Warhound-Titan",
       "variants": [
-        { "id": "1", "label": "1 Zusatz Warhound-Titan", "pts": 200, "effects": [{ "op": "add", "unit": "rg-warhound", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "1 Zusatz Warhound-Titan",
+          "pts": 200,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "rg-warhound",
+              "count": 1
+            }
+          ]
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "elite-per-core",
+      "from": [
+        "tag:elite"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 1
+    },
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "orbital-once",
+      "from": [
+        "rg-orbital"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "rg-rhino",
+      "vehicle": "rg-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "rg-terminator",
+          "rg-cyclone"
+        ],
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "rg-razorback": 1
+      },
+      "rule": "Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband nach allen Aufwertungen zu transportieren."
+    }
   ]
 }

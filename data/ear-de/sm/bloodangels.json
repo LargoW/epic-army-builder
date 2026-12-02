@@ -6,64 +6,236 @@
   "name": "Blood Angels",
   "faction": "Space Marines",
   "version": "1.0.Beta",
-  "source": { "file": "lists_de/SM/bloodangels.json", "version": "1.0.Beta", "commit": null },
+  "source": {
+    "file": "lists_de/SM/bloodangels.json",
+    "version": "1.0.Beta",
+    "commit": null
+  },
   "strategy": 5,
   "initiative": [
-    { "formations": ["*"], "value": "1+" }
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
   ],
   "units": {
-    "ba-captain": { "name": "Captain", "from": "SM.json", "type": "CH" },
-    "ba-chaplain": { "name": "Ordenspriester", "from": "SM.json", "type": "CH" },
-    "ba-librarian": { "name": "Scriptor", "from": "SM.json", "type": "CH" },
-    "ba-supreme": { "name": "Oberbefehlshaber", "from": "SM.json", "type": "CH" },
-    "ba-assault": { "name": "Sturmtrupps", "from": "SM.json", "type": "INF" },
-    "ba-scout": { "name": "Scout", "from": "SM.json", "type": "INF" },
-    "ba-tactical": { "name": "Taktische Trupps", "from": "SM.json", "type": "INF" },
-    "ba-devastator": { "name": "Devastor-Trupps", "from": "SM.json", "type": "INF" },
-    "ba-terminator": { "name": "Sturm-Terminatoren", "from": "SM.json", "type": "INF" },
-    "ba-bike": { "name": "Sturm-Bikes", "from": "SM.json", "type": "INF" },
-    "ba-trike": { "name": "Trike", "from": "SM.json" },
-    "ba-land-speeder": { "name": "Land Speeder", "from": "SM.json" },
-    "ba-land-speeder-tornado": { "name": "Land Speeder Tornado", "from": "SM.json" },
-    "ba-land-speeder-typhoon": { "name": "Land Speeder Typhoon", "from": "SM.json" },
-    "ba-melta-bike": { "name": "Melta-Bike", "from": "SM.json" },
-    "ba-furioso-cybot": { "name": "Furioso-Cybot", "from": "SM.json" },
-    "ba-cybot": { "name": "Cybot", "from": "SM.json" },
-    "ba-hunter": { "name": "Blood-Angels-Hunter", "from": "SM.json", "type": "AV" },
-    "ba-razorback": { "name": "Blood-Angels-Razorback", "from": "SM.json", "type": "AV" },
-    "ba-rhino": { "name": "Blood-Angels-Rhino", "from": "SM.json", "type": "AV" },
-    "ba-stalker": { "name": "Blood-Angels-Stalker", "from": "SM.json", "type": "AV" },
-    "ba-land-raider": { "name": "Land Raider", "from": "SM.json", "type": "AV" },
-    "ba-land-raider-redeemer": { "name": "Land Raider Redeemer", "from": "SM.json", "type": "AV" },
-    "ba-baaldestroyer-hades": { "name": "Baal Predator Hades", "from": "SM.json", "type": "AV" },
-    "ba-baaldestroyer-infernus": { "name": "Baal Predator Infernus", "from": "SM.json", "type": "AV" },
-    "ba-sturmtalon": { "name": "Sturmtalon", "from": "SM.json", "type": "AV" },
-    "ba-stormraven": { "name": "Stormraven", "from": "SM.json", "type": "AV" },
-    "ba-landungsschiff": { "name": "Landungsschiff", "from": "SM.json", "type": "AV" },
-    "ba-schlachtbarke": { "name": "Schlachtbarke", "from": "SM.json", "type": "AV" },
-    "ba-angriffskreuzer": { "name": "Angriffskreuzer", "from": "SM.json", "type": "AV" },
-    "ba-vanguard-cruiser": { "name": "Vanguard-Klasse-Leichter-Kreuzer", "from": "SM.json", "type": "AV" },
-    "ba-landungskapsel": { "name": "Landungskapsel", "from": "SM.json", "type": "AV" },
-    "warhound": { "name": "Warhound", "from": "ImperialAllies.json", "type": "AV" }
+    "ba-captain": {
+      "name": "Captain",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ba-chaplain": {
+      "name": "Ordenspriester",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ba-librarian": {
+      "name": "Scriptor",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ba-supreme": {
+      "name": "Oberbefehlshaber",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ba-assault": {
+      "name": "Sturmtrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-todeskompanie-marines": {
+      "name": "Todeskompanie-Marines",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-sanguinische-garde": {
+      "name": "Sanguinische-Garde",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-scout": {
+      "name": "Scout",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-scout-sniper": {
+      "name": "Scout",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-tactical": {
+      "name": "Taktische Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-devastator": {
+      "name": "Devastor-Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-terminator": {
+      "name": "Sturm-Terminatoren",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-bike": {
+      "name": "Sturm-Bikes",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ba-trike": {
+      "name": "Trike",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "ba-melta-bike": {
+      "name": "Melta-Bike",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "ba-land-speeder": {
+      "name": "Land Speeder",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "ba-land-speeder-tornado": {
+      "name": "Land Speeder Tornado",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "ba-land-speeder-typhoon": {
+      "name": "Land Speeder Typhoon",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "ba-cybot": {
+      "name": "Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-furioso-cybot": {
+      "name": "Furioso-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-todeskompanie-cybot": {
+      "name": "Todeskompanie-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-hunter": {
+      "name": "Blood-Angels-Hunter",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-stalker": {
+      "name": "Blood-Angels-Stalker",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-razorback": {
+      "name": "Blood-Angels-Razorback",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-rhino": {
+      "name": "Blood-Angels-Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-land-raider": {
+      "name": "Land Raider",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-land-raider-redeemer": {
+      "name": "Land Raider Redeemer",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-baaldestroyer-hades": {
+      "name": "Baal Predator Hades",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-baaldestroyer-infernus": {
+      "name": "Baal Predator Infernus",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-sturmtalon": {
+      "name": "Sturmtalon",
+      "from": "SM.json",
+      "type": "AC"
+    },
+    "ba-stormraven": {
+      "name": "Stormraven",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ba-landungsschiff": {
+      "name": "Landungsschiff",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "ba-schlachtbarke": {
+      "name": "Schlachtbarke",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "ba-angriffskreuzer": {
+      "name": "Angriffskreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "ba-vanguard-cruiser": {
+      "name": "Vanguard-Klasse-Leichter-Kreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "warhound": {
+      "name": "Warhound",
+      "from": "ImperialAllies.json",
+      "type": "WE"
+    }
   },
   "sections": [
     {
       "id": "core",
       "name": "Blood Angels Kernkontingente",
       "description": "Es muss ein Todeskompanie-Verband aufgestellt werden.",
-      "formations": ["ba-todeskompanie", "ba-sturmtrupps", "ba-taktische-trupps", "ba-sturm-terminatoren"]
+      "formations": [
+        "ba-todeskompanie",
+        "ba-sturmtrupps",
+        "ba-taktische-trupps",
+        "ba-sturm-terminatoren"
+      ]
     },
     {
       "id": "support",
       "name": "Blood Angels Unterstützungskontingente",
       "description": "Pro Kernkontingent dürfen bis zu zwei Unterstützungskontingente aufgestellt werden.",
-      "formations": ["ba-baal-predators", "ba-bike-verband", "ba-devastor-trupps", "ba-land-speeder", "ba-aufklarer"]
+      "formations": [
+        "ba-baal-predators",
+        "ba-bike-verband",
+        "ba-devastor-trupps",
+        "ba-land-speeder",
+        "ba-aufklarer"
+      ]
     },
     {
       "id": "fleet",
       "name": "Flotten- und Titanenlegionsverbündete der Blood Angels",
       "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden.",
-      "formations": ["ba-sturmtalons", "ba-landungsschiff", "ba-orbital", "ba-warhounds"]
+      "formations": [
+        "ba-sturmtalons",
+        "ba-landungsschiff",
+        "ba-orbital",
+        "ba-warhounds"
+      ]
     }
   ],
   "formations": [
@@ -71,100 +243,205 @@
       "id": "ba-todeskompanie",
       "name": "1 Todeskompanie",
       "pts": 250,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ba-chaplain", "count": 1 },
-        { "unit": "ba-devastator", "count": 4 }
+      "tags": [
+        "core"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "ba-chaplain",
+          "count": 1
+        },
+        {
+          "unit": "ba-todeskompanie-marines",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-extra-todeskompanie",
+        "ba-upgrade-todeskompanie-cybot"
+      ]
     },
     {
       "id": "ba-sturmtrupps",
       "name": "Sturmtrupps",
       "pts": 175,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ba-assault", "count": 4 }
+      "tags": [
+        "core"
       ],
-      "upgrades": ["ba-upgrade-commander", "ba-upgrade-vindicators"]
+      "units": [
+        {
+          "unit": "ba-assault",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-sturmtrupps",
+        "ba-upgrade-commander",
+        "ba-upgrade-cybot",
+        "ba-upgrade-honor-guards-assault",
+        "ba-upgrade-predators",
+        "ba-upgrade-stormraven"
+      ]
     },
     {
       "id": "ba-taktische-trupps",
       "name": "Taktische Trupps",
       "pts": 275,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ba-tactical", "count": 6 }
+      "tags": [
+        "core",
+        "transport"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "ba-tactical",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-flugabwehr",
+        "ba-upgrade-commander",
+        "ba-upgrade-cybot",
+        "ba-upgrade-honor-guards-tactical",
+        "ba-upgrade-land-raider-transport",
+        "ba-upgrade-predators",
+        "ba-upgrade-razorbacks",
+        "ba-upgrade-stormraven"
+      ]
     },
     {
       "id": "ba-sturm-terminatoren",
       "name": "Sturm-Terminatoren",
       "pts": 325,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ba-terminator", "count": 4 }
+      "tags": [
+        "core"
       ],
-      "upgrades": ["ba-upgrade-commander", "ba-upgrade-cybot"]
+      "units": [
+        {
+          "unit": "ba-terminator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-commander",
+        "ba-upgrade-cybot",
+        "ba-upgrade-termie-transport"
+      ]
     },
     {
       "id": "ba-baal-predators",
       "name": "Baal Predators",
       "pts": 250,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ba-baaldestroyer-hades", "count": 2 }
+      "tags": [
+        "support"
       ],
-      "upgrades": ["ba-upgrade-predators"]
+      "units": [
+        {
+          "oneOf": [
+            "ba-baaldestroyer-hades",
+            "ba-baaldestroyer-infernus"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-flugabwehr"
+      ]
     },
     {
       "id": "ba-bike-verband",
       "name": "Bike-Verband",
       "pts": 200,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ba-bike", "count": 5 }
+      "tags": [
+        "support"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "ba-bike",
+          "count": 5
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-trikes",
+        "ba-upgrade-commander"
+      ]
     },
     {
       "id": "ba-devastor-trupps",
       "name": "Devastor-Trupps",
       "pts": 250,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ba-devastator", "count": 4 }
+      "tags": [
+        "support",
+        "transport"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "ba-devastator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-flugabwehr",
+        "ba-upgrade-commander",
+        "ba-upgrade-cybot",
+        "ba-upgrade-land-raider-transport",
+        "ba-upgrade-predators",
+        "ba-upgrade-razorbacks",
+        "ba-upgrade-stormraven"
+      ]
     },
     {
       "id": "ba-land-speeder",
       "name": "Land Speeder",
       "pts": 200,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ba-land-speeder", "count": 5 }
+      "tags": [
+        "support"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "oneOf": [
+            "ba-land-speeder",
+            "ba-land-speeder-tornado"
+          ],
+          "count": 5,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-typhoons"
+      ]
     },
     {
       "id": "ba-aufklarer",
       "name": "Aufklärer",
       "pts": 150,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ba-scout", "count": 4 }
+      "tags": [
+        "support",
+        "transport"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "ba-scout",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-razorbacks",
+        "ba-upgrade-scharfschuetzen"
+      ]
     },
     {
       "id": "ba-sturmtalons",
       "name": "Sturmtalons",
       "pts": 200,
-      "tags": ["fleet"],
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "ba-sturmtalon", "count": 2 }
+        {
+          "unit": "ba-sturmtalon",
+          "count": 2
+        }
       ],
       "upgrades": []
     },
@@ -172,9 +449,14 @@
       "id": "ba-landungsschiff",
       "name": "Landungsschiff",
       "pts": 325,
-      "tags": ["fleet"],
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "ba-landungsschiff", "count": 1 }
+        {
+          "unit": "ba-landungsschiff",
+          "count": 1
+        }
       ],
       "upgrades": []
     },
@@ -182,21 +464,35 @@
       "id": "ba-orbital",
       "name": "0–1 Orbitale Unterstützung",
       "pts": 150,
-      "tags": ["fleet"],
-      "units": [
-        { "unit": "ba-vanguard-cruiser", "count": 1 }
+      "tags": [
+        "fleet"
       ],
-      "upgrades": ["ba-upgrade-battle-barge"]
+      "units": [
+        {
+          "unit": "ba-vanguard-cruiser",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-battle-barge"
+      ]
     },
     {
       "id": "ba-warhounds",
       "name": "Warhounds",
       "pts": 275,
-      "tags": ["fleet"],
-      "units": [
-        { "unit": "warhound", "count": 1 }
+      "tags": [
+        "fleet"
       ],
-      "upgrades": ["ba-upgrade-extra-warhound"]
+      "units": [
+        {
+          "unit": "warhound",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "ba-upgrade-extra-warhound"
+      ]
     }
   ],
   "upgrades": [
@@ -204,51 +500,796 @@
       "id": "ba-upgrade-commander",
       "name": "Befehlshaber",
       "variants": [
-        { "id": "captain", "label": "Captain", "pts": 25, "effects": [{ "op": "add", "unit": "ba-captain", "count": 1 }] },
-        { "id": "librarian", "label": "Scriptor", "pts": 25, "effects": [{ "op": "add", "unit": "ba-librarian", "count": 1 }] },
-        { "id": "chaplain", "label": "Ordenspriester", "pts": 50, "effects": [{ "op": "add", "unit": "ba-chaplain", "count": 1 }] },
-        { "id": "supreme", "label": "0–1 Oberbefehlshaber", "pts": 75, "perArmy": 1, "effects": [{ "op": "add", "unit": "ba-supreme", "count": 1 }] }
+        {
+          "id": "captain",
+          "label": "Captain",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-captain",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "librarian",
+          "label": "Scriptor",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-librarian",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "chaplain",
+          "label": "Ordenspriester",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-chaplain",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "supreme",
+          "label": "0–1 Oberbefehlshaber",
+          "pts": 75,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-supreme",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "ba-upgrade-vindicators",
-      "name": "Vindicators",
+      "id": "ba-upgrade-extra-todeskompanie",
+      "name": "Todeskompanie-Marines",
       "variants": [
-        { "id": "1", "label": "1 Vindicator", "pts": 50, "effects": [{ "op": "add", "unit": "ba-land-raider", "count": 1 }] }
+        {
+          "id": "2",
+          "label": "Füge 2 Todeskompanie Marines hinzu",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-todeskompanie-marines",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-todeskompanie-cybot",
+      "name": "Todeskompanie-Cybots (0–2)",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Todeskompanie-Cybot",
+          "pts": 75,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-todeskompanie-cybot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-flugabwehr",
+      "name": "Flugabwehr",
+      "variants": [
+        {
+          "id": "hunter",
+          "label": "1 Hunter",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-hunter",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "stalker",
+          "label": "1 Stalker",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stalker",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-sturmtrupps",
+      "name": "Sturmtrupps",
+      "variants": [
+        {
+          "id": "2",
+          "label": "Füge 2 Sturmtrupps hinzu",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-assault",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-trikes",
+      "name": "Trikes",
+      "variants": [
+        {
+          "id": "trike",
+          "label": "Sturm-Bikes durch Trikes ersetzen",
+          "pts": 0,
+          "perUnit": true,
+          "max": 5,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-bike",
+              "to": "ba-trike",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "melta",
+          "label": "Sturm-Bikes durch Melta-Bikes ersetzen",
+          "pts": 0,
+          "perUnit": true,
+          "max": 5,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-bike",
+              "to": "ba-melta-bike",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ba-upgrade-cybot",
       "name": "Cybots",
       "variants": [
-        { "id": "1", "label": "2 Cybots", "pts": 100, "effects": [{ "op": "add", "unit": "ba-cybot", "count": 2 }] }
+        {
+          "id": "cybot-1",
+          "label": "1 Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "furioso-1",
+          "label": "1 Furioso-Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-furioso-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "cybot-2",
+          "label": "2 Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "mixed",
+          "label": "1 Cybot + 1 Furioso-Cybot",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "ba-furioso-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "furioso-2",
+          "label": "2 Furioso-Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-furioso-cybot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-honor-guards-assault",
+      "name": "Honor Guards",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze 1 Sturmtrupp durch Sanguinische Garde",
+          "pts": 25,
+          "requires": [
+            "ba-supreme"
+          ],
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-assault",
+              "to": "ba-sanguinische-garde",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Ersetze 2 Sturmtrupps durch Sanguinische Garde",
+          "pts": 50,
+          "requires": [
+            "ba-supreme"
+          ],
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-assault",
+              "to": "ba-sanguinische-garde",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-honor-guards-tactical",
+      "name": "Honor Guards",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze 1 Taktischen Trupp durch Sanguinische Garde",
+          "pts": 25,
+          "requires": [
+            "ba-supreme"
+          ],
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-tactical",
+              "to": "ba-sanguinische-garde",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Ersetze 2 Taktische Trupps durch Sanguinische Garde",
+          "pts": 50,
+          "requires": [
+            "ba-supreme"
+          ],
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-tactical",
+              "to": "ba-sanguinische-garde",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-land-raider-transport",
+      "name": "Land Raider-Transporter",
+      "variants": [
+        {
+          "id": "lr-1",
+          "label": "1 Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lr-2",
+          "label": "2 Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lr-3",
+          "label": "3 Land Raiders",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "lrr-1",
+          "label": "1 Land Raider Redeemer",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider-redeemer",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lrr-2",
+          "label": "2 Land Raider Redeemers",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider-redeemer",
+              "count": 2
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ba-upgrade-predators",
       "name": "Predators",
       "variants": [
-        { "id": "1", "label": "2 Baal Predator Hades", "pts": 75, "effects": [{ "op": "add", "unit": "ba-baaldestroyer-hades", "count": 2 }] }
+        {
+          "id": "hades",
+          "label": "2 Baal Predator Hades",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-baaldestroyer-hades",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "infernus",
+          "label": "2 Baal Predator Infernus",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-baaldestroyer-infernus",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-razorbacks",
+      "name": "Razorbacks",
+      "variants": [
+        {
+          "id": "1",
+          "label": "1 Razorback",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Razorbacks",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Razorbacks",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "label": "5 Razorbacks",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "label": "6 Razorbacks",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-razorback",
+              "count": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-stormraven",
+      "name": "Stormraven Transports",
+      "variants": [
+        {
+          "id": "1",
+          "label": "1 Stormraven",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stormraven",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Stormraven",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stormraven",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Stormraven",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-stormraven",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-termie-transport",
+      "name": "Terminatoren-Transporter",
+      "variants": [
+        {
+          "id": "stormraven",
+          "label": "Ersetze 1 Angriffsterminator durch 3 Stormraven",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-terminator",
+              "to": "ba-stormraven",
+              "count": 1,
+              "toCount": 3
+            }
+          ]
+        },
+        {
+          "id": "land-raider",
+          "label": "Ersetze 1 Angriffsterminator durch 3 Land Raider",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-terminator",
+              "to": "ba-land-raider",
+              "count": 1,
+              "toCount": 3
+            }
+          ]
+        },
+        {
+          "id": "redeemer",
+          "label": "Füge 2 Land Raider Redeemer hinzu",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ba-land-raider-redeemer",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-typhoons",
+      "name": "Typhoons",
+      "variants": [
+        {
+          "id": "1",
+          "label": "1 Land Speeder durch Typhoon ersetzen",
+          "pts": 10,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-land-speeder",
+              "to": "ba-land-speeder-typhoon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Land Speeder durch Typhoon ersetzen",
+          "pts": 20,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-land-speeder",
+              "to": "ba-land-speeder-typhoon",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Land Speeder durch Typhoon ersetzen",
+          "pts": 30,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-land-speeder",
+              "to": "ba-land-speeder-typhoon",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Land Speeder durch Typhoon ersetzen",
+          "pts": 40,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-land-speeder",
+              "to": "ba-land-speeder-typhoon",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "label": "5 Land Speeder durch Typhoon ersetzen",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-land-speeder",
+              "to": "ba-land-speeder-typhoon",
+              "count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba-upgrade-scharfschuetzen",
+      "name": "Scharfschützen",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Alle Scouts: Scharfschützen-Regel für die Schweren Bolter",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-scout",
+              "to": "ba-scout-sniper",
+              "count": 4
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ba-upgrade-battle-barge",
-      "name": "Schlachtbarke",
+      "name": "Orbitale Unterstützung",
       "variants": [
-        { "id": "1", "label": "Leichter Kreuzer der Vanguard-Klasse durch Schlachtbarke ersetzen", "pts": 75, "effects": [{ "op": "replace", "from": "ba-vanguard-cruiser", "to": "ba-schlachtbarke", "count": 1 }] }
+        {
+          "id": "cruiser",
+          "label": "Durch Angriffskreuzer ersetzen",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-vanguard-cruiser",
+              "to": "ba-angriffskreuzer",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "barge",
+          "label": "Durch Schlachtbarke ersetzen",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ba-vanguard-cruiser",
+              "to": "ba-schlachtbarke",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ba-upgrade-extra-warhound",
       "name": "Zusatz Warhound-Titan",
       "variants": [
-        { "id": "1", "label": "1 Zusatz Warhound-Titan", "pts": 200, "effects": [{ "op": "add", "unit": "warhound", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "1 Zusatz Warhound-Titan",
+          "pts": 200,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "warhound",
+              "count": 1
+            }
+          ]
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "orbital-once",
+      "from": [
+        "ba-orbital"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "ba-rhino",
+      "vehicle": "ba-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "ba-terminator"
+        ],
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "ba-razorback": 1,
+        "ba-land-raider": 2,
+        "ba-land-raider-redeemer": 3,
+        "ba-stormraven": 2
+      },
+      "rule": "Blood-Angels-Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband nach allen Aufwertungen zu transportieren."
+    }
   ]
 }

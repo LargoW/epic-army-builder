@@ -1106,6 +1106,47 @@
           "description": null
         }
       ]
+    },
+    "rg-scout-sniper": {
+      "name": "Raven Guard Scouts",
+      "type": "INF",
+      "speed": 15,
+      "armour": 5,
+      "cc": 4,
+      "ff": 5,
+      "weapons": [
+        {
+          "name": "Schwerer Bolter",
+          "modes": [
+            {
+              "firepower": "AP5+",
+              "range": 30,
+              "specialRules": [
+                {
+                  "name": "S",
+                  "description": "Scharfschütze"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "name": "Expertenaufklärung",
+          "description": [
+            "Befreundete Raven-Guard-Verbände, die durch <i>Planetare Landung</i> das Schlachtfeld betreten und innerhalb von 30 cm zu einer Einheit mit der Sonderregel <i>Expertenaufklärung</i> aufgestellt werden, müssen nicht auf Abweichung würfeln. Befreundete Raven-Guard-Verbände, die durch <i>Teleportieren</i> das Schlachtfeld betreten und innerhalb von 15 cm zu einer Einheit mit der Sonderregel <i>Expertenaufklärung</i> aufgestellt werden, dürfen ausserdem beim Test auf eine Teleportieren-Fehlfunktion gewürfelte Einsen wiederholen."
+          ]
+        },
+        {
+          "name": "Infiltratoren",
+          "description": null
+        },
+        {
+          "name": "Aufklärer",
+          "description": null
+        }
+      ]
     }
   }
 }

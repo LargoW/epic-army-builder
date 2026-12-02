@@ -6,62 +6,212 @@
   "name": "Blood Ravens",
   "faction": "Space Marines",
   "version": "0.5.0",
-  "source": { "file": "lists_de/SM/greyknights.json", "version": "0.5.0", "commit": null },
+  "source": {
+    "file": "lists_de/SM/greyknights.json",
+    "version": "0.5.0",
+    "commit": null
+  },
   "strategy": 5,
   "initiative": [
-    { "formations": ["*"], "value": "1+" }
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
   ],
   "units": {
-    "br-oberbefehlshaber": { "name": "Blood-Ravens-Oberbefehlshaber", "from": "SM.json", "type": "CH" },
-    "br-scriptor": { "name": "Blood-Ravens-Scriptor", "from": "SM.json", "type": "CH" },
-    "justicar": { "name": "Justicar der Grey Knights", "from": "SM.json", "type": "CH" },
-    "großmeister": { "name": "Großmeister der Grey Knights", "from": "SM.json", "type": "CH" },
-    "tactical": { "name": "Taktische Trupps", "from": "SM.json", "type": "INF" },
-    "devastator": { "name": "Devastor-Trupps", "from": "SM.json", "type": "INF" },
-    "assault": { "name": "Sturmtrupps", "from": "SM.json", "type": "INF" },
-    "grey-assault": { "name": "Grey-Knights-Angriffstrupp", "from": "SM.json", "type": "INF" },
-    "grey-terminator": { "name": "Grey-Knights-Terminatoren", "from": "SM.json", "type": "INF" },
-    "grey-abfangkamp": { "name": "Grey-Knights-Abfangtrupp", "from": "SM.json", "type": "INF" },
-    "grey-purgator": { "name": "Grey-Knights-Purgatortrupp", "from": "SM.json", "type": "INF" },
-    "bike": { "name": "Sturm-Bikes", "from": "SM.json", "type": "INF" },
-    "trike": { "name": "Trike", "from": "SM.json", "type": "INF" },
-    "rhino": { "name": "Rhino", "from": "SM.json", "type": "AV" },
-    "grey-rhino": { "name": "Grey-Knights-Rhino", "from": "SM.json", "type": "AV" },
-    "vortimer-razorback": { "name": "Vortimer-Razorback", "from": "SM.json", "type": "AV" },
-    "doomglaive-cybot": { "name": "Doomglaive-Cybot", "from": "SM.json", "type": "AV" },
-    "cybot": { "name": "Cybot", "from": "SM.json", "type": "AV" },
-    "hellfire-cybot": { "name": "Hellfire-Cybot", "from": "SM.json", "type": "AV" },
-    "land-raider": { "name": "Land Raider", "from": "SM.json", "type": "AV" },
-    "land-raider-helios": { "name": "Land Raider Helios", "from": "SM.json", "type": "AV" },
-    "vindicator": { "name": "Vindicator", "from": "SM.json", "type": "AV" },
-    "vortimer-Land Raider": { "name": "Vortimer-Land Raider", "from": "SM.json", "type": "AV" },
-    "vortimer-Land Raider-redeemer": { "name": "Vortimer-Land Raider-Redeemer", "from": "SM.json", "type": "AV" },
-    "nemesis": { "name": "Nemesis-Ritter", "from": "SM.json", "type": "AV" },
-    "sturmtalon": { "name": "Sturmtalon", "from": "SM.json", "type": "AV" },
-    "feurerraptor": { "name": "Feuerraptor", "from": "SM.json", "type": "AV" },
-    "sturmadler": { "name": "Sturmadler", "from": "SM.json", "type": "AV" },
-    "vanguard-cruiser": { "name": "Vanguard-Klasse-Leichter-Kreuzer", "from": "SM.json", "type": "AV" },
-    "grey-angriffskreuzer": { "name": "Grey-Knights-Angriffskreuzer", "from": "SM.json", "type": "AV" },
-    "landungskapsel": { "name": "Landungskapsel", "from": "SM.json", "type": "AV" }
+    "br-oberbefehlshaber": {
+      "name": "Blood-Ravens-Oberbefehlshaber",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "br-scriptor": {
+      "name": "Blood-Ravens-Scriptor",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "justicar": {
+      "name": "Justicar der Grey Knights",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "großmeister": {
+      "name": "Großmeister der Grey Knights",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "tactical": {
+      "name": "Taktische Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "devastator": {
+      "name": "Devastor-Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "assault": {
+      "name": "Sturmtrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "grey-assault": {
+      "name": "Grey-Knights-Angriffstrupp",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "grey-terminator": {
+      "name": "Grey-Knights-Terminatoren",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "grey-abfangkamp": {
+      "name": "Grey-Knights-Abfangtrupp",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "grey-purgator": {
+      "name": "Grey-Knights-Purgatortrupp",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "bike": {
+      "name": "Sturm-Bikes",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "trike": {
+      "name": "Trike",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "rhino": {
+      "name": "Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "grey-rhino": {
+      "name": "Grey-Knights-Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "vortimer-razorback": {
+      "name": "Vortimer-Razorback",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "doomglaive-cybot": {
+      "name": "Doomglaive-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "cybot": {
+      "name": "Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "hellfire-cybot": {
+      "name": "Hellfire-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "land-raider": {
+      "name": "Land Raider",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "land-raider-helios": {
+      "name": "Land Raider Helios",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "vindicator": {
+      "name": "Vindicator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "vortimer-Land Raider": {
+      "name": "Vortimer-Land Raider",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "vortimer-Land Raider-redeemer": {
+      "name": "Vortimer-Land Raider-Redeemer",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "nemesis": {
+      "name": "Nemesis-Ritter",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "sturmtalon": {
+      "name": "Sturmtalon",
+      "from": "SM.json",
+      "type": "AC"
+    },
+    "feurerraptor": {
+      "name": "Feuerraptor",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "sturmadler": {
+      "name": "Sturmadler",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "vanguard-cruiser": {
+      "name": "Vanguard-Klasse-Leichter-Kreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "grey-angriffskreuzer": {
+      "name": "Grey-Knights-Angriffskreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "landungskapsel": {
+      "name": "Landungskapsel",
+      "from": "SM.json",
+      "type": "AV"
+    }
   },
   "sections": [
     {
       "id": "core",
       "name": "Blood Ravens Verbände",
       "description": "Es muss ein Orbital-Unterstützungsverband aufgestellt werden.",
-      "formations": ["br-orbital", "br-tactical", "br-devastor", "br-assault", "br-bike"]
+      "formations": [
+        "br-orbital",
+        "br-tactical",
+        "br-devastor",
+        "br-assault",
+        "br-bike",
+        "br-vindicators"
+      ]
     },
     {
       "id": "grey-knights",
       "name": "Grey Knights Kontingente",
-      "description": "Pro Blood Ravens Kontingent darf ein Grey Knights Kontingent aufgestellt werden",
-      "formations": ["br-grey-abfangkamp", "br-grey-assault", "br-grey-purgator", "br-grey-terminator", "br-nemesis"]
+      "description": "Pro Blood Ravens Kontingent darf ein Grey Knights Kontingent aufgestellt werden.",
+      "formations": [
+        "br-grey-abfangkamp",
+        "br-grey-assault",
+        "br-grey-purgator",
+        "br-grey-terminator",
+        "br-nemesis"
+      ]
     },
     {
       "id": "fleet",
       "name": "Blood Ravens Flugzeuge",
       "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden.",
-      "formations": ["br-sturmtalons", "br-feuerraptor", "br-sturmadler"]
+      "formations": [
+        "br-sturmtalons",
+        "br-feuerraptor",
+        "br-sturmadler"
+      ]
     }
   ],
   "formations": [
@@ -69,113 +219,259 @@
       "id": "br-orbital",
       "name": "1 Orbitale Unterstützung",
       "pts": 150,
-      "tags": ["core"],
-      "units": [
-        { "unit": "vanguard-cruiser", "count": 1 }
+      "tags": [
+        "core"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "vanguard-cruiser",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-grey-cruiser"
+      ]
     },
     {
       "id": "br-tactical",
       "name": "Taktische Trupps",
       "pts": 250,
-      "tags": ["core"],
-      "units": [
-        { "unit": "tactical", "count": 4 }
+      "tags": [
+        "core",
+        "br-ground",
+        "transport"
       ],
-      "upgrades": ["br-upgrade-commander", "br-upgrade-cybot", "br-upgrade-land-raider-transport"]
+      "units": [
+        {
+          "unit": "br-scriptor",
+          "count": 1
+        },
+        {
+          "unit": "tactical",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-br",
+        "br-upgrade-cybot",
+        "br-upgrade-land-raider-transport"
+      ]
     },
     {
       "id": "br-devastor",
       "name": "Devastor-Trupps",
       "pts": 275,
-      "tags": ["core"],
-      "units": [
-        { "unit": "devastator", "count": 4 }
+      "tags": [
+        "core",
+        "br-ground",
+        "transport"
       ],
-      "upgrades": ["br-upgrade-commander", "br-upgrade-cybot", "br-upgrade-land-raider-transport"]
+      "units": [
+        {
+          "unit": "br-scriptor",
+          "count": 1
+        },
+        {
+          "unit": "devastator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-br",
+        "br-upgrade-cybot",
+        "br-upgrade-land-raider-transport"
+      ]
     },
     {
       "id": "br-assault",
       "name": "Sturmtrupps",
       "pts": 200,
-      "tags": ["core"],
-      "units": [
-        { "unit": "assault", "count": 4 }
+      "tags": [
+        "core",
+        "br-ground"
       ],
-      "upgrades": ["br-upgrade-commander"]
+      "units": [
+        {
+          "unit": "br-scriptor",
+          "count": 1
+        },
+        {
+          "unit": "assault",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-br"
+      ]
     },
     {
       "id": "br-bike",
       "name": "Bike-Verband",
       "pts": 225,
-      "tags": ["core"],
-      "units": [
-        { "unit": "bike", "count": 5 }
+      "tags": [
+        "core",
+        "br-ground"
       ],
-      "upgrades": ["br-upgrade-commander"]
+      "units": [
+        {
+          "unit": "br-scriptor",
+          "count": 1
+        },
+        {
+          "oneOf": [
+            "bike",
+            "trike"
+          ],
+          "count": 5,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-br"
+      ]
+    },
+    {
+      "id": "br-vindicators",
+      "name": "Vindicators",
+      "pts": 250,
+      "tags": [
+        "core",
+        "br-ground"
+      ],
+      "units": [
+        {
+          "unit": "br-scriptor",
+          "count": 1
+        },
+        {
+          "unit": "vindicator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-br"
+      ]
     },
     {
       "id": "br-grey-abfangkamp",
       "name": "Grey-Knights-Abfangtrupps",
       "pts": 250,
-      "tags": ["grey-knights"],
-      "units": [
-        { "unit": "justicar", "count": 1 },
-        { "unit": "grey-abfangkamp", "count": 3 }
+      "tags": [
+        "grey-knights"
       ],
-      "upgrades": ["br-upgrade-commander"]
+      "units": [
+        {
+          "unit": "justicar",
+          "count": 1
+        },
+        {
+          "unit": "grey-abfangkamp",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-gk"
+      ]
     },
     {
       "id": "br-grey-assault",
       "name": "Angriffstrupps",
       "pts": 250,
-      "tags": ["grey-knights"],
-      "units": [
-        { "unit": "justicar", "count": 1 },
-        { "unit": "grey-assault", "count": 3 }
+      "tags": [
+        "grey-knights",
+        "gk-transport"
       ],
-      "upgrades": ["br-upgrade-commander", "br-upgrade-vortimer-razorback"]
+      "units": [
+        {
+          "unit": "justicar",
+          "count": 1
+        },
+        {
+          "unit": "grey-assault",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-gk",
+        "br-upgrade-grey-support",
+        "br-upgrade-vortimer-razorback"
+      ]
     },
     {
       "id": "br-grey-purgator",
       "name": "Grey-Knights-Purgatortrupps",
       "pts": 275,
-      "tags": ["grey-knights"],
-      "units": [
-        { "unit": "justicar", "count": 1 },
-        { "unit": "grey-purgator", "count": 3 }
+      "tags": [
+        "grey-knights",
+        "gk-transport"
       ],
-      "upgrades": ["br-upgrade-commander", "br-upgrade-grey-support"]
+      "units": [
+        {
+          "unit": "justicar",
+          "count": 1
+        },
+        {
+          "unit": "grey-purgator",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-gk",
+        "br-upgrade-grey-support",
+        "br-upgrade-vortimer-razorback"
+      ]
     },
     {
       "id": "br-grey-terminator",
       "name": "Terminatoren",
       "pts": 275,
-      "tags": ["grey-knights"],
-      "units": [
-        { "unit": "justicar", "count": 1 },
-        { "unit": "grey-terminator", "count": 2 }
+      "tags": [
+        "grey-knights"
       ],
-      "upgrades": ["br-upgrade-commander", "br-upgrade-grey-support"]
+      "units": [
+        {
+          "unit": "justicar",
+          "count": 1
+        },
+        {
+          "unit": "grey-terminator",
+          "count": 2
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-commander-gk",
+        "br-upgrade-grey-support"
+      ]
     },
     {
       "id": "br-nemesis",
       "name": "Nemesis-Ritter",
       "pts": 250,
-      "tags": ["grey-knights"],
-      "units": [
-        { "unit": "nemesis", "count": 2 }
+      "tags": [
+        "grey-knights"
       ],
-      "upgrades": []
+      "units": [
+        {
+          "unit": "nemesis",
+          "count": 2
+        }
+      ],
+      "upgrades": [
+        "br-upgrade-extra-nemesis"
+      ]
     },
     {
       "id": "br-sturmtalons",
       "name": "Sturmtalons",
       "pts": 200,
-      "tags": ["fleet"],
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "sturmtalon", "count": 2 }
+        {
+          "unit": "sturmtalon",
+          "count": 2
+        }
       ],
       "upgrades": []
     },
@@ -183,9 +479,14 @@
       "id": "br-feuerraptor",
       "name": "Feuerraptor",
       "pts": 175,
-      "tags": ["fleet"],
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "feurerraptor", "count": 1 }
+        {
+          "unit": "feurerraptor",
+          "count": 1
+        }
       ],
       "upgrades": []
     },
@@ -193,55 +494,449 @@
       "id": "br-sturmadler",
       "name": "Sturmadler",
       "pts": 175,
-      "tags": ["fleet"],
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "sturmadler", "count": 1 }
+        {
+          "unit": "sturmadler",
+          "count": 1
+        }
       ],
       "upgrades": []
     }
   ],
   "upgrades": [
     {
-      "id": "br-upgrade-commander",
+      "id": "br-upgrade-grey-cruiser",
+      "name": "Grey Knights Angriffskreuzer",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze den Leichten Kreuzer durch einen Grey Knights Angriffskreuzer",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "vanguard-cruiser",
+              "to": "grey-angriffskreuzer",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-upgrade-commander-br",
       "name": "0–1 Oberbefehlshaber",
       "variants": [
-        { "id": "1", "label": "Ersetze einen Blood-Ravens-Scriptor durch einen Blood-Ravens-Oberbefehlshaber oder einen Justicar durch einen Großmeister der Grey Knights", "pts": 50, "effects": [{ "op": "add", "unit": "br-oberbefehlshaber", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "Ersetze Blood-Ravens-Scriptor durch Blood-Ravens-Oberbefehlshaber",
+          "pts": 50,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "br-scriptor",
+              "to": "br-oberbefehlshaber",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-upgrade-commander-gk",
+      "name": "0–1 Oberbefehlshaber",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze Justicar durch Großmeister der Grey Knights",
+          "pts": 50,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "justicar",
+              "to": "großmeister",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "br-upgrade-cybot",
       "name": "Cybots",
       "variants": [
-        { "id": "1", "label": "Füge bis zu 2 Cybots oder Hellfire Cybots hinzu", "pts": 50, "effects": [{ "op": "add", "unit": "cybot", "count": 2 }] }
+        {
+          "id": "cybot-1",
+          "label": "1 Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "hellfire-1",
+          "label": "1 Hellfire-Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "hellfire-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "cybot-2",
+          "label": "2 Cybots",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "mixed",
+          "label": "1 Cybot + 1 Hellfire-Cybot",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "hellfire-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "hellfire-2",
+          "label": "2 Hellfire-Cybots",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "hellfire-cybot",
+              "count": 2
+            }
+          ]
+        }
       ]
     },
     {
       "id": "br-upgrade-land-raider-transport",
       "name": "Land Raiders",
       "variants": [
-        { "id": "1", "label": "Füge beliebig viele Land Raiders oder Land Raider Helios hinzu", "pts": 50, "effects": [{ "op": "add", "unit": "land-raider", "count": 1 }] }
+        {
+          "id": "lr-1",
+          "label": "1 Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lr-2",
+          "label": "2 Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lrh-1",
+          "label": "1 Land Raider Helios",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider-helios",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lrh-2",
+          "label": "2 Land Raider Helios",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider-helios",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lrh-3",
+          "label": "3 Land Raider Helios",
+          "pts": 225,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider-helios",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "lrh-4",
+          "label": "4 Land Raider Helios",
+          "pts": 300,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "land-raider-helios",
+              "count": 4
+            }
+          ]
+        }
       ]
     },
     {
       "id": "br-upgrade-vortimer-razorback",
       "name": "Vortimer Razorbacks",
       "variants": [
-        { "id": "1", "label": "Füge bis zu 3 Vortimer Razorbacks hinzu", "pts": 25, "effects": [{ "op": "add", "unit": "vortimer-razorback", "count": 3 }] }
+        {
+          "id": "1",
+          "label": "1 Vortimer-Razorback",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-razorback",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Vortimer-Razorbacks",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-razorback",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Vortimer-Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-razorback",
+              "count": 3
+            }
+          ]
+        }
       ]
     },
     {
       "id": "br-upgrade-grey-support",
       "name": "Grey-Knights-Unterstützung",
       "variants": [
-        { "id": "1", "label": "Bis zu zwei Doomglaive Cybots", "pts": 50, "effects": [{ "op": "add", "unit": "doomglaive-cybot", "count": 2 }] },
-        { "id": "2", "label": "Bis zu zwei Vortimer Land Raiders", "pts": 50, "effects": [{ "op": "add", "unit": "vortimer-Land Raider", "count": 2 }] },
-        { "id": "3", "label": "Ein Vortimer Land Raider Redeemer", "pts": 50, "effects": [{ "op": "add", "unit": "vortimer-Land Raider-redeemer", "count": 1 }] }
+        {
+          "id": "doomglaive-1",
+          "label": "1 Doomglaive-Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "doomglaive-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "doomglaive-2",
+          "label": "2 Doomglaive-Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "doomglaive-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "vlr-1",
+          "label": "1 Vortimer-Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-Land Raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "vlr-2",
+          "label": "2 Vortimer-Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-Land Raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "redeemer",
+          "label": "1 Vortimer-Land Raider-Redeemer",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "vortimer-Land Raider-redeemer",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-upgrade-extra-nemesis",
+      "name": "Zusätzlicher Nemesis-Ritter",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 zusätzlichen Nemesis-Ritter hinzu",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "nemesis",
+              "count": 1
+            }
+          ]
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "gk-per-core",
+      "from": [
+        "tag:grey-knights"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 1
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "orbital-once",
+      "from": [
+        "br-orbital"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    },
+    {
+      "id": "supreme-once-per-army",
+      "from": [
+        "br-upgrade-commander-br",
+        "br-upgrade-commander-gk"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "br-rhino",
+      "vehicle": "rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "land-raider": 2,
+        "land-raider-helios": 1
+      },
+      "rule": "Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband zu transportieren."
+    },
+    {
+      "id": "gk-rhino",
+      "vehicle": "grey-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:gk-transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "grey-terminator"
+        ],
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "vortimer-razorback": 1,
+        "vortimer-Land Raider": 2,
+        "vortimer-Land Raider-redeemer": 3
+      },
+      "rule": "Grey-Knights-Rhinos sind im Preis enthalten."
+    }
   ]
 }

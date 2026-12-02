@@ -6,62 +6,237 @@
   "name": "Space Wolves",
   "faction": "Space Marines",
   "version": "1.0.beta",
-  "source": { "file": "lists_de/SM/spacewolves.json", "version": "1.0.beta", "commit": null },
+  "source": {
+    "file": "lists_de/SM/spacewolves.json",
+    "version": "1.0.beta",
+    "commit": null
+  },
   "strategy": 5,
   "initiative": [
-    { "formations": ["*"], "value": "1+" }
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
   ],
   "units": {
-    "sw-großwolf": { "name": "Großwolf-Oberbefehlshaber", "from": "SM.json", "type": "CH" },
-    "sw-wolfslord": { "name": "Wolfslord-Kapitän", "from": "SM.json", "type": "CH" },
-    "sw-standartenträger": { "name": "Wolfsstandartenträger", "from": "SM.json", "type": "INF" },
-    "sw-blutklauen": { "name": "Blutklauen-Sturmtrupps", "from": "SM.json", "type": "INF" },
-    "sw-himmelsklauen": { "name": "Himmelsklauen-Sturmtrupps", "from": "SM.json", "type": "INF" },
-    "sw-graumaehnen": { "name": "Graumähnen-Taktische-Trupps", "from": "SM.json", "type": "INF" },
-    "sw-wolfsgarde": { "name": "Wolfsgarde-Terminatoren", "from": "SM.json", "type": "INF" },
-    "sw-langfang": { "name": "Langfang-Devastortrupps", "from": "SM.json", "type": "INF" },
-    "sw-schnellklauen": { "name": "Schnellklauen-Sturmbikes", "from": "SM.json", "type": "INF" },
-    "sw-fenriswolfe": { "name": "Fenriswölfe", "from": "SM.json", "type": "INF" },
-    "sw-donnerwolf": { "name": "Donnerwolfkavallerie", "from": "SM.json", "type": "INF" },
-    "sw-wolf-aufklarer": { "name": "Wolf-Aufklärer", "from": "SM.json", "type": "INF" },
-    "sw-land-speeder": { "name": "Land Speeder", "from": "SM.json", "type": "AV" },
-    "sw-land-speeder-tornado": { "name": "Land Speeder Tornado", "from": "SM.json", "type": "AV" },
-    "sw-land-speeder-typhoon": { "name": "Land Speeder Typhoon", "from": "SM.json", "type": "AV" },
-    "sw-cybot": { "name": "Cybot", "from": "SM.json", "type": "AV" },
-    "sw-wulfen-cybot": { "name": "Wulfen-Cybot", "from": "SM.json", "type": "AV" },
-    "sw-hunter": { "name": "Hunter", "from": "SM.json", "type": "AV" },
-    "sw-land-raider": { "name": "Land Raider", "from": "SM.json", "type": "AV" },
-    "sw-leman-russ-exterminator": { "name": "Leman Russ Exterminator", "from": "SM.json", "type": "AV" },
-    "sw-predator-annihilator": { "name": "Predator Annihilator", "from": "SM.json", "type": "AV" },
-    "sw-predator-destructor": { "name": "Predator Destructor", "from": "SM.json", "type": "AV" },
-    "sw-razorback": { "name": "Razorback", "from": "SM.json", "type": "AV" },
-    "sw-rhino": { "name": "Rhino", "from": "SM.json", "type": "AV" },
-    "sw-stalker": { "name": "Stalker", "from": "SM.json", "type": "AV" },
-    "sw-whirlwind": { "name": "Whirlwind", "from": "SM.json", "type": "AV" },
-    "sw-vindicator": { "name": "Vindicator", "from": "SM.json", "type": "AV" },
-    "sw-sturmtalon": { "name": "Sturmtalon", "from": "SM.json", "type": "AV" },
-    "sw-stormwolf-sturmboot": { "name": "Stormwolf-Sturmboot", "from": "SM.json", "type": "AV" },
-    "sw-stormfang-landungsschiff": { "name": "Stormfang-Landungsschiff", "from": "SM.json", "type": "AV" },
-    "sw-schlachtbarke": { "name": "Schlachtbarke", "from": "SM.json", "type": "AV" },
-    "sw-angriffskreuzer": { "name": "Angriffskreuzer", "from": "SM.json", "type": "AV" },
-    "sw-landungskapsel": { "name": "Landungskapsel", "from": "SM.json", "type": "AV" },
-    "sw-warhound": { "name": "Warhound", "from": "ImperialAllies.json", "type": "AV" }
+    "sw-großwolf": {
+      "name": "Großwolf-Oberbefehlshaber",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "sw-wolfslord": {
+      "name": "Wolfslord-Kapitän",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "sw-standartenträger": {
+      "name": "Wolfsstandartenträger",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "sw-blutklauen": {
+      "name": "Blutklauen-Sturmtrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-himmelsklauen": {
+      "name": "Himmelsklauen-Sturmtrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-graumaehnen": {
+      "name": "Graumähnen-Taktische-Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-wolfsgarde": {
+      "name": "Wolfsgarde-Terminatoren",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-langfang": {
+      "name": "Langfang-Devastortrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-schnellklauen": {
+      "name": "Schnellklauen-Sturmbikes",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-fenriswolfe": {
+      "name": "Fenriswölfe",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-donnerwolf": {
+      "name": "Donnerwolfkavallerie",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-wolf-aufklarer": {
+      "name": "Wolf-Aufklärer",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "sw-land-speeder": {
+      "name": "Land Speeder",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "sw-land-speeder-tornado": {
+      "name": "Land Speeder Tornado",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "sw-land-speeder-typhoon": {
+      "name": "Land Speeder Typhoon",
+      "from": "SM.json",
+      "type": "LV"
+    },
+    "sw-cybot": {
+      "name": "Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-wulfen-cybot": {
+      "name": "Wulfen-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-hunter": {
+      "name": "Hunter",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-land-raider": {
+      "name": "Land Raider",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-leman-russ-exterminator": {
+      "name": "Leman Russ Exterminator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-predator-annihilator": {
+      "name": "Predator Annihilator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-predator-destructor": {
+      "name": "Predator Destructor",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-razorback": {
+      "name": "Razorback",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-rhino": {
+      "name": "Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-stalker": {
+      "name": "Stalker",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-whirlwind": {
+      "name": "Whirlwind",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-vindicator": {
+      "name": "Vindicator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-sturmtalon": {
+      "name": "Sturmtalon",
+      "from": "SM.json",
+      "type": "AC"
+    },
+    "sw-stormwolf-sturmboot": {
+      "name": "Stormwolf-Sturmboot",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "sw-stormfang-landungsschiff": {
+      "name": "Stormfang-Landungsschiff",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "sw-schlachtbarke": {
+      "name": "Schlachtbarke",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "sw-angriffskreuzer": {
+      "name": "Angriffskreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "sw-landungskapsel": {
+      "name": "Landungskapsel",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "sw-warhound": {
+      "name": "Warhound",
+      "from": "ImperialAllies.json",
+      "type": "WE"
+    }
   },
   "sections": [
     {
       "id": "core",
       "name": "Kernrudel der Space Wolves",
-      "formations": ["sw-jagd-rudel", "sw-blutklauen-sturmrudel", "sw-himmelsklauen-sturmrudel", "sw-schnellklauen-sturmbike-rudel"]
+      "formations": [
+        "sw-jagd-rudel",
+        "sw-blutklauen-sturmrudel",
+        "sw-himmelsklauen-sturmrudel",
+        "sw-schnellklauen-sturmbike-rudel"
+      ]
     },
     {
       "id": "elite",
-      "name": "Space Wolves Eliterudel",
-      "formations": ["sw-wolfsgarde", "sw-langfang-devastor"]
+      "name": "Elite-Rudel der Space Wolves",
+      "description": "Du darfst nicht mehr Elite-Rudel eines Typs als Jagd-Rudel aufstellen.",
+      "formations": [
+        "sw-langfang-devastor",
+        "sw-donnerwolf",
+        "sw-wolfsgarde",
+        "sw-wolfscout"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Space Wolf Unterstützungs-Packs",
+      "description": "Pro Kern-Pack darf ein Unterstützungs-Pack aufgestellt werden.",
+      "formations": [
+        "sw-land-raiders",
+        "sw-land-speeders",
+        "sw-predators",
+        "sw-vindicators",
+        "sw-whirlwinds"
+      ]
     },
     {
       "id": "fleet",
-      "name": "Space Wolves Flotten- und Titanenverbünde",
-      "formations": ["sw-stormfang", "sw-warhounds"]
+      "name": "Space Wolf Flotte & Collegia Titanica Verbündete",
+      "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden.",
+      "formations": [
+        "sw-orbital",
+        "sw-sturmtalons",
+        "sw-stormwolf",
+        "sw-stormfang",
+        "sw-warhounds"
+      ]
     }
   ],
   "formations": [
@@ -69,71 +244,332 @@
       "id": "sw-jagd-rudel",
       "name": "Jagd-Rudel",
       "pts": 275,
-      "tags": ["core"],
-      "units": [
-        { "unit": "sw-wolfslord", "count": 1 },
-        { "unit": "sw-standartenträger", "count": 1 },
-        { "unit": "sw-graumaehnen", "count": 6 }
+      "tags": [
+        "core",
+        "transport"
       ],
-      "upgrades": ["sw-upgrade-commander"]
+      "units": [
+        {
+          "unit": "sw-wolfslord",
+          "count": 1
+        },
+        {
+          "unit": "sw-standartenträger",
+          "count": 1
+        },
+        {
+          "unit": "sw-graumaehnen",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-flugabwehr",
+        "sw-upgrade-cybots",
+        "sw-upgrade-exterminators",
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-schwere-transporter",
+        "sw-upgrade-supreme"
+      ]
     },
     {
       "id": "sw-blutklauen-sturmrudel",
       "name": "Blutklauen-Sturmrudel",
       "pts": 225,
-      "tags": ["core"],
-      "units": [
-        { "unit": "sw-blutklauen", "count": 6 }
+      "tags": [
+        "core"
       ],
-      "upgrades": ["sw-upgrade-commander"]
+      "units": [
+        {
+          "unit": "sw-blutklauen",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-blutklauen-transporter",
+        "sw-upgrade-cybots",
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-wolfslord"
+      ]
     },
     {
       "id": "sw-himmelsklauen-sturmrudel",
-      "name": "Himmelsklauen-Sturmrudel",
+      "name": "Himmelsklaue-Sturmrudel",
       "pts": 225,
-      "tags": ["core"],
-      "units": [
-        { "unit": "sw-himmelsklauen", "count": 6 }
+      "tags": [
+        "core"
       ],
-      "upgrades": ["sw-upgrade-commander"]
+      "units": [
+        {
+          "unit": "sw-himmelsklauen",
+          "count": 6
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-wolfslord"
+      ]
     },
     {
       "id": "sw-schnellklauen-sturmbike-rudel",
       "name": "Schnellklauen-Sturmbike-Rudel",
-      "pts": 225,
-      "tags": ["core"],
-      "units": [
-        { "unit": "sw-schnellklauen", "count": 6 }
+      "pts": 200,
+      "tags": [
+        "core"
       ],
-      "upgrades": ["sw-upgrade-commander"]
-    },
-    {
-      "id": "sw-wolfsgarde",
-      "name": "Wolfsgarde-Terminatoren",
-      "pts": 325,
-      "tags": ["elite"],
       "units": [
-        { "unit": "sw-wolfsgarde", "count": 4 }
+        {
+          "unit": "sw-schnellklauen",
+          "count": 6
+        }
       ],
-      "upgrades": ["sw-upgrade-commander"]
+      "upgrades": [
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-wolfslord"
+      ]
     },
     {
       "id": "sw-langfang-devastor",
-      "name": "Langfang-Devastortrupps",
-      "pts": 300,
-      "tags": ["elite"],
-      "units": [
-        { "unit": "sw-langfang", "count": 4 }
+      "name": "Langfang-Rudel",
+      "pts": 275,
+      "tags": [
+        "elite",
+        "transport"
       ],
-      "upgrades": ["sw-upgrade-commander"]
+      "units": [
+        {
+          "unit": "sw-wolfslord",
+          "count": 1
+        },
+        {
+          "unit": "sw-langfang",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-flugabwehr",
+        "sw-upgrade-cybots",
+        "sw-upgrade-exterminators",
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-schwere-transporter",
+        "sw-upgrade-supreme"
+      ]
+    },
+    {
+      "id": "sw-donnerwolf",
+      "name": "Donnerwolfkavallerie",
+      "pts": 275,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "sw-wolfslord",
+          "count": 1
+        },
+        {
+          "unit": "sw-donnerwolf",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-supreme"
+      ]
+    },
+    {
+      "id": "sw-wolfsgarde",
+      "name": "Wolfsgarde-Terminatorrudel",
+      "pts": 375,
+      "tags": [
+        "elite"
+      ],
+      "units": [
+        {
+          "unit": "sw-wolfslord",
+          "count": 1
+        },
+        {
+          "unit": "sw-wolfsgarde",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-cybots",
+        "sw-upgrade-supreme"
+      ]
+    },
+    {
+      "id": "sw-wolfscout",
+      "name": "Wolfscout-Rudel",
+      "pts": 175,
+      "tags": [
+        "elite",
+        "transport"
+      ],
+      "units": [
+        {
+          "unit": "sw-wolf-aufklarer",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-fenriswolfe",
+        "sw-upgrade-wolfslord"
+      ]
+    },
+    {
+      "id": "sw-land-raiders",
+      "name": "Land Raiders",
+      "pts": 275,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sw-land-raider",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-extra-land-raider",
+        "sw-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "sw-land-speeders",
+      "name": "Land Speeders",
+      "pts": 200,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "sw-land-speeder",
+            "sw-land-speeder-tornado"
+          ],
+          "count": 5,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-typhoons"
+      ]
+    },
+    {
+      "id": "sw-predators",
+      "name": "Predators",
+      "pts": 250,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "sw-predator-annihilator",
+            "sw-predator-destructor"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "sw-vindicators",
+      "name": "Vindicators",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sw-vindicator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "sw-whirlwinds",
+      "name": "Whirlwinds",
+      "pts": 275,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "sw-whirlwind",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "sw-orbital",
+      "name": "0–1 Orbitale Unterstützung",
+      "pts": 200,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sw-angriffskreuzer",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-battle-barge"
+      ]
+    },
+    {
+      "id": "sw-sturmtalons",
+      "name": "Sturmtalons",
+      "pts": 200,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sw-sturmtalon",
+          "count": 2
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "id": "sw-stormwolf",
+      "name": "Stormwolf-Sturmboot",
+      "pts": 225,
+      "tags": [
+        "fleet"
+      ],
+      "units": [
+        {
+          "unit": "sw-stormwolf-sturmboot",
+          "count": 1
+        }
+      ],
+      "upgrades": []
     },
     {
       "id": "sw-stormfang",
       "name": "Stormfang-Landungsschiff",
-      "pts": 400,
-      "tags": ["fleet"],
+      "pts": 175,
+      "tags": [
+        "fleet"
+      ],
       "units": [
-        { "unit": "sw-stormfang-landungsschiff", "count": 1 }
+        {
+          "unit": "sw-stormfang-landungsschiff",
+          "count": 1
+        }
       ],
       "upgrades": []
     },
@@ -141,35 +577,565 @@
       "id": "sw-warhounds",
       "name": "Warhounds",
       "pts": 275,
-      "tags": ["fleet"],
-      "units": [
-        { "unit": "sw-warhound", "count": 1 }
+      "tags": [
+        "fleet"
       ],
-      "upgrades": ["sw-upgrade-extra-warhound"]
+      "units": [
+        {
+          "unit": "sw-warhound",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "sw-upgrade-extra-warhound"
+      ]
     }
   ],
   "upgrades": [
     {
-      "id": "sw-upgrade-commander",
-      "name": "Befehlshaber",
+      "id": "sw-upgrade-supreme",
+      "name": "0–1 Oberbefehlshaber",
       "variants": [
-        { "id": "captain", "label": "Wolfslord-Kapitän", "pts": 25, "effects": [{ "op": "add", "unit": "sw-wolfslord", "count": 1 }] },
-        { "id": "librarian", "label": "Scriptor", "pts": 25, "effects": [{ "op": "add", "unit": "sw-großwolf", "count": 1 }] },
-        { "id": "chaplain", "label": "Ordenspriester", "pts": 50, "effects": [{ "op": "add", "unit": "sw-wolfslord", "count": 1 }] },
-        { "id": "supreme", "label": "0–1 Oberbefehlshaber", "pts": 75, "perArmy": 1, "effects": [{ "op": "add", "unit": "sw-großwolf", "count": 1 }] }
+        {
+          "id": "supreme",
+          "label": "Ersetze einen Wolfslord-Kapitän durch einen Großwolf-Oberbefehlshaber",
+          "pts": 50,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-wolfslord",
+              "to": "sw-großwolf",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-wolfslord",
+      "name": "Wolfslord-Kapitän",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Wolfslord-Kapitän hinzu",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-wolfslord",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-flugabwehr",
+      "name": "Flugabwehr",
+      "variants": [
+        {
+          "id": "hunter",
+          "label": "1 Hunter",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-hunter",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "stalker",
+          "label": "1 Stalker",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-stalker",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-cybots",
+      "name": "Cybots",
+      "variants": [
+        {
+          "id": "cybot-1",
+          "label": "1 Cybot",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "cybot-2",
+          "label": "2 Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "wulfen-1",
+          "label": "1 Wulfen-Cybot",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-wulfen-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "wulfen-2",
+          "label": "2 Wulfen-Cybots",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-wulfen-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "mixed",
+          "label": "1 Cybot + 1 Wulfen-Cybot",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "sw-wulfen-cybot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-exterminators",
+      "name": "Exterminators",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Leman Russ Exterminator",
+          "pts": 50,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-leman-russ-exterminator",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-fenriswolfe",
+      "name": "Fenriswölfe",
+      "variants": [
+        {
+          "id": "n",
+          "label": "Fenriswölfe",
+          "pts": 25,
+          "perUnit": true,
+          "max": 2,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-fenriswolfe",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-schwere-transporter",
+      "name": "Schwere Transporter",
+      "variants": [
+        {
+          "id": "rb-1",
+          "label": "1 Razorback",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "rb-2",
+          "label": "2 Razorbacks",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "rb-3",
+          "label": "3 Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "rb-4",
+          "label": "4 Razorbacks",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "rb-5",
+          "label": "5 Razorbacks",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "id": "rb-6",
+          "label": "6 Razorbacks",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-razorback",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "lr-1",
+          "label": "1 Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lr-2",
+          "label": "2 Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-land-raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lr-3",
+          "label": "3 Land Raiders",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-land-raider",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-blutklauen-transporter",
+      "name": "Transporter",
+      "variants": [
+        {
+          "id": "rhino",
+          "label": "Rhinos für den Verband hinzufügen",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-rhino",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-typhoons",
+      "name": "Typhoons",
+      "variants": [
+        {
+          "id": "1",
+          "label": "1 Land Speeder durch Typhoon ersetzen",
+          "pts": 10,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-land-speeder",
+              "to": "sw-land-speeder-typhoon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Land Speeder durch Typhoon ersetzen",
+          "pts": 20,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-land-speeder",
+              "to": "sw-land-speeder-typhoon",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Land Speeder durch Typhoon ersetzen",
+          "pts": 30,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-land-speeder",
+              "to": "sw-land-speeder-typhoon",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Land Speeder durch Typhoon ersetzen",
+          "pts": 40,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-land-speeder",
+              "to": "sw-land-speeder-typhoon",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "label": "5 Land Speeder durch Typhoon ersetzen",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-land-speeder",
+              "to": "sw-land-speeder-typhoon",
+              "count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-extra-land-raider",
+      "name": "Zusätzlicher Land Raider",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Land Raider hinzu",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sw-upgrade-battle-barge",
+      "name": "Schlachtbarke",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Angriffskreuzer durch Schlachtbarke ersetzen",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "sw-angriffskreuzer",
+              "to": "sw-schlachtbarke",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "sw-upgrade-extra-warhound",
       "name": "Zusatz Warhound-Titan",
       "variants": [
-        { "id": "1", "label": "1 Zusatz Warhound-Titan", "pts": 200, "effects": [{ "op": "add", "unit": "sw-warhound", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "1 Zusatz Warhound-Titan",
+          "pts": 200,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "sw-warhound",
+              "count": 1
+            }
+          ]
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "elite-langfang-per-jagd",
+      "from": [
+        "sw-langfang-devastor"
+      ],
+      "forEach": [
+        "sw-jagd-rudel"
+      ],
+      "max": 1
+    },
+    {
+      "id": "elite-donnerwolf-per-jagd",
+      "from": [
+        "sw-donnerwolf"
+      ],
+      "forEach": [
+        "sw-jagd-rudel"
+      ],
+      "max": 1
+    },
+    {
+      "id": "elite-wolfsgarde-per-jagd",
+      "from": [
+        "sw-wolfsgarde"
+      ],
+      "forEach": [
+        "sw-jagd-rudel"
+      ],
+      "max": 1
+    },
+    {
+      "id": "elite-wolfscout-per-jagd",
+      "from": [
+        "sw-wolfscout"
+      ],
+      "forEach": [
+        "sw-jagd-rudel"
+      ],
+      "max": 1
+    },
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 1
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "orbital-once",
+      "from": [
+        "sw-orbital"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "sw-rhino",
+      "vehicle": "sw-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "sw-wolfsgarde",
+          "sw-fenriswolfe"
+        ],
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "sw-razorback": 1,
+        "sw-land-raider": 2
+      },
+      "rule": "Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband nach allen Aufwertungen zu transportieren."
+    }
   ]
 }

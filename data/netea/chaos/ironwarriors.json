@@ -3,7 +3,7 @@
   "ruleset": "netea",
   "lang": "en",
   "id": "netea/chaos/ironwarriors",
-  "name": "Iron Krieger",
+  "name": "Iron Warriors",
   "faction": "Chaos Space Marines",
   "version": "1.0.Beta-2",
   "source": { "file": "Chaos/ironwarriors.json", "version": "1.0.Beta-2" },

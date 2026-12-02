@@ -6,61 +6,221 @@
   "name": "Iron Hands",
   "faction": "Space Marines",
   "version": "1.0.beta",
-  "source": { "file": "lists_de/SM/ironhands.json", "version": "1.0.beta", "commit": null },
+  "source": {
+    "file": "lists_de/SM/ironhands.json",
+    "version": "1.0.beta",
+    "commit": null
+  },
   "strategy": 5,
   "initiative": [
-    { "formations": ["*"], "value": "1+" }
+    {
+      "formations": [
+        "*"
+      ],
+      "value": "1+"
+    }
   ],
   "units": {
-    "ih-captain": { "name": "Captain der Iron Hands", "from": "SM.json", "type": "CH" },
-    "ih-techmarine": { "name": "Techmarine", "from": "SM.json", "type": "CH" },
-    "ih-devastor": { "name": "Iron-Hands-Devastortrupps", "from": "SM.json", "type": "INF" },
-    "ih-tactical": { "name": "Taktische Trupps", "from": "SM.json", "type": "INF" },
-    "ih-scout": { "name": "Scout", "from": "SM.json", "type": "INF" },
-    "ih-cybot": { "name": "Cybot", "from": "SM.json", "type": "AV" },
-    "ih-hellfire-cybot": { "name": "Hellfire-Cybot", "from": "SM.json", "type": "AV" },
-    "ih-ironclad-cybot": { "name": "Ironclad-Cybot", "from": "SM.json", "type": "AV" },
-    "ih-belagerung-cybot": { "name": "Belagerungs-Cybot", "from": "SM.json", "type": "AV" },
-    "ih-ehrwuerdiger-cybot": { "name": "Ehrwürdiger Cybot", "from": "SM.json", "type": "AV" },
-    "ih-land-raider": { "name": "Land Raider", "from": "SM.json", "type": "AV" },
-    "ih-land-raider-anvilarum": { "name": "Land Raider Anvilarum", "from": "SM.json", "type": "AV" },
-    "ih-land-raider-helios": { "name": "Land Raider Helios", "from": "SM.json", "type": "AV" },
-    "ih-land-raider-prometheus": { "name": "Land Raider Prometheus", "from": "SM.json", "type": "AV" },
-    "ih-predator-annihilator": { "name": "Predator Annihilator", "from": "SM.json", "type": "AV" },
-    "ih-predator-destructor": { "name": "Predator Destructor", "from": "SM.json", "type": "AV" },
-    "ih-razorback": { "name": "Razorback", "from": "SM.json", "type": "AV" },
-    "ih-rhino": { "name": "Rhino", "from": "SM.json", "type": "AV" },
-    "ih-belagerung-rhino": { "name": "Belagerungs-Rhino", "from": "SM.json", "type": "AV" },
-    "ih-stalker": { "name": "Stalker", "from": "SM.json", "type": "AV" },
-    "ih-vindicator": { "name": "Vindicator", "from": "SM.json", "type": "AV" },
-    "ih-whirlwind": { "name": "Whirlwind", "from": "SM.json", "type": "AV" },
-    "ih-sturmtalon": { "name": "Sturmtalon", "from": "SM.json", "type": "AV" },
-    "ih-thunderhawk-transporter": { "name": "Thunderhawk-Transporter", "from": "SM.json", "type": "AV" },
-    "ih-schlachtbarke": { "name": "Schlachtbarke", "from": "SM.json", "type": "AV" },
-    "ih-angriffskreuzer": { "name": "Angriffskreuzer", "from": "SM.json", "type": "AV" },
-    "ih-landungskapsel": { "name": "Landungskapsel", "from": "SM.json", "type": "AV" },
-    "ih-captain2": { "name": "Captain", "from": "SM.json", "type": "CH" },
-    "ih-supreme": { "name": "Oberbefehlshaber", "from": "SM.json", "type": "CH" },
-    "ih-devastor-trupps": { "name": "Devastor-Trupps", "from": "SM.json", "type": "INF" },
-    "ih-hunter": { "name": "Hunter", "from": "SM.json", "type": "AV" },
-    "ih-reaver-titan": { "name": "Reaver-Titan, Hun-Klasse", "from": "ImperialAllies.json", "type": "AV" },
-    "ih-warhound": { "name": "Warhound", "from": "ImperialAllies.json", "type": "AV" }
+    "ih-captain": {
+      "name": "Captain der Iron Hands",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ih-techmarine": {
+      "name": "Techmarine",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ih-devastor": {
+      "name": "Iron-Hands-Devastortrupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ih-tactical": {
+      "name": "Taktische Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ih-scout": {
+      "name": "Scout",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ih-cybot": {
+      "name": "Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-hellfire-cybot": {
+      "name": "Hellfire-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-ironclad-cybot": {
+      "name": "Ironclad-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-belagerung-cybot": {
+      "name": "Belagerungs-Cybot",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-ehrwuerdiger-cybot": {
+      "name": "Ehrwürdiger Cybot",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ih-land-raider": {
+      "name": "Land Raider",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-land-raider-anvilarum": {
+      "name": "Land Raider Anvilarum",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-land-raider-helios": {
+      "name": "Land Raider Helios",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-land-raider-prometheus": {
+      "name": "Land Raider Prometheus",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-predator-annihilator": {
+      "name": "Predator Annihilator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-predator-destructor": {
+      "name": "Predator Destructor",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-razorback": {
+      "name": "Razorback",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-rhino": {
+      "name": "Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-belagerung-rhino": {
+      "name": "Belagerungs-Rhino",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-stalker": {
+      "name": "Stalker",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-vindicator": {
+      "name": "Vindicator",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-whirlwind": {
+      "name": "Whirlwind",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-sturmtalon": {
+      "name": "Sturmtalon",
+      "from": "SM.json",
+      "type": "AC"
+    },
+    "ih-thunderhawk-transporter": {
+      "name": "Thunderhawk-Transporter",
+      "from": "SM.json",
+      "type": "AC/WE"
+    },
+    "ih-schlachtbarke": {
+      "name": "Schlachtbarke",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "ih-angriffskreuzer": {
+      "name": "Angriffskreuzer",
+      "from": "SM.json",
+      "type": "SC"
+    },
+    "ih-landungskapsel": {
+      "name": "Landungskapsel",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-captain2": {
+      "name": "Captain",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ih-supreme": {
+      "name": "Iron-Hands-Oberbefehlshaber",
+      "from": "SM.json",
+      "type": "CH"
+    },
+    "ih-devastor-trupps": {
+      "name": "Devastor-Trupps",
+      "from": "SM.json",
+      "type": "INF"
+    },
+    "ih-hunter": {
+      "name": "Hunter",
+      "from": "SM.json",
+      "type": "AV"
+    },
+    "ih-reaver-titan": {
+      "name": "Reaver-Titan, Hun-Klasse",
+      "from": "ImperialAllies.json",
+      "type": "WE"
+    },
+    "ih-warhound": {
+      "name": "Warhound",
+      "from": "ImperialAllies.json",
+      "type": "WE"
+    }
   },
   "sections": [
     {
       "id": "core",
       "name": "Iron Hands Kernkontingente",
-      "formations": ["ih-cybot-clan", "ih-mechanized-clan"]
+      "formations": [
+        "ih-cybot-clan",
+        "ih-mechanized-clan"
+      ]
     },
     {
       "id": "support",
-      "name": "Iron Hands Unterstützungsverbünde",
-      "formations": ["ih-land-raiders", "ih-devastor-trupps", "ih-whirlwinds"]
+      "name": "Iron Hands Unterstützungskontingente",
+      "description": "Pro Kernkontingent dürfen zwei Unterstützungskontingente aufgestellt werden.",
+      "formations": [
+        "ih-cybot-talon",
+        "ih-land-raiders",
+        "ih-predators",
+        "ih-aufklaerer",
+        "ih-belagerungsscouts",
+        "ih-vindicators",
+        "ih-whirlwinds"
+      ]
     },
     {
       "id": "titans-navy",
-      "name": "Iron Hands Flotten- und Titanenverbünde",
-      "formations": ["ih-reaver-titan"]
+      "name": "Iron Hands Flotte & Collegia Titanica Verbündete",
+      "description": "Bis zu ein Drittel der verfügbaren Punkte darf für diese Verbände ausgegeben werden.",
+      "formations": [
+        "ih-sturmtalons",
+        "ih-thunderhawk-transporters",
+        "ih-orbital",
+        "ih-warhounds",
+        "ih-reaver-titan"
+      ]
     }
   ],
   "formations": [
@@ -68,61 +228,299 @@
       "id": "ih-cybot-clan",
       "name": "Cybot Clan",
       "pts": 325,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ih-captain", "count": 1 },
-        { "unit": "ih-tactical", "count": 4 }
+      "tags": [
+        "core",
+        "transport"
       ],
-      "upgrades": ["ih-upgrade-commander", "ih-upgrade-cybots"]
+      "units": [
+        {
+          "oneOf": [
+            "ih-captain",
+            "ih-techmarine"
+          ],
+          "count": 1
+        },
+        {
+          "unit": "ih-tactical",
+          "count": 4
+        },
+        {
+          "oneOf": [
+            "ih-cybot",
+            "ih-hellfire-cybot",
+            "ih-belagerung-cybot"
+          ],
+          "count": 2,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-flugabwehr",
+        "ih-upgrade-commander",
+        "ih-upgrade-venerable",
+        "ih-upgrade-ironclad",
+        "ih-upgrade-cybots",
+        "ih-upgrade-devastor",
+        "ih-upgrade-transports"
+      ]
     },
     {
       "id": "ih-mechanized-clan",
       "name": "Mechanized Clan",
       "pts": 300,
-      "tags": ["core"],
-      "units": [
-        { "unit": "ih-captain", "count": 1 },
-        { "unit": "ih-tactical", "count": 4 }
+      "tags": [
+        "core",
+        "transport"
       ],
-      "upgrades": ["ih-upgrade-commander", "ih-upgrade-vindicators"]
+      "units": [
+        {
+          "oneOf": [
+            "ih-captain",
+            "ih-techmarine"
+          ],
+          "count": 1
+        },
+        {
+          "unit": "ih-tactical",
+          "count": 4
+        },
+        {
+          "oneOf": [
+            "ih-predator-annihilator",
+            "ih-predator-destructor",
+            "ih-vindicator"
+          ],
+          "count": 2,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-flugabwehr",
+        "ih-upgrade-commander",
+        "ih-upgrade-devastor",
+        "ih-upgrade-transports",
+        "ih-upgrade-vindicators"
+      ]
+    },
+    {
+      "id": "ih-cybot-talon",
+      "name": "Cybot Talon",
+      "pts": 250,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "ih-cybot",
+            "ih-hellfire-cybot",
+            "ih-belagerung-cybot"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-venerable",
+        "ih-upgrade-ironclad",
+        "ih-upgrade-cybots"
+      ]
     },
     {
       "id": "ih-land-raiders",
       "name": "Land Raiders",
       "pts": 275,
-      "tags": ["support"],
+      "tags": [
+        "support"
+      ],
       "units": [
-        { "unit": "ih-land-raider", "count": 3 }
+        {
+          "unit": "ih-land-raider",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-extra-land-raider",
+        "ih-upgrade-helios",
+        "ih-upgrade-flugabwehr",
+        "ih-upgrade-vindicators"
+      ]
+    },
+    {
+      "id": "ih-predators",
+      "name": "Predators",
+      "pts": 250,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "oneOf": [
+            "ih-predator-destructor",
+            "ih-predator-annihilator"
+          ],
+          "count": 4,
+          "mixed": true
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "ih-aufklaerer",
+      "name": "Aufklärer",
+      "pts": 200,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ih-scout",
+          "count": 3
+        },
+        {
+          "unit": "ih-razorback",
+          "count": 3
+        }
       ],
       "upgrades": []
     },
     {
-      "id": "ih-devastor-trupps",
-      "name": "Devastor-Trupps",
-      "pts": 275,
-      "tags": ["support"],
-      "units": [
-        { "unit": "ih-devastor-trupps", "count": 4 }
+      "id": "ih-belagerungsscouts",
+      "name": "Belagerungsscouts",
+      "pts": 250,
+      "tags": [
+        "support"
       ],
-      "upgrades": ["ih-upgrade-commander", "ih-upgrade-cybots"]
+      "units": [
+        {
+          "unit": "ih-scout",
+          "count": 4
+        },
+        {
+          "unit": "ih-belagerung-rhino",
+          "count": 2
+        },
+        {
+          "unit": "ih-vindicator",
+          "count": 2
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "id": "ih-vindicators",
+      "name": "Vindicators",
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
+      "units": [
+        {
+          "unit": "ih-vindicator",
+          "count": 4
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-flugabwehr",
+        "ih-upgrade-vindicators"
+      ]
     },
     {
       "id": "ih-whirlwinds",
       "name": "Whirlwinds",
-      "pts": 275,
-      "tags": ["support"],
+      "pts": 225,
+      "tags": [
+        "support"
+      ],
       "units": [
-        { "unit": "ih-whirlwind", "count": 4 }
+        {
+          "unit": "ih-whirlwind",
+          "count": 3
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-extra-whirlwind",
+        "ih-upgrade-flugabwehr"
+      ]
+    },
+    {
+      "id": "ih-sturmtalons",
+      "name": "Sturmtalons",
+      "pts": 200,
+      "tags": [
+        "titans-navy"
+      ],
+      "units": [
+        {
+          "unit": "ih-sturmtalon",
+          "count": 2
+        }
       ],
       "upgrades": []
     },
     {
-      "id": "ih-reaver-titan",
-      "name": "Reaver-Titan, Hun-Klasse",
+      "id": "ih-thunderhawk-transporters",
+      "name": "Thunderhawk-Transporters",
       "pts": 275,
-      "tags": ["titans-navy"],
+      "tags": [
+        "titans-navy"
+      ],
       "units": [
-        { "unit": "ih-reaver-titan", "count": 1 }
+        {
+          "unit": "ih-thunderhawk-transporter",
+          "count": 2
+        }
+      ],
+      "upgrades": []
+    },
+    {
+      "id": "ih-orbital",
+      "name": "0–1 Orbitale Unterstützung",
+      "pts": 200,
+      "tags": [
+        "titans-navy"
+      ],
+      "units": [
+        {
+          "unit": "ih-angriffskreuzer",
+          "count": 1
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-battle-barge"
+      ]
+    },
+    {
+      "id": "ih-warhounds",
+      "name": "Warhound-Rudel",
+      "pts": 475,
+      "tags": [
+        "titans-navy"
+      ],
+      "units": [
+        {
+          "unit": "ih-warhound",
+          "count": 2
+        }
+      ],
+      "upgrades": [
+        "ih-upgrade-warhound-panzerjager"
+      ]
+    },
+    {
+      "id": "ih-reaver-titan",
+      "name": "Reaver",
+      "pts": 625,
+      "tags": [
+        "titans-navy"
+      ],
+      "units": [
+        {
+          "unit": "ih-reaver-titan",
+          "count": 1
+        }
       ],
       "upgrades": []
     }
@@ -130,32 +528,619 @@
   "upgrades": [
     {
       "id": "ih-upgrade-commander",
-      "name": "Befehlshaber",
+      "name": "Oberbefehlshaber (0–1 pro Armee)",
       "variants": [
-        { "id": "captain", "label": "Captain", "pts": 25, "effects": [{ "op": "add", "unit": "ih-captain", "count": 1 }] },
-        { "id": "librarian", "label": "Scriptor", "pts": 25, "effects": [{ "op": "add", "unit": "ih-techmarine", "count": 1 }] },
-        { "id": "chaplain", "label": "Ordenspriester", "pts": 50, "effects": [{ "op": "add", "unit": "ih-captain2", "count": 1 }] },
-        { "id": "supreme", "label": "0–1 Oberbefehlshaber", "pts": 75, "perArmy": 1, "effects": [{ "op": "add", "unit": "ih-supreme", "count": 1 }] }
+        {
+          "id": "supreme",
+          "label": "Ersetze 1 Iron Hands Captain durch einen Iron Hands Oberbefehlshaber",
+          "pts": 50,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-captain",
+              "to": "ih-supreme",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-flugabwehr",
+      "name": "Flugabwehr",
+      "variants": [
+        {
+          "id": "hunter-1",
+          "label": "1 Hunter",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-hunter",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "hunter-2",
+          "label": "2 Hunters",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-hunter",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "stalker-1",
+          "label": "1 Stalker",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-stalker",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "stalker-2",
+          "label": "2 Stalkers",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-stalker",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-devastor",
+      "name": "Devastor-Trupps",
+      "variants": [
+        {
+          "id": "4",
+          "label": "Ersetze alle Taktischen Trupps durch Iron-Hands-Devastortrupps",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-tactical",
+              "to": "ih-devastor",
+              "count": 4
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ih-upgrade-cybots",
       "name": "Cybots",
       "variants": [
-        { "id": "1", "label": "2 Cybots", "pts": 100, "effects": [{ "op": "add", "unit": "ih-cybot", "count": 2 }] }
+        {
+          "id": "cybot-2",
+          "label": "2 Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "hellfire-2",
+          "label": "2 Hellfire-Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-hellfire-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "siege-2",
+          "label": "2 Belagerungs-Cybots",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-belagerung-cybot",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "cybot-hellfire",
+          "label": "1 Cybot + 1 Hellfire-Cybot",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "ih-hellfire-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "cybot-siege",
+          "label": "1 Cybot + 1 Belagerungs-Cybot",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "ih-belagerung-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "hellfire-siege",
+          "label": "1 Hellfire-Cybot + 1 Belagerungs-Cybot",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-hellfire-cybot",
+              "count": 1
+            },
+            {
+              "op": "add",
+              "unit": "ih-belagerung-cybot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-ironclad",
+      "name": "Ironclad Cybots",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze 1 Cybot durch Ironclad Cybot",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-cybot",
+              "to": "ih-ironclad-cybot",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Ersetze 2 Cybots durch Ironclad Cybots",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-cybot",
+              "to": "ih-ironclad-cybot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-venerable",
+      "name": "Venerable Cybot",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Ehrwürdigen Cybot zu einem Cybot hinzu",
+          "pts": 50,
+          "requires": [
+            "ih-cybot",
+            "ih-hellfire-cybot",
+            "ih-belagerung-cybot",
+            "ih-ironclad-cybot"
+          ],
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-ehrwuerdiger-cybot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-transports",
+      "name": "Transports",
+      "variants": [
+        {
+          "id": "siege-rhinos",
+          "label": "Belagerungs-Rhinos statt Rhinos einsetzen",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-belagerung-rhino",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "rb-1",
+          "label": "1 Razorback",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-razorback",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "rb-2",
+          "label": "2 Razorbacks",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-razorback",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "rb-3",
+          "label": "3 Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-razorback",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "rb-4",
+          "label": "4 Razorbacks",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-razorback",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "lr-1",
+          "label": "1 Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lr-2",
+          "label": "2 Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lra-1",
+          "label": "1 Land Raider Anvilarum",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider-anvilarum",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lra-2",
+          "label": "2 Land Raider Anvilarum",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider-anvilarum",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "lrh-1",
+          "label": "1 Land Raider Helios",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider-helios",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "lrh-2",
+          "label": "2 Land Raider Helios",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider-helios",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "prometheus",
+          "label": "0–1 Land Raider Prometheus",
+          "pts": 75,
+          "perArmy": 1,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider-prometheus",
+              "count": 1
+            }
+          ]
+        }
       ]
     },
     {
       "id": "ih-upgrade-vindicators",
       "name": "Vindicators",
       "variants": [
-        { "id": "1", "label": "1 Vindicator", "pts": 50, "effects": [{ "op": "add", "unit": "ih-vindicator", "count": 1 }] }
+        {
+          "id": "1",
+          "label": "1 Vindicator",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-vindicator",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Vindicators",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-vindicator",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-extra-land-raider",
+      "name": "Zusätzlicher Land Raider",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Land Raider hinzu",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-land-raider",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-helios",
+      "name": "Helios",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Werte 1 Land Raider zu Land Raider Helios auf",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-land-raider",
+              "to": "ih-land-raider-helios",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Werte 2 Land Raiders zu Land Raider Helios auf",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-land-raider",
+              "to": "ih-land-raider-helios",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "Werte 3 Land Raiders zu Land Raider Helios auf",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-land-raider",
+              "to": "ih-land-raider-helios",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "Werte 4 Land Raiders zu Land Raider Helios auf",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-land-raider",
+              "to": "ih-land-raider-helios",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-extra-whirlwind",
+      "name": "Zusätzlicher Whirlwind",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Whirlwind hinzu",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "ih-whirlwind",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-battle-barge",
+      "name": "Schlachtbarke",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Ersetze Angriffskreuzer durch Schlachtbarke",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "ih-angriffskreuzer",
+              "to": "ih-schlachtbarke",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ih-upgrade-warhound-panzerjager",
+      "name": "Panzerjäger-Konfiguration",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Werte beide Warhound-Titanen auf die Panzerjäger-Konfiguration auf",
+          "pts": 50,
+          "effects": []
+        }
       ]
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 2
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:titans-navy"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "orbital-once",
+      "from": [
+        "ih-orbital"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
-    { "id": "once-per-formation", "from": ["*"], "max": 1, "perUpgrade": true, "perFormation": true }
+    {
+      "id": "once-per-formation",
+      "from": [
+        "*"
+      ],
+      "max": 1,
+      "perUpgrade": true,
+      "perFormation": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "ih-rhino",
+      "vehicle": "ih-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "ih-razorback": 1,
+        "ih-land-raider": 2,
+        "ih-land-raider-anvilarum": 2,
+        "ih-land-raider-helios": 1,
+        "ih-land-raider-prometheus": 2,
+        "ih-belagerung-rhino": 2
+      },
+      "rule": "Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband nach allen Aufwertungen zu transportieren."
+    }
   ]
 }

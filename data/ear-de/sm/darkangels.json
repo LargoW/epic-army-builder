@@ -69,7 +69,7 @@
     "da-deathwing": {
       "name": "Deathwing-Ritter",
       "from": "SM.json",
-      "type": "AV"
+      "type": "INF"
     },
     "da-cyclone-terminator": {
       "name": "Cyclone-Terminatoren",
@@ -79,7 +79,7 @@
     "da-ravenwing": {
       "name": "Ravenwing-Schwarze-Ritter",
       "from": "SM.json",
-      "type": "AV"
+      "type": "INF"
     },
     "da-ravenwing-bike": {
       "name": "Ravenwing-Sturmbikes",
@@ -89,22 +89,22 @@
     "da-ravenwing-trike": {
       "name": "Ravenwing-Trike",
       "from": "SM.json",
-      "type": "INF"
+      "type": "LV"
     },
     "da-ravenwing-land-speeder": {
       "name": "Ravenwing-Land Speeder",
       "from": "SM.json",
-      "type": "AV"
+      "type": "LV"
     },
     "da-ravenwing-land-speeder-tornado": {
       "name": "Ravenwing-Land Speeder-Tornado",
       "from": "SM.json",
-      "type": "AV"
+      "type": "LV"
     },
     "da-ravenwing-land-speeder-vengeance": {
       "name": "Ravenwing-Land Speeder-Vengeance",
       "from": "SM.json",
-      "type": "AV"
+      "type": "LV"
     },
     "da-mortis-cybot": {
       "name": "Mortis-Cybot",
@@ -164,32 +164,37 @@
     "da-glaive": {
       "name": "Glaive",
       "from": "SM.json",
-      "type": "AV"
+      "type": "WE"
     },
     "da-ravenwing-nephilim": {
       "name": "Ravenwing-Nephilim",
       "from": "SM.json",
-      "type": "AV"
+      "type": "AC"
     },
     "da-ravenwing-dark-talon": {
       "name": "Ravenwing-Dark-Talon",
       "from": "SM.json",
-      "type": "AV"
+      "type": "AC"
     },
     "da-hunter-klasse-zerstoerer": {
       "name": "Hunter-Klasse-Zerstörer",
       "from": "SM.json",
-      "type": "AV"
+      "type": "SC"
     },
     "da-strike-cruiser": {
       "name": "Angriffskreuzer",
       "from": "SM.json",
-      "type": "AV"
+      "type": "SC"
     },
     "da-landungskapsel": {
       "name": "Landungskapsel",
       "from": "SM.json",
       "type": "AV"
+    },
+    "da-scout-sniper": {
+      "name": "Scout",
+      "from": "SM.json",
+      "type": "INF"
     }
   },
   "sections": [
@@ -248,11 +253,12 @@
           "count": 4
         },
         {
-          "unit": "da-ravenwing-land-speeder-tornado",
+          "unit": "da-ravenwing-land-speeder",
           "count": 3
         }
       ],
       "upgrades": [
+        "da-upgrade-trikes",
         "da-upgrade-commander"
       ]
     },
@@ -261,7 +267,8 @@
       "name": "Taktische Trupps",
       "pts": 275,
       "tags": [
-        "core"
+        "core",
+        "transport"
       ],
       "units": [
         {
@@ -270,8 +277,10 @@
         }
       ],
       "upgrades": [
+        "da-upgrade-razorbacks",
+        "da-upgrade-flugabwehr",
         "da-upgrade-commander",
-        "da-upgrade-razorbacks"
+        "da-upgrade-land-raider-transport"
       ]
     },
     {
@@ -283,13 +292,17 @@
       ],
       "units": [
         {
-          "unit": "da-terminator",
-          "count": 4
+          "oneOf": [
+            "da-terminator",
+            "da-cyclone-terminator"
+          ],
+          "count": 4,
+          "mixed": true
         }
       ],
       "upgrades": [
-        "da-upgrade-commander",
-        "da-upgrade-deathwing"
+        "da-upgrade-deathwing",
+        "da-upgrade-commander"
       ]
     },
     {
@@ -306,7 +319,7 @@
         }
       ],
       "upgrades": [
-        "da-upgrade-commander",
+        "da-upgrade-extra-land-raider",
         "da-upgrade-flugabwehr"
       ]
     },
@@ -336,7 +349,8 @@
       "name": "Devastor-Trupps",
       "pts": 250,
       "tags": [
-        "support"
+        "support",
+        "transport"
       ],
       "units": [
         {
@@ -346,6 +360,7 @@
       ],
       "upgrades": [
         "da-upgrade-razorbacks",
+        "da-upgrade-flugabwehr",
         "da-upgrade-commander",
         "da-upgrade-land-raider-transport"
       ]
@@ -380,8 +395,12 @@
       ],
       "units": [
         {
-          "unit": "da-predator-destructor",
-          "count": 4
+          "oneOf": [
+            "da-predator-destructor",
+            "da-predator-annihilator"
+          ],
+          "count": 4,
+          "mixed": true
         }
       ],
       "upgrades": [
@@ -419,14 +438,17 @@
           "count": 4
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "da-upgrade-vengeance"
+      ]
     },
     {
       "id": "da-aufklaerer",
       "name": "Aufklärer",
       "pts": 150,
       "tags": [
-        "support"
+        "support",
+        "transport"
       ],
       "units": [
         {
@@ -434,7 +456,10 @@
           "count": 4
         }
       ],
-      "upgrades": []
+      "upgrades": [
+        "da-upgrade-razorbacks",
+        "da-upgrade-scharfschuetzen"
+      ]
     },
     {
       "id": "da-whirlwinds",
@@ -525,7 +550,7 @@
       "variants": [
         {
           "id": "captain",
-          "label": "Captain der Dark Angels, Scriptor",
+          "label": "Captain der Dark Angels",
           "pts": 25,
           "effects": [
             {
@@ -569,6 +594,64 @@
               "op": "add",
               "unit": "da-supreme",
               "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-upgrade-trikes",
+      "name": "Trikes",
+      "variants": [
+        {
+          "id": "1",
+          "label": "1 Sturm-Bike durch Trike ersetzen",
+          "pts": 0,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-ravenwing-bike",
+              "to": "da-ravenwing-trike",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Sturm-Bikes durch Trikes ersetzen",
+          "pts": 0,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-ravenwing-bike",
+              "to": "da-ravenwing-trike",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Sturm-Bikes durch Trikes ersetzen",
+          "pts": 0,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-ravenwing-bike",
+              "to": "da-ravenwing-trike",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Sturm-Bikes durch Trikes ersetzen",
+          "pts": 0,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-ravenwing-bike",
+              "to": "da-ravenwing-trike",
+              "count": 4
             }
           ]
         }
@@ -643,16 +726,106 @@
               "count": 2
             }
           ]
+        },
+        {
+          "id": "3",
+          "label": "3 Razorbacks",
+          "pts": 75,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-razorback",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "label": "4 Razorbacks",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-razorback",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "label": "5 Razorbacks",
+          "pts": 125,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-razorback",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "label": "6 Razorbacks",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-razorback",
+              "count": 6
+            }
+          ]
         }
       ]
     },
     {
       "id": "da-upgrade-land-raider-transport",
-      "name": "Land Raider-Transporter",
+      "name": "Land Raiders",
       "variants": [
         {
           "id": "1",
           "label": "1 Land Raider",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-land-raider",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2 Land Raiders",
+          "pts": 100,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-land-raider",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "label": "3 Land Raiders",
+          "pts": 150,
+          "effects": [
+            {
+              "op": "add",
+              "unit": "da-land-raider",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-upgrade-extra-land-raider",
+      "name": "Zusätzlicher Land Raider",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Füge 1 Land Raider hinzu",
           "pts": 50,
           "effects": [
             {
@@ -714,6 +887,44 @@
       ]
     },
     {
+      "id": "da-upgrade-vengeance",
+      "name": "Venegance",
+      "variants": [
+        {
+          "id": "4",
+          "label": "Ersetze 4 Tornados durch 4 Vengeance",
+          "pts": 50,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-ravenwing-land-speeder-tornado",
+              "to": "da-ravenwing-land-speeder-vengeance",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-upgrade-scharfschuetzen",
+      "name": "Scharfschützen",
+      "variants": [
+        {
+          "id": "1",
+          "label": "Alle Scouts: Scharfschützen-Regel für die Schweren Bolter",
+          "pts": 25,
+          "effects": [
+            {
+              "op": "replace",
+              "from": "da-scout",
+              "to": "da-scout-sniper",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "da-upgrade-glaive",
       "name": "Glaive",
       "variants": [
@@ -752,7 +963,36 @@
     }
   ],
   "transport": [],
-  "formationConstraints": [],
+  "formationConstraints": [
+    {
+      "id": "support-per-core",
+      "from": [
+        "tag:support"
+      ],
+      "forEach": [
+        "tag:core"
+      ],
+      "max": 3
+    },
+    {
+      "id": "fleet-share",
+      "from": [
+        "tag:fleet"
+      ],
+      "maxShare": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "dreadwing-once",
+      "from": [
+        "da-dreadwing-relikte"
+      ],
+      "max": 1,
+      "perArmy": true
+    }
+  ],
   "upgradeConstraints": [
     {
       "id": "once-per-formation",
@@ -762,6 +1002,32 @@
       "max": 1,
       "perUpgrade": true,
       "perFormation": true
+    }
+  ],
+  "autoTransport": [
+    {
+      "id": "da-rhino",
+      "vehicle": "da-rhino",
+      "capacity": 2,
+      "appliesTo": [
+        "tag:transport"
+      ],
+      "carries": {
+        "type": "INF",
+        "excludeUnits": [
+          "da-terminator",
+          "da-cyclone-terminator"
+        ],
+        "excludeRules": [
+          "Beritten",
+          "Sprungmodule"
+        ]
+      },
+      "others": {
+        "da-razorback": 1,
+        "da-land-raider": 2
+      },
+      "rule": "Rhinos sind im Preis enthalten: Es wird die Mindestzahl benötigt, um den Verband nach allen Aufwertungen zu transportieren."
     }
   ]
 }

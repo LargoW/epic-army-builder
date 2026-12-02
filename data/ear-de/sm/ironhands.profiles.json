@@ -52,7 +52,7 @@
         {
           "name": "Bionik",
           "description": [
-            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Krieger erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
+            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Warriors erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
           ]
         },
         {
@@ -1084,7 +1084,7 @@
       ]
     },
     "ih-supreme": {
-      "name": "Oberbefehlshaber",
+      "name": "Iron-Hands-Oberbefehlshaber",
       "type": "CH",
       "weapons": [
         {
@@ -1107,6 +1107,12 @@
         }
       ],
       "specialRules": [
+        {
+          "name": "Bionik",
+          "description": [
+            "Die umfangreichen bionischen Modifikationen der Iron Hands und Iron Warriors erhöhen ihre Widerstandsfähigkeit gegen körperliche Verletzungen. Charaktere mit der Sonderregel Bionik erhöhen den Rüstungswert ihrer Einheit auf 3+, wenn sie einer INF-Einheit hinzugefügt werden."
+          ]
+        },
         {
           "name": "Oberbefehlshaber",
           "description": null

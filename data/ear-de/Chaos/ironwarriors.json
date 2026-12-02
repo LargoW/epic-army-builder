@@ -3,7 +3,7 @@
   "ruleset": "ear-de",
   "lang": "de",
   "id": "ear-de/chaos/ironwarriors",
-  "name": "Iron Krieger",
+  "name": "Iron Warriors",
   "faction": "Chaos",
   "version": "1.0.Beta-2",
   "source": {
@@ -73,7 +73,7 @@
       "type": "AV"
     },
     "basilisk": {
-      "name": "Basilisk der Iron Krieger",
+      "name": "Basilisk der Iron Warriors",
       "from": "CSM.json",
       "type": "AV"
     },
@@ -181,7 +181,7 @@
   "sections": [
     {
       "id": "core",
-      "name": "Iron Krieger Kernverbände",
+      "name": "Iron Warriors Kernverbände",
       "formations": [
         "iw-gefolge",
         "iw-panzerkompanie",
@@ -190,7 +190,7 @@
     },
     {
       "id": "elite",
-      "name": "Iron Krieger Eliteverbände",
+      "name": "Iron Warriors Eliteverbände",
       "description": "Pro Kernverband darf ein Eliteverband aufgestellt werden.",
       "formations": [
         "iw-auserkorene",
@@ -201,7 +201,7 @@
     },
     {
       "id": "belagerung",
-      "name": "Iron Krieger Belagerungsverbände",
+      "name": "Iron Warriors Belagerungsverbände",
       "description": "Pro Kernverband darf ein Belagerungsverband aufgestellt werden.",
       "formations": [
         "iw-schwere-belagerungsmaschine",
@@ -229,7 +229,7 @@
   "formations": [
     {
       "id": "iw-gefolge",
-      "name": "Iron Krieger Gefolge",
+      "name": "Iron Warriors Gefolge",
       "pts": 225,
       "tags": [
         "core"
@@ -256,7 +256,7 @@
     },
     {
       "id": "iw-panzerkompanie",
-      "name": "Panzerkompanie der Iron Krieger",
+      "name": "Panzerkompanie der Iron Warriors",
       "pts": 275,
       "tags": [
         "core"
@@ -417,7 +417,7 @@
     },
     {
       "id": "iw-artillerie-batterie",
-      "name": "Artilleriebatterie der Iron Krieger",
+      "name": "Artilleriebatterie der Iron Warriors",
       "pts": 250,
       "tags": [
         "belagerung"
@@ -575,7 +575,7 @@
       "variants": [
         {
           "id": "1",
-          "label": "Ersetze 1 Iron Krieger Warpsmith durch einen Iron Krieger Warsmith",
+          "label": "Ersetze 1 Iron Warriors Warpsmith durch einen Iron Warriors Warsmith",
           "pts": 50,
           "effects": [
             {
@@ -587,7 +587,7 @@
         },
         {
           "id": "2",
-          "label": "Ersetze 1 Iron Krieger Warpsmith und seine Einheit durch einen Dämonenprinz",
+          "label": "Ersetze 1 Iron Warriors Warpsmith und seine Einheit durch einen Dämonenprinz",
           "pts": 100,
           "effects": [
             {
